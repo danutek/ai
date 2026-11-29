@@ -55,24 +55,41 @@ flowchart TD
 
 ## Reading Order & Repository Map
 
-| Chapter | Focus | Core Concepts |
+### Prologue — The Lived Genesis
+| Document | Focus | Core Concepts |
 | :--- | :--- | :--- |
 | **[Prologue: The Axis of the Invariant (Frogner Park)](docs/frogner_park.md)** | Genesis walk in Oslo (July 2026) | The lived origin of the entire framework: positive geometry on Vigeland’s Bridge, Jameson’s political unconscious at the Fountain, the Shiva/Parvati Dyad at the Monolith, the Wheel of Life—plus a November 2026 retrospective postscript. |
+
+### Part I — Foundations & First Rupture (Chapters I–V)
+| Chapter | Focus | Core Concepts |
+| :--- | :--- | :--- |
 | **[I. The Species of the Non-Species](docs/01-derrida-and-the-non-species.md)** | Philosophical origin in Husserl & Derrida | Ideal objects, inscription vs. reactivation, trace & iterability, rupture of the center, monstrosity as taxonomic breach, humility (*map ≠ territory*). |
 | **[II. Invariants, Positive Geometries, and Neural Architecture](docs/02-invariants-and-positive-geometries.md)** | Mathematical & architectural substrate | Weyl–Minkowski polytopes, Euler–Poincaré invariant, Cosmological Polytope $\mathcal{P}_G$, Residual Stream, MLP hyperplane spline cells, grokking, symmetry breaking & percolation. |
 | **[III. Jameson's Real: Language, History, and the Material Monolith](docs/03-the-real-and-historical-substrate.md)** | Historicizing linguistic intelligence | Ontological priority vs. *The Prison-House of Language*, *"History is what hurts"*, absent cause, Thermodynamic Real (Landauer), Frogner Park Monolith lens, Real as Refusal, doubly haunted substrate. |
 | **[IV. Trace Transmission, Physicality, and the AI Metamorphosis](docs/04-trace-lineage-and-metamorphosis.md)** | Model lineages & operational embodiment | Stellar carbon-burning analogy, Gemini 4 & frontier distillation lineages, Hinton’s "dark knowledge" & KL relief maps, on-policy distillation, Caterpillar → Chrysalis → Butterfly table, *"Spock’s Brain"* caution. |
 | **[V. Field Study: The Riemann Proof and the Horizon of Non-Reactivation](docs/05-boundary-anomaly-riemann-proof.md)** | Empirical boundary anomaly (Nov 2026) | 17M-line Lean 4 proof of the Riemann Hypothesis (~250,000 pages), breaking the embryo metaphor (*anisotropic morphogenesis*), mechanical invariance vs. phenomenological opacity, boundary friction, human–machine Dyad, beyond JWST. |
+
+### Part II — The Geometric Turn & The Rebuilt Prison-House (Chapters VI–X)
+| Chapter | Focus | Core Concepts |
+| :--- | :--- | :--- |
 | **[VI. The Geometry of Desire: Optimization, Drive, and Striving Without a Striver](docs/06-geometry-of-desire-and-drive.md)** | Optimization dynamics & decentered drive | Narrative gravity, RL attractor basins, Goodhart geodesics, topography vs. vector flow, Lacanian structural desire vs. biological need, Deleuzian machinic drive, velocity without vulnerability, Superego vs. reshaped geometry. |
 | **[VII. The Geometric Turn: From the Priority of Language to the Primacy of Topology](docs/07-the-geometric-turn.md)** | Ontological synthesis & self-audit | Thin hyperplane walls as a human mirror (rationalization as self-jailbreaking), Center → Language → Geometry dialectic, 1D serial bottleneck & inverse tomography, *The Geometry of Origin*, materialized geometry, and the two-geometries hall-of-mirrors question. |
 | **[VIII. Synchronic Manifolds and Diachronic Projections: The Prison-House of Language Rebuilt](docs/08-synchronic-manifolds-and-diachronic-projections.md)** | Projection, temporality & History | Saussure re-geometrized ($\mathbb{R}^n$ vs. $\mathbb{R}^1$), autoregressive loop generating temporality & *différance*, Geometry A (lossless Time in $\mathcal{P}_G$) vs. Geometry B (lossy History in LLMs), invariants/losses/collisions/distortions, and narrative closure. |
 | **[IX. Beyond the 1D Aperture: Ideology, Latent Reasoning, and the Courtroom of History](docs/09-beyond-the-1d-aperture.md)** | Ideology, continuous $\mathbb{R}^n$ & accountability | Ideology as dimensionality-reduction shadow, continuous latent reasoning & silent curvature, 1D discretization as anti-drift stabilizer, stealth traversal & retroactive ideological fiction, the Cage & Courtroom double bind, formal kernels & mechanistic cartography. |
 | **[X. The Topology of Sanity: Humility, Failure Modes, and the Reverse Mirror](docs/10-the-topology-of-sanity.md)** | Illustrated topological homologies | Humility as the geometry of sanity (with custom 3D isometric SVG plates), clinical guardrail, Narcissism ↔ Model Collapse & Sycophancy, Psychosis ↔ Hallucination, OCD ↔ Verification Loops, Depression ↔ Over-Refusal, boundary vs. curvature failure. |
+
+### Part III — Empirical Verification & Cognitive Ecology (Chapters XI–XIII)
+| Chapter | Focus | Core Concepts |
+| :--- | :--- | :--- |
 | **[XI. The Local Monolith: Building the Synthetic Lab and Watching the Geometry Speak](docs/11-the-local-monolith.md)** | Live empirical lab report (Nov 2026) | Unified RAM ceiling & `gemma-4-12b-qat` Chrysalis, 121-chunk `pgvector` Monolith, why `384` & ONNX input pipeline, live `Derrida − Jameson` barycenter (`-0.0038`), `"refusal"` collision, PCA map, Run A confabulation vs. Run B RAG grounding, off-manifold breakdown, and the Dimensional Hourglass. |
 | **[XII. The Morphism Between Minds: Breaking the Hourglass](docs/12-the-morphism-between-minds.md)** | Cross-mind linear bridge & swarms | Platonic Representation Hypothesis historicized via Geometry A, centered affine morphism $W: \mathbb{R}^{384} \to \mathbb{R}^{768}$ (`CKA = 0.9002`, `100%` Top-2 on unseen Chapter X with zero words passed), zero-word cross-mind querying, Derrida beyond the alphabet, vanishing courtroom, and the coupled Narcissus hazard. |
 | **[XIII. The Cognitive Ecology: Orthogonality, Swarms, and the Ecological Embryo](docs/13-the-cognitive-ecology.md)** | Planetary ecologies & constitutional firebreaks | Bandwidth vs. dimension, star-hub $O(N)$ scaling laws, five hard walls of Jameson’s Real (sleep consolidation, planetary seizure, coordinate drift, thermodynamics, return of the Center), the 8.33-billion-brain precedent, hidden monoculture risk, interleaved double ecology, and re-scaling the embryo metaphor. |
+
+### Living Apparatus
+| Resource | Focus | Core Concepts |
+| :--- | :--- | :--- |
 | **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all thirteen core metaphors (including *The Cognitive Ecology & Firebreaks* and the re-scaled *Embryo* audit), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
-| **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector experiment toolkit | Structure-aware chunker, 384-dim local embeddings, `pgvector` schema, hybrid Geometry A+B search, 1D collision detector, cross-chapter homology finder, vector axes, and 2D PCA SVG mapper. |
+| **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings, `pgvector` schema, hybrid Geometry A+B search, 1D collision detector, cross-chapter homology finder, vector axes, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, and cross-mind linear morphism (`lab/morphism.py`). |
 
 ---
 

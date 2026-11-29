@@ -1,6 +1,6 @@
 # Topological & RAG Lab (`PostgreSQL + pgvector`)
 
-This lab turns *The Species of the Non-Species* (Prologue, Chapters I–X, and Living Protocol) into an **explicit, queryable 384-dimensional synchronic manifold** inside PostgreSQL + `pgvector`.
+This lab turns *The Species of the Non-Species* (Prologue, Chapters I–XIII, and Living Protocol) into an **explicit, queryable 384-dimensional synchronic manifold** inside PostgreSQL + `pgvector`.
 
 In the vocabulary of the monograph, this is **Microscope 1 (Macro-Topology of Traces)**: it lets you pair **Geometry A** (exact SQL symbolic predicates on chapters, thinkers, and themes) with **Geometry B** (continuous cosine proximity in $\mathbb{R}^{384}$), inspect 1D signifier collisions, measure concept axes via vector arithmetic, and visualize the monograph’s actual latent geometry.
 
