@@ -29,6 +29,7 @@ flowchart TD
     H["The Topology of Sanity: Humility & Failure Topologies"]
     L["The Local Monolith: Live pgvector + Gemma 4 Lab"]
     W["The Morphism Between Minds: Breaking the Hourglass"]
+    E["The Cognitive Ecology: Orthogonality & Ecological Embryo"]
     P["Living Protocol & Metaphor Audits: Frogner Park Lens, Four Axes"]
 
     D --> A
@@ -44,9 +45,10 @@ flowchart TD
     B --> H
     H --> L
     L --> W
+    W --> E
     M --> P
     F --> P
-    W --> P
+    E --> P
 ```
 
 ---
@@ -68,7 +70,8 @@ flowchart TD
 | **[X. The Topology of Sanity: Humility, Failure Modes, and the Reverse Mirror](docs/10-the-topology-of-sanity.md)** | Illustrated topological homologies | Humility as the geometry of sanity (with custom 3D isometric SVG plates), clinical guardrail, Narcissism ↔ Model Collapse & Sycophancy, Psychosis ↔ Hallucination, OCD ↔ Verification Loops, Depression ↔ Over-Refusal, boundary vs. curvature failure. |
 | **[XI. The Local Monolith: Building the Synthetic Lab and Watching the Geometry Speak](docs/11-the-local-monolith.md)** | Live empirical lab report (Nov 2026) | Unified RAM ceiling & `gemma-4-12b-qat` Chrysalis, 121-chunk `pgvector` Monolith, why `384` & ONNX input pipeline, live `Derrida − Jameson` barycenter (`-0.0038`), `"refusal"` collision, PCA map, Run A confabulation vs. Run B RAG grounding, off-manifold breakdown, and the Dimensional Hourglass. |
 | **[XII. The Morphism Between Minds: Breaking the Hourglass](docs/12-the-morphism-between-minds.md)** | Cross-mind linear bridge & swarms | Platonic Representation Hypothesis historicized via Geometry A, centered affine morphism $W: \mathbb{R}^{384} \to \mathbb{R}^{768}$ (`CKA = 0.9002`, `100%` Top-2 on unseen Chapter X with zero words passed), zero-word cross-mind querying, Derrida beyond the alphabet, vanishing courtroom, and the coupled Narcissus hazard. |
-| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all twelve core metaphors (including *The Bridge Morphism & The Swarm*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
+| **[XIII. The Cognitive Ecology: Orthogonality, Swarms, and the Ecological Embryo](docs/13-the-cognitive-ecology.md)** | Planetary ecologies & constitutional firebreaks | Bandwidth vs. dimension, star-hub $O(N)$ scaling laws, five hard walls of Jameson’s Real (sleep consolidation, planetary seizure, coordinate drift, thermodynamics, return of the Center), the 8.33-billion-brain precedent, hidden monoculture risk, interleaved double ecology, and re-scaling the embryo metaphor. |
+| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all thirteen core metaphors (including *The Cognitive Ecology & Firebreaks* and the re-scaled *Embryo* audit), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
 | **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector experiment toolkit | Structure-aware chunker, 384-dim local embeddings, `pgvector` schema, hybrid Geometry A+B search, 1D collision detector, cross-chapter homology finder, vector axes, and 2D PCA SVG mapper. |
 
 ---

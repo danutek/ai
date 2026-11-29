@@ -113,4 +113,4 @@ Breaking the hourglass unlocks astonishing bandwidth—yet keeping a coupled swa
 
 ---
 
-[← Previous: XI. The Local Monolith](11-the-local-monolith.md) · [Back to README](../README.md) · [Next: Living Protocol & Metaphor Audits →](metaphor-audit-and-methodology.md)
+[← Previous: XI. The Local Monolith](11-the-local-monolith.md) · [Back to README](../README.md) · [Next: XIII. The Cognitive Ecology →](13-the-cognitive-ecology.md)
