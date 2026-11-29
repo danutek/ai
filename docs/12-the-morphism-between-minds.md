@@ -3,7 +3,7 @@
 **Date:** November 28, 2026  
 **Experiment:** `BAAI/bge-small-en-v1.5` (33M, $\mathbb{R}^{384}$) ↔ `text-embedding-nomic-embed-text-v1.5` (137M, $\mathbb{R}^{768}$) via Centered Affine Morphism $W$  
 
-> *"Two separately trained neural geometries map the same underlying reality—allowing direct vector-to-vector communication across a single linear matrix $W$, without a single word of English crossing the bridge."*
+> *"Two separately trained neural geometries map the same underlying reality—allowing direct vector-to-vector communication across a single linear matrix* $W$ *, without a single word of English crossing the bridge."*
 
 In [Chapter XI](11-the-local-monolith.md#6-the-dimensional-hourglass-why-rag-is-a-courtroom-not-telepathy), we discovered that standard RAG is a **dimensional hourglass**: `pgvector` searches in $\mathbb{R}^{384}$ and `gemma-4-12b-qat` reasons in $\mathbb{R}^{d_{\text{gemma}}}$, yet their handoff must squeeze back through 1D English prose because two separately trained models inhabit private, incompatible coordinate systems.
 
