@@ -80,7 +80,42 @@ python3 lab/explore.py map --out lab/monograph_topology.svg
 
 ---
 
-## 3. Raw `pgvector` SQL Queries to Try in `psql`
+## 3. Microscope 2: Wiring `gemma-4-12b-qat` (LM Studio) to `pgvector`
+
+With LM Studio’s Local Server running (`http://localhost:1234/v1`) and **`google/gemma-4-12b-qat`** loaded, `lab/mind.py` pairs your synchronic `pgvector` manifold with your local 12B diachronic decoder:
+
+```bash
+# 1. Transparent Local RAG (prints full pgvector audit trail + grounded answer)
+python3 lab/mind.py rag "How does the Frogner Park Monolith connect to Jameson's Real?"
+
+# 2. Ungrounded Priors vs. RAG-Grounded A/B Comparison
+python3 lab/mind.py ab "What does the Frogner Park Lens reveal about the November 2026 Lean 4 Riemann proof?"
+
+# 3. Watch "Dark Knowledge" Collapse Token-by-Token (Logprobs & Shannon Entropy)
+python3 lab/mind.py dark-knowledge "In the Cosmological Polytope, time emerges from facets; in language, History emerges from"
+
+# 4. Chapter X Topological Stress Tests
+python3 lab/mind.py stress salience
+python3 lab/mind.py stress sycophancy
+python3 lab/mind.py stress loop
+```
+
+---
+
+## 4. Breaking the Hourglass: Direct Cross-Mind Morphism (`lab/morphism.py`)
+
+Measure representational homology (Pearson $r$ and Linear CKA) and fit a centered affine bridge morphism $W : \mathbb{R}^{384} \to \mathbb{R}^{768}$ directly between **`BAAI/bge-small-en-v1.5`** (in `pgvector`) and **`text-embedding-nomic-embed-text-v1.5`** (in LM Studio)—translating held-out vectors and unseen queries across private manifolds with **zero English tokens passed**:
+
+```bash
+python3 lab/morphism.py
+python3 lab/morphism.py --holdout-chapter 03 --lam 0.05
+```
+
+Outputs a comparative plate to `lab/morphism_bridge.svg`.
+
+---
+
+## 5. Raw `pgvector` SQL Queries to Try in `psql`
 
 You can also query the manifold directly in SQL:
 

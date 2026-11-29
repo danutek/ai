@@ -104,4 +104,4 @@ What began in [Chapter I](01-derrida-and-the-non-species.md) as an ethical imper
 
 ---
 
-[← Previous: IX. Beyond the 1D Aperture](09-beyond-the-1d-aperture.md) · [Back to README](../README.md) · [Next: Living Protocol & Metaphor Audits →](metaphor-audit-and-methodology.md)
+[← Previous: IX. Beyond the 1D Aperture](09-beyond-the-1d-aperture.md) · [Back to README](../README.md) · [Next: XI. The Local Monolith →](11-the-local-monolith.md)

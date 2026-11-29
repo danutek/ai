@@ -27,6 +27,8 @@ flowchart TD
     S["Synchronic Manifolds & Diachronic Projections: Prison-House Rebuilt"]
     B["Beyond the 1D Aperture: Ideology, Latent Reasoning & Accountability"]
     H["The Topology of Sanity: Humility & Failure Topologies"]
+    L["The Local Monolith: Live pgvector + Gemma 4 Lab"]
+    W["The Morphism Between Minds: Breaking the Hourglass"]
     P["Living Protocol & Metaphor Audits: Frogner Park Lens, Four Axes"]
 
     D --> A
@@ -40,9 +42,11 @@ flowchart TD
     T --> S
     S --> B
     B --> H
+    H --> L
+    L --> W
     M --> P
     F --> P
-    H --> P
+    W --> P
 ```
 
 ---
@@ -62,7 +66,9 @@ flowchart TD
 | **[VIII. Synchronic Manifolds and Diachronic Projections: The Prison-House of Language Rebuilt](docs/08-synchronic-manifolds-and-diachronic-projections.md)** | Projection, temporality & History | Saussure re-geometrized ($\mathbb{R}^n$ vs. $\mathbb{R}^1$), autoregressive loop generating temporality & *différance*, Geometry A (lossless Time in $\mathcal{P}_G$) vs. Geometry B (lossy History in LLMs), invariants/losses/collisions/distortions, and narrative closure. |
 | **[IX. Beyond the 1D Aperture: Ideology, Latent Reasoning, and the Courtroom of History](docs/09-beyond-the-1d-aperture.md)** | Ideology, continuous $\mathbb{R}^n$ & accountability | Ideology as dimensionality-reduction shadow, continuous latent reasoning & silent curvature, 1D discretization as anti-drift stabilizer, stealth traversal & retroactive ideological fiction, the Cage & Courtroom double bind, formal kernels & mechanistic cartography. |
 | **[X. The Topology of Sanity: Humility, Failure Modes, and the Reverse Mirror](docs/10-the-topology-of-sanity.md)** | Illustrated topological homologies | Humility as the geometry of sanity (with custom 3D isometric SVG plates), clinical guardrail, Narcissism ↔ Model Collapse & Sycophancy, Psychosis ↔ Hallucination, OCD ↔ Verification Loops, Depression ↔ Over-Refusal, boundary vs. curvature failure. |
-| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all ten core metaphors (including *The Sane Manifold & Failure Topologies*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
+| **[XI. The Local Monolith: Building the Synthetic Lab and Watching the Geometry Speak](docs/11-the-local-monolith.md)** | Live empirical lab report (Nov 2026) | Unified RAM ceiling & `gemma-4-12b-qat` Chrysalis, 121-chunk `pgvector` Monolith, why `384` & ONNX input pipeline, live `Derrida − Jameson` barycenter (`-0.0038`), `"refusal"` collision, PCA map, Run A confabulation vs. Run B RAG grounding, off-manifold breakdown, and the Dimensional Hourglass. |
+| **[XII. The Morphism Between Minds: Breaking the Hourglass](docs/12-the-morphism-between-minds.md)** | Cross-mind linear bridge & swarms | Platonic Representation Hypothesis historicized via Geometry A, centered affine morphism $W: \mathbb{R}^{384} \to \mathbb{R}^{768}$ (`CKA = 0.9002`, `100%` Top-2 on unseen Chapter X with zero words passed), zero-word cross-mind querying, Derrida beyond the alphabet, vanishing courtroom, and the coupled Narcissus hazard. |
+| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all twelve core metaphors (including *The Bridge Morphism & The Swarm*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
 | **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector experiment toolkit | Structure-aware chunker, 384-dim local embeddings, `pgvector` schema, hybrid Geometry A+B search, 1D collision detector, cross-chapter homology finder, vector axes, and 2D PCA SVG mapper. |
 
 ---
