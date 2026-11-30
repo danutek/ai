@@ -14,13 +14,9 @@ In astrophysics, **carbon burning** inside massive stars ($600\text{ million to 
 
 Neon-20 is forged directly out of carbon ash before still higher temperatures drive the star toward neon burning and eventually a supernova.
 
-Modern frontier model engineering echoes this exact parent-to-child generational pattern. Inside the **Gemini 4** family, for example, heavy foundational runs act as the furnace that forges leaner, faster offspring:
+Modern frontier model engineering echoes this exact parent-to-child generational pattern. Inside the element-named **Gemini 4** family—spanning deep long-horizon reasoning tiers like **Carbon** alongside faster, leaner, cost-efficient tiers such as **Argon**, **Neon**, and **Hydrogen**—heavier frontier runs act as the furnace that forges leaner, faster offspring capable of matching or outperforming heavier deliberation under tighter token budgets and tunable thinking effort.
 
-* **Gemini 4 Argon:** The foundational pre-training base.
-* **Gemini 4 Carbon:** Built atop Argon and pushed toward deep, long-horizon reasoning.
-* **Gemini 4 Neon & Hydrogen:** Adapted from Carbon into faster, leaner, cost-efficient tiers capable of matching or outperforming heavier deliberation under tighter token budgets and tunable thinking effort.
-
-The same structural pattern recurs across frontier labs—such as OpenAI’s transition from heavy flagships and previews to leaner `mini` and `nano` tiers, and Anthropic’s hierarchy from flagship reasoning models down to faster subagent models. In every case, heavy parent models become the curriculum and geometric template for lighter offspring.
+The same architectural distillation pattern recurs across frontier labs—such as OpenAI’s transition from heavy flagships and previews to leaner `mini` and `nano` tiers, and Anthropic’s hierarchy from flagship reasoning models down to faster subagent models. In every case, heavy parent models become the curriculum and geometric template for lighter offspring.
 
 ---
 

@@ -212,10 +212,47 @@ def cmd_axis(conn, args) -> None:
 
     # Midpoint passages sitting closest to 0.0 (dialectical synthesis!)
     mid = sorted(scored, key=lambda item: abs(item[0]))[: args.top]
-    print(f"\n  ◆ Dialectical Midpoint (nearest 0.0 between {args.pole_a} & {args.pole_b}):")
+    print(f"\n  ◆ Nearest 0.0 Between {args.pole_a} & {args.pole_b}:")
     for proj, ch, sec, content in mid:
         print(f"    {proj:+.4f}  [Ch {ch:>8}] {sec} — {snippet(content, 120)}")
-    print()
+
+    # Permutation baseline: check how tightly the observed poles separate vs. shuffled tags,
+    # AND how often the top midpoint chunk lands as close to 0.0 on random axes!
+    rng = random.Random(42)
+    all_vecs = [parse_pg_vec(emb_raw) for _, _, _, emb_raw in rows]
+    n_a = conn.execute(
+        "SELECT COUNT(*) FROM chunks WHERE %s = ANY(thinkers) OR %s = ANY(themes) OR chapter_num = %s;",
+        (args.pole_a.lower(), args.pole_a.lower(), args.pole_a.lower()),
+    ).fetchone()[0]
+    n_b = conn.execute(
+        "SELECT COUNT(*) FROM chunks WHERE %s = ANY(thinkers) OR %s = ANY(themes) OR chapter_num = %s;",
+        (args.pole_b.lower(), args.pole_b.lower(), args.pole_b.lower()),
+    ).fetchone()[0]
+
+    # Observed axis separation: mean projection of A minus mean projection of B
+    obs_spread = scored[0][0] - scored[-1][0]
+    top_mid_idx = min(range(len(all_vecs)), key=lambda i: abs(sum(x * y for x, y in zip(all_vecs[i], axis))))
+    obs_mid_abs = abs(sum(x * y for x, y in zip(all_vecs[top_mid_idx], axis)))
+
+    n_perm = 200
+    perm_mid_closer = 0
+    perm_min_abs = []
+    d = len(all_vecs[0])
+    for _ in range(n_perm):
+        idx_a = rng.sample(range(len(all_vecs)), min(n_a, len(all_vecs)))
+        idx_b = rng.sample(range(len(all_vecs)), min(n_b, len(all_vecs)))
+        ca = l2_normalize([sum(all_vecs[i][j] for i in idx_a) / len(idx_a) for j in range(d)])
+        cb = l2_normalize([sum(all_vecs[i][j] for i in idx_b) / len(idx_b) for j in range(d)])
+        ax_p = l2_normalize([a - b for a, b in zip(ca, cb)])
+        p_vals = [abs(sum(x * y for x, y in zip(v, ax_p))) for v in all_vecs]
+        perm_min_abs.append(min(p_vals))
+        if p_vals[top_mid_idx] <= obs_mid_abs:
+            perm_mid_closer += 1
+
+    print(f"\n  [Statistical Check — {n_perm} shuffled-tag random axes (n_a={n_a}, n_b={n_b})]")
+    print(f"    Observed min |proj| = {obs_mid_abs:.4f} vs random-axis expected min |proj| = {sum(perm_min_abs)/n_perm:.4f}")
+    print(f"    Frequency that chunk #{top_mid_idx} lands <= {obs_mid_abs:.4f} on a random axis: {perm_mid_closer}/{n_perm} ({perm_mid_closer/n_perm*100:.1f}%)")
+    print("    (Reminder: out of N chunks, *some* chunk always lands near 0.0; inspect whether poles separate cleanly too.)\n")
 
 
 # ---------------------------------------------------------------------------

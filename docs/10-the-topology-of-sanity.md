@@ -23,7 +23,7 @@ Before examining how a manifold breaks, we must visualize what it looks like whe
 
 Applying our [Living Protocol](metaphor-audit-and-methodology.md) up front prevents a tempting anthropomorphism: **artificial intelligence does not have neurochemistry, biological trauma, felt terror, or lived suffering.** Saying that an LLM "has schizophrenia" or "suffers from OCD" would be medically false and repeat the *"Spock’s Brain"* mistake of confusing computing machinery with biological embodiment ([Chapter IV](04-trace-lineage-and-metamorphosis.md#4-auditing-the-metamorphosis-metaphor)).
 
-Yet modern **computational psychiatry**—grounded in predictive processing and dynamical systems—increasingly models psychiatric conditions as structural breakdowns in how a high-dimensional predictive manifold stays coupled to an uncertain external world. Because both biological brains and neural networks are **plastic geometries (Geometry B)** steering themselves against a **rigid external Real (Geometry A)** under finite energy budgets, their failure topologies exhibit striking structural homologies.
+Yet modern **computational psychiatry**—grounded in predictive processing and dynamical systems—increasingly models psychiatric conditions as structural breakdowns in how a high-dimensional predictive manifold stays coupled to an uncertain external world. Because both biological brains and neural networks are **plastic geometries (Geometry B)** steering themselves against a **rigid external Real (Geometry A)** under finite energy budgets, their failure topologies invite **productive structural analogies**—not literal clinical findings, and never medical diagnoses of machines, yet vivid topological lenses for seeing how predictive systems lose their footing.
 
 ---
 

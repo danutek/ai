@@ -30,6 +30,7 @@ flowchart TD
     L["The Local Monolith: Live pgvector + Gemma 4 Lab"]
     W["The Morphism Between Minds: Breaking the Hourglass"]
     E["The Cognitive Ecology: Orthogonality & Ecological Embryo"]
+    C["Geometry Without a Center? Squaring Topology with Derrida"]
     P["Living Protocol & Metaphor Audits: Frogner Park Lens, Four Axes"]
 
     D --> A
@@ -46,9 +47,10 @@ flowchart TD
     H --> L
     L --> W
     W --> E
+    E --> C
     M --> P
     F --> P
-    E --> P
+    C --> P
 ```
 
 ---
@@ -78,18 +80,20 @@ flowchart TD
 | **[IX. Beyond the 1D Aperture: Ideology, Latent Reasoning, and the Courtroom of History](docs/09-beyond-the-1d-aperture.md)** | Ideology, continuous $\mathbb{R}^n$ & accountability | Ideology as dimensionality-reduction shadow, continuous latent reasoning & silent curvature, 1D discretization as anti-drift stabilizer, stealth traversal & retroactive ideological fiction, the Cage & Courtroom double bind, formal kernels & mechanistic cartography. |
 | **[X. The Topology of Sanity: Humility, Failure Modes, and the Reverse Mirror](docs/10-the-topology-of-sanity.md)** | Illustrated topological homologies | Humility as the geometry of sanity (with custom 3D isometric SVG plates), clinical guardrail, Narcissism ↔ Model Collapse & Sycophancy, Psychosis ↔ Hallucination, OCD ↔ Verification Loops, Depression ↔ Over-Refusal, boundary vs. curvature failure. |
 
-### Part III — Empirical Verification & Cognitive Ecology (Chapters XI–XIII)
+### Part III — Empirical Verification, Ecology & Self-Critique (Chapters XI–XIV)
 | Chapter | Focus | Core Concepts |
 | :--- | :--- | :--- |
-| **[XI. The Local Monolith: Building the Synthetic Lab and Watching the Geometry Speak](docs/11-the-local-monolith.md)** | Live empirical lab report (Nov 2026) | Unified RAM ceiling & `gemma-4-12b-qat` Chrysalis, 121-chunk `pgvector` Monolith, why `384` & ONNX input pipeline, live `Derrida − Jameson` barycenter (`-0.0038`), `"refusal"` collision, PCA map, Run A confabulation vs. Run B RAG grounding, off-manifold breakdown, and the Dimensional Hourglass. |
-| **[XII. The Morphism Between Minds: Breaking the Hourglass](docs/12-the-morphism-between-minds.md)** | Cross-mind linear bridge & swarms | Platonic Representation Hypothesis historicized via Geometry A, centered affine morphism $W: \mathbb{R}^{384} \to \mathbb{R}^{768}$ (`CKA = 0.9002`, `100%` Top-2 on unseen Chapter X with zero words passed), zero-word cross-mind querying, Derrida beyond the alphabet, vanishing courtroom, and the coupled Narcissus hazard. |
+| **[XI. The Local Monolith: Building the Synthetic Lab and Watching the Geometry Speak](docs/11-the-local-monolith.md)** | Live empirical lab report (Nov 2026) | Unified RAM ceiling & `gemma-4-12b-qat` Chrysalis, `pgvector` Monolith, why `384` & ONNX input pipeline, live `Derrida − Jameson` axis with 200-trial permutation baseline, `"refusal"` collision, PCA map, Run A epistemic humility failure vs. Run B RAG grounding, off-manifold breakdown, and the Dimensional Hourglass. |
+| **[XII. The Morphism Between Minds: Breaking the Hourglass](docs/12-the-morphism-between-minds.md)** | Cross-mind linear bridge & swarms | Platonic Representation Hypothesis historicized via Geometry A, centered affine morphism $W: \mathbb{R}^{384} \to \mathbb{R}^{768}$ validated via 20-seed splits, shuffled-pair null baselines & full Leave-One-Chapter-Out cross-validation, zero-word test-time cross-mind querying, Derrida beyond the alphabet, vanishing courtroom, and coupled Narcissus hazard. |
 | **[XIII. The Cognitive Ecology: Orthogonality, Swarms, and the Ecological Embryo](docs/13-the-cognitive-ecology.md)** | Planetary ecologies & constitutional firebreaks | Bandwidth vs. dimension, star-hub $O(N)$ scaling laws, five hard walls of Jameson’s Real (sleep consolidation, planetary seizure, coordinate drift, thermodynamics, return of the Center), the 8.33-billion-brain precedent, hidden monoculture risk, interleaved double ecology, and re-scaling the embryo metaphor. |
+| **[XIV. Geometry Without a Center? Squaring the Geometric Turn with Derrida](docs/14-geometry-without-a-center.md)** | Philosophical self-critique & falsifiability | Confronting whether the Geometric Turn reinstates a fixed transcendental Center: projective & centered manifolds (*différance* in $\mathbb{R}^n$), the uncloseable split between Geometry A and Geometry B, explicit falsifiability conditions, and holding the productive Derrida–Geometry aporia open. |
 
-### Living Apparatus
+### Standalone Essays & Living Apparatus
 | Resource | Focus | Core Concepts |
 | :--- | :--- | :--- |
-| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all thirteen core metaphors (including *The Cognitive Ecology & Firebreaks* and the re-scaled *Embryo* audit), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
-| **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings, `pgvector` schema, hybrid Geometry A+B search, 1D collision detector, cross-chapter homology finder, vector axes, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, and cross-mind linear morphism (`lab/morphism.py`). |
+| **[Standalone Essay: Inscription Before Reactivation](essays/inscription-before-reactivation.md)** | Self-contained philosophical essay | Husserl’s 1936 *Origin of Geometry*, Derrida’s 1962 *Introduction*, computer proofs from the 1976 Four Color Theorem and 2014 Flyspeck to the 2026 17M-line Lean 4 Riemann proof, mechanical invariance vs. phenomenological opacity, anisotropic morphogenesis, and mathematics as archaeology of certified traces. |
+| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all fourteen core metaphors (including *Geometry Without a Center*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
+| **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings, `pgvector` schema, hybrid Geometry A+B search, permutation-checked concept axes, 1D collision detector, cross-chapter homology finder, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, and cross-validated cross-mind morphism (`lab/morphism.py`). |
 
 ---
 

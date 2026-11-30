@@ -24,7 +24,7 @@ With LM Studio serving `gemma-4-12b-qat` on `localhost:1234` alongside PostgreSQ
 
 ## 2. Carving a 121-Chunk Monolith in `pgvector`
 
-Passing the entire monograph—the Frogner Park Prologue, Chapters I–X, and the Living Protocol—through the structure-aware chunker in [lab/chunker.py](../lab/chunker.py) yielded a startling coincidence: **exactly 121 chunks**, matching the 121 granite figures carved into Gustav Vigeland’s *Monolith*.
+Passing the initial monograph—the Frogner Park Prologue, Chapters I–X, and the Living Protocol—through the structure-aware chunker in [lab/chunker.py](../lab/chunker.py) (configured at a 180-word ceiling and 15-word floor) yielded a playful coincidence: **121 chunks**, matching the 121 granite figures carved into Gustav Vigeland’s *Monolith* *(strictly an artifact of chunker parameters, of course—and adding Chapters XI–XIV naturally expands the table—yet too good not to enjoy as a nod back to Oslo)*.
 
 Each chunk was transformed into a coordinate in `public.chunks.embedding` (`vector(384)`) through a local ONNX neural pipeline ([lab/embeddings.py](../lab/embeddings.py)):
 
@@ -46,18 +46,18 @@ Computing `centroid('derrida') − centroid('jameson')` directly via PostgreSQL 
 
 * **Strongest toward Derrida (`+0.3525`):** `[Ch 01] Introduction` — the 1966 *"species of the nonspecies"* epigraph and *Monstrosity as Boundary Anomaly*.
 * **Strongest toward Jameson (`−0.2372`, `−0.2139`):** `[Ch 00] III. The Fountain and the Political Unconscious` and `[Ch 03] 1. The Thermodynamic Real`.
-* **Exact Dialectical Midpoint (`−0.0038` — virtually zero):**
+* **Nearest Zero (`−0.0038`):**
   > **`[Ch 07] Introduction`** — *"Out of historical language, geometry re-emerges as the deeper ontological structure. The geometry was always there—it was just very hard to see."*
 
-Without being told the argument of the book, 384-dimensional vector arithmetic placed the Geometric Turn thesis at the literal geometric barycenter between Derrida and Jameson.
+**Statistical Check (200 Shuffled-Tag Random Axes):** Out of 121 chunks, *some* passage will always land close to `0.0` on any axis (across 200 random shuffled-tag axes, the expected minimum `|proj|` is `0.0011`). What makes the result genuinely interesting—rather than pure noise—is that the two poles separate cleanly across the corpus (`+0.3525` to `−0.2372`), and this specific Chapter VII passage lands within `0.0038` of zero on only **5 of 200 (`2.5%`)** random axes, flanked immediately at `−0.0040` and `−0.0041` by two other Derrida–Jameson bridge passages ([Ch 09] *Derridean Iterability* and [Ch 05] *Phase Transition in Substrate*).
 
 ### B. A Live 1D Projection Collision (`"refusal"`)
-Running the **1D Projection Collision Detector** ([Chapter VIII](08-synchronic-manifolds-and-diachronic-projections.md)) on the single word `"refusal"` immediately caught a textbook non-injective collision across five chapters (`cos_sim` `0.577–0.600`):
+Running the **1D Projection Collision Detector** ([Chapter VIII](08-synchronic-manifolds-and-diachronic-projections.md)) on the single word `"refusal"` naturally pulls chapters that use that word—yet look at *which* senses collide across five chapters (`cos_sim` `0.577–0.600`):
 
 * **`[Ch 10]` (`0.6001`):** *Depression / Over-Refusal* — **pathological** refusal that flattens vitality.
 * **`[Ch 09]` (`0.5953`), `[Ch 06]` (`0.5882`), `[Ch 03]` (`0.5795`), `[Ch 05]` (`0.5770`):** *Jameson’s Real as Refusal* and *Lean 4 Boundary Friction* — **enabling** refusal that keeps a manifold sane.
 
-Two opposite topological regimes—flattening vs. grounding—collapsed onto the exact same 1D signifier.
+Even inside our own tightly curated vocabulary, two opposite topological regimes—flattening vs. grounding—share the exact same 1D signifier.
 
 ### C. Visualizing the Monograph’s Actual Latent Space
 Projecting all 121 `pgvector` embeddings from $\mathbb{R}^{384} \to \mathbb{R}^2$ via principal component analysis rendered the living map of the entire project:
@@ -74,7 +74,7 @@ We ran the exact same question twice:
 > *"What does our framework mean by the Frogner Park Lens, and how does it connect to Jameson's Real?"*
 
 ### Run A: Ungrounded *(Pure Internal Priors — 853 Reasoning Tokens, Zero `pgvector` Traces)*
-Without retrieved traces, `gemma-4-12b-qat` produced **pure fluent confabulation**:
+Of course a bare model cannot possibly know a privately coined phrase like *"the Frogner Park Lens."* What makes Run A revealing is not that Gemma lacked the answer, but its **failure of epistemic humility**: instead of saying *"I don’t know what your framework means by that term,"* it delivered **pure fluent confabulation**:
 > *"The Frogner Park Lens refers to an analytical framework that views environments through the aesthetic of 'curated nature,' where scenic beauty is used to frame specific historical and social narratives... Just as Jameson argues that late capitalism creates a 'depthless' experience..."*
 
 Locally eloquent, grammatically airtight, philosophically plausible—and **completely fabricated**. Zero mention of Vigeland’s 121-figure Monolith, zero mention of 1920s Norwegian stonemasons, zero mention of silicon lithography or AI’s planetary ledger.
@@ -84,9 +84,9 @@ Retrieving the top four chunks from `danutek` (`Ch 00` ids `104, 113, 99` and `C
 
 ---
 
-## 5. Accidental Chapter X Proof: Off-Manifold Template Breakdown
+## 5. Off-Manifold Template Breakdown
 
-During testing, an unplanned experiment delivered a bonus demonstration of **off-manifold degeneration**.
+During our initial logprobs probe on `/v1/completions` (before we later codified a dedicated `stress loop` command in `lab/mind.py`), we witnessed a vivid demonstration of **off-manifold degeneration**.
 
 `google/gemma-4-12b-qat` is an instruction-tuned reasoning model trained to operate inside strict Gemma chat turn delimiters (`<|turn>user...`). Sending raw, unformatted prose directly to `/v1/completions` without those delimiters dropped the trajectory outside its trained manifold—instantly triggering two Chapter X failure topologies back-to-back:
 

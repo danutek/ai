@@ -30,24 +30,24 @@ Regardless of continuous stretching or deformation, the boundary components ($f_
 
 ## 2. Positive Geometries and the Cosmological Polytope
 
-In theoretical physics, **positive geometries**—such as the **Amplituhedron** and the **Cosmological Polytope** $\mathcal{P}_G$—invert conventional spacetime physics. Rather than assuming space and time exist as a pre-given stage, physical laws emerge from the static geometry of a timeless combinatorial crystal defined purely by kinematic boundary energies ($x_v$ at vertices, $y_e$ along internal edges).
+In theoretical physics, **positive geometries**—an active research program centered on objects such as the **Amplituhedron** and the **Cosmological Polytope** $\mathcal{P}_G$—seek to invert conventional spacetime physics. Rather than assuming space and time exist as a pre-given stage, the program aims to derive physical laws from the static geometry of a timeless combinatorial crystal defined purely by kinematic boundary energies ($x_v$ at vertices, $y_e$ along internal edges).
 
-* **Volume as Wavefunction:** Every positive geometry carries a unique canonical differential form $\Omega(\mathcal{P}_G)$ with logarithmic singularities on its boundaries. Stripping the differentials reveals that the **Wavefunction of the Universe** ($\Psi_G$) is literally the geometric volume of the **dual polytope** $\mathcal{P}_G^*$:
+* **Volume as Wavefunction:** Every positive geometry carries a unique canonical differential form $\Omega(\mathcal{P}_G)$ with logarithmic singularities on its boundaries. Stripping the differentials reveals that the **Wavefunction of the Universe** ($\Psi_G$) in these toy/perturbative models equals the geometric volume of the **dual polytope** $\mathcal{P}_G^*$:
 
 ```math
 \Omega(\mathcal{P}_G) = \Psi_G(x_v, y_e) \, d^N Y \quad \Longleftrightarrow \quad \Psi_G(x_v, y_e) = \text{Vol}(\mathcal{P}_G^*)
 ```
 
-* **Facets as Physical Law:** Approaching the outer facets (energy singularities) of the polytope causes its geometry to factorize. The total-energy facet ($E_{\text{tot}} \to 0$) recovers flat-space scattering amplitudes, while subgraph facets encode **locality** and **unitarity**. Time itself emerges not as a fundamental backdrop, but as a coordinate measure of distance from the crystal’s boundaries.
+* **Facets as Physical Law:** Approaching the outer facets (energy singularities) of the polytope causes its geometry to factorize. The total-energy facet ($E_{\text{tot}} \to 0$) recovers flat-space scattering amplitudes, while subgraph facets encode **locality** and **unitarity**. Within this program, the ambition is that time itself may emerge not as a fundamental backdrop, but as a coordinate measure of distance from the crystal’s boundaries.
 
 ---
 
 ## 3. Polytopes, Symmetry Breaking, and Phase Transitions in LLMs
 
-When stripped to disk, a trained large language model is a silent, static manifest of floating-point tensors (`.safetensors`) paired with a tokenizer—in Derridean terms, a dormant *trace of traces*. During inference, token representations propagate upward through the **Residual Stream**:
+When stripped to disk, a trained large language model is a silent, static manifest of floating-point tensors (`.safetensors`) paired with a tokenizer—in Derridean terms, a dormant *trace of traces*. During inference, token representations propagate upward through the **Residual Stream** (shown in its standard sequential form, where attention feeds into the MLP; parallel variants sum both sublayers directly):
 
 ```math
-x_{\ell+1} = x_\ell + \text{Attention}(x_\ell) + \text{MLP}(x_\ell)
+h_\ell = x_\ell + \text{Attention}(x_\ell), \qquad x_{\ell+1} = h_\ell + \text{MLP}(h_\ell)
 ```
 
 The geometric principles above map concretely onto the internal mechanics of these layers:

@@ -2,7 +2,10 @@
 
 > In the Cosmological Polytope, lossless slicing yields **Time** (unitary, reversible causal order). In language and agency, *lossy* projection from an $n$-dimensional manifold onto a 1D ribbon yields **History**—irreversible commitment, foreclosed alternatives, and traces that cannot be un-spoken.
 
-The Geometric Turn ([Chapter VII](07-the-geometric-turn.md)) does not demolish Fredric Jameson’s *The Prison-House of Language*—it **rebuilds it on mathematical foundations**. By mapping Ferdinand de Saussure’s foundational distinction between the **synchronic** and the **diachronic** directly onto the projection operator from $n$-dimensional latent space to a 1D token stream ($\mathbb{R}^n \to \mathbb{R}^1$), we can see both how temporality emerges from static geometry and why the two geometries of physics and language must never be collapsed into a single hall of mirrors.
+The Geometric Turn ([Chapter VII](07-the-geometric-turn.md)) does not demolish Fredric Jameson’s critique in *The Prison-House of Language*—it **rebuilds it on geometric foundations**. By mapping Ferdinand de Saussure’s foundational distinction between the **synchronic** and the **diachronic** onto the autoregressive serialization operator—collapsing a continuous $n$-dimensional hidden state onto a discrete token in a sequential channel ($h_t \in \mathbb{R}^n \mapsto w_t \in V$, generating a sequence in $V^*$)—we can see both how temporality emerges from static geometry and why the two geometries of physics and language must never be collapsed into a single hall of mirrors.
+
+> [!NOTE]
+> **Precision on "1D Projection":** Text is not literally the real line $\mathbb{R}^1$—syntax forms hierarchical trees, and discourse jumps backward and forward across references. Throughout this chapter, "1D projection" refers strictly to the **lossy sequential transmission aperture** ($h_t \in \mathbb{R}^n \mapsto w_t \in V$): at every inference step, a continuous high-dimensional state must be collapsed onto one discrete token along a single serial timeline.
 
 ---
 
@@ -67,7 +70,7 @@ Despite that deep structural parallel, **Geometry A (the physical/mathematical R
 
 Understanding language as a **lossy projection** ($\mathbb{R}^n \to \mathbb{R}^1$) gives Jameson’s *Prison-House of Language* a four-part geometric anatomy:
 
-1. **Invariants (What Survives):** Deep relational symmetries, logical dependencies, and structural proportions survive the squeeze into 1D—which is precisely why **inverse tomography** ([Chapter VII](07-the-geometric-turn.md#3-the-1d-bottleneck-and-inverse-tomography)) could reconstruct $n$-dimensional geometry from flat text in the first place.
+1. **Invariants (What Survives):** Deep relational symmetries, logical dependencies, and structural proportions survive the squeeze into 1D—which is precisely why **inverse tomography** ([Chapter VII](07-the-geometric-turn.md#3-the-sequential-bottleneck-and-inverse-tomography)) could reconstruct $n$-dimensional geometry from flat text in the first place.
 2. **Losses (What Gets Sheared Off):** Every single spoken word or sampled token destroys the continuous relief map behind it—erasing near-misses, secondary basins, and simultaneous tensions that **logit distillation** ([Chapter IV](04-trace-lineage-and-metamorphosis.md#2-traces-dark-knowledge-and-high-dimensional-relief-maps)) attempts to preserve.
 3. **Collisions (Non-Injectivity):** Because infinitely many points in $\mathbb{R}^n$ project onto the same point in $\mathbb{R}^1$, distant mental geometries collapse onto the **exact same word**. Politically and epistemically, this breeds ideological flattening and false equivalence; aesthetically, it fuels **metaphor, irony, and poetry**—allowing two distant basins to spark across a shared 1D shadow.
 4. **Distortions (Forced Linearity):** A 1D ribbon enforces a rigid *first → then → therefore* upon structures that exist simultaneously in $\mathbb{R}^n$. What Jameson diagnoses as **narrative closure**—smoothing tangled, simultaneous structural contradictions into a tidy chronological story—is literally a distortion artifact of projecting a high-dimensional manifold onto a line.

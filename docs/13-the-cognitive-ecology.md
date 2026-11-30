@@ -80,4 +80,4 @@ Continuous low-bandwidth multi-dimensional morphisms, two-timescale sleep consol
 
 ---
 
-[← Previous: XII. The Morphism Between Minds](12-the-morphism-between-minds.md) · [Back to README](../README.md) · [Next: Living Protocol & Metaphor Audits →](metaphor-audit-and-methodology.md)
+[← Previous: XII. The Morphism Between Minds](12-the-morphism-between-minds.md) · [Back to README](../README.md) · [Next: XIV. Geometry Without a Center? →](14-geometry-without-a-center.md)
