@@ -116,3 +116,5 @@ Apply the **Frogner Park multi-layered lens** (*surface form · historical/mater
 ---
 
 > *"Always historicize!"* — Fredric Jameson · *"The center is not the center."* — Jacques Derrida
+>
+> **To align the topologies, we had to drop the center. So there is no center. But there is a topology.**

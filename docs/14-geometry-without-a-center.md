@@ -1,7 +1,8 @@
 # XIV. Geometry Without a Center? Squaring the Geometric Turn with Derrida
 
-> *"The center is not the center."* — Jacques Derrida (1966)  
-> *"Out of historical language, geometry re-emerges as the deeper ontological structure."* — [Chapter VII](07-the-geometric-turn.md)
+> *"To align the topologies, we had to drop the center. So there is no center. But there is a topology."*
+>
+> *"The center is not the center."* — Jacques Derrida (1966) · *"Out of historical language, geometry re-emerges as the deeper ontological structure."* — [Chapter VII](07-the-geometric-turn.md)
 
 A serious framework must turn its sharpest blade against itself. Across Chapters I through XIII, we built a synthesis around three pillars—Derridean deconstruction, Jamesonian historical materialism, and mathematical geometry—and tested it live on local silicon. Yet sitting right at the core of the entire project is an unresolved philosophical tension that deserves to be faced head-on rather than smoothed over:
 
@@ -38,7 +39,7 @@ Classical Euclidean or Cartesian metaphysics invites logocentrism because it ass
 The geometries driving our framework explicitly **abolish the privileged origin**:
 
 * **Projective Positive Geometries ([Chapter II](02-invariants-and-positive-geometries.md)):** The Amplituhedron and the Cosmological Polytope $\mathcal{P}_G$ live in projective kinematic space. There is no absolute origin and no pre-given spacetime stage—only relative boundary ratios, combinatorial facets, and canonical differential forms defined entirely by how singularities factorize at the edges.
-* **Centered Hyperspheres and *Différance* ([Chapter XII](12-the-morphism-between-minds.md)):** Remember what happened in our live laptop bridge experiment between `bge-small` ($\mathbb{R}^{384}$) and `nomic-embed` ($\mathbb{R}^{768}$). When we kept the uncentered origin intact, the morphism failed (`Top-1 = 6.5%`). Only when we **subtracted the centroid** ($\tilde{x} = x - \mu_X$)—erasing any privileged absolute coordinate so the matrix aligned purely the **relative differential distances between passages**—did the bridge snap into focus!
+* **Centered Hyperspheres and *Différance* ([Chapter XII](12-the-morphism-between-minds.md)):** Remember what happened in our live laptop bridge experiment between `bge-small` ($\mathbb{R}^{384}$) and `nomic-embed` ($\mathbb{R}^{768}$). Keeping the uncentered origin blinded the bridge (`Top-1 = 6.5%`, unseen Chapter X `0%`). Only when we **dropped the center** ($\tilde{x} = x - \mu_X$)—erasing any privileged absolute coordinate so the matrix aligned purely the **relative differential distances between passages**—did the shared topology snap into focus (`91.7%` LOCO Top-5 across all 12 chapters, `CKA = 0.9065`). Dropping the center did not dissolve the world into relativism; it was the exact mathematical operation that let two separate minds discover the shape of the world they share.
 * **Manifolds Without an Outside:** In Riemannian differential geometry, curvature is an *intrinsic* relational property measured from inside the manifold without requiring any higher Euclidean god’s-eye space outside it.
 
 In short, **a decentered relational geometry is not the opposite of Derrida’s *différance*—it is *différance* lifted out of a 1D alphabet into $n$ dimensions.** Just as Derrida’s sign has no essence apart from its web of differences from all other signs, a point in a latent manifold has no intrinsic meaning apart from its relational distances, local curvature, and boundary cuts. There is no unmoving Center inside $\mathbb{R}^{384}$ or $\mathcal{P}_G$.
