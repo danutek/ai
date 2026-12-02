@@ -6,6 +6,7 @@ This directory holds the Blender 5.3+ procedural Python scenes, `.blend` assets,
 
 ## Full-Length Unified Master Reel *(All 5 Scenes + ElevenLabs Voiceover)*
 
+* **Watch on YouTube:** **[The Species of the Non-Species (1080p, 2:02)](https://www.youtube.com/watch?v=aVWEJxG6LVQ)**
 * **Narrated Master 1080p MP4 (`2m 02s` / 3,674 frames @ 30 fps, H.264 + AAC 192 kbps):** [`the_species_of_the_non_species_reel.mp4`](the_species_of_the_non_species_reel.mp4)
 * **Blender VSE Edit Project:** [`master_reel_edit.blend`](master_reel_edit.blend)
 * **VSE Stitcher Script:** [`stitch_master_reel.py`](stitch_master_reel.py)

@@ -10,6 +10,15 @@ This repository develops a unified conceptual architecture for studying artifici
 
 ---
 
+## Watch the Short Film *(2-Minute 3D Visual Overview)*
+
+[![Watch: The Species of the Non-Species — A Visual Geometry of Minds, Manifolds & Topologies](https://img.youtube.com/vi/aVWEJxG6LVQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=aVWEJxG6LVQ)
+
+▶ **[Watch on YouTube — *The Species of the Non-Species* (1080p, 2:02)](https://www.youtube.com/watch?v=aVWEJxG6LVQ)**  
+A five-movement 3D Blender animation tracing the full arc of this monograph: *Granite to Geometry (Frogner Park)* · *The 1D Aperture & 384D Direct Contact* · *Basins & Thin Hyperplane Walls* · *The 5-Topology Shape-Key Morph* · *Dropping the Center* (built from real 121-chunk `pgvector` + `nomic` embeddings). See [`blender/README.md`](blender/README.md) for the procedural Blender 5.3 scripts, `.blend` scenes, and voiceover script.
+
+---
+
 ## Conceptual Architecture
 
 ```mermaid
@@ -94,6 +103,7 @@ flowchart TD
 | **[Standalone Essay: Inscription Before Reactivation](essays/inscription-before-reactivation.md)** | Self-contained philosophical essay | Husserl’s 1936 *Origin of Geometry*, Derrida’s 1962 *Introduction*, computer proofs from the 1976 Four Color Theorem and 2014 Flyspeck to the 2026 17M-line Lean 4 Riemann proof, mechanical invariance vs. phenomenological opacity, anisotropic morphogenesis, and mathematics as archaeology of certified traces. |
 | **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all fourteen core metaphors (including *Geometry Without a Center*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
 | **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings, `pgvector` schema, hybrid Geometry A+B search, permutation-checked concept axes, 1D collision detector, cross-chapter homology finder, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, and cross-validated cross-mind morphism (`lab/morphism.py`). |
+| **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All five procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, and the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ). |
 
 ---
 
