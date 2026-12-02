@@ -84,9 +84,9 @@ Modern **Geometric Deep Learning (GDL)** (Bronstein, Bruna, Cohen, and Veličkov
 
 | Structural Axis | Geometric Deep Learning (Erlangen Programme) | Positive Geometry (Arkani-Hamed / Lam / Sturmfels) |
 | :--- | :--- | :--- |
-| **Ambient Space** | Metric spaces, Riemannian manifolds, graphs, and group-action bundles. | Real semialgebraic varieties, projective spaces $\mathbb{P}^d$, Grassmannians; no metric assumed upfront. |
-| **Invariance Mechanism** | Algebraic group representations $\rho(g)$ enforcing equivariance $F(\rho(g)x) = \rho'(g)F(x)$ and invariant pooling. | Boundary stratification, logarithmic singularities, and recursive residue cancellation. |
-| **Core Object** | Learned maps $f: \mathcal{X}(\Omega) \to \mathcal{Y}$ and dynamical flows across layers ($\dot{x} \approx f(x)$). | Static global meromorphic top-form $\Omega(X, X_{\ge 0})$ uniquely fixed by boundary combinatorics. |
+| **Ambient Space** | Metric spaces, Riemannian manifolds, graphs, and group-action bundles. | Real semialgebraic varieties, projective spaces $`\mathbb{P}^d`$, Grassmannians; no metric assumed upfront. |
+| **Invariance Mechanism** | Algebraic group representations $`\rho(g)`$ enforcing equivariance $`F(\rho(g)x) = \rho'(g)F(x)`$ and invariant pooling. | Boundary stratification, logarithmic singularities, and recursive residue cancellation. |
+| **Core Object** | Learned maps $`f: \mathcal{X}(\Omega) \to \mathcal{Y}`$ and dynamical flows across layers ($`\dot{x} \approx f(x)`$). | Static global meromorphic top-form $`\Omega(X, X_{\ge 0})`$ uniquely fixed by boundary combinatorics. |
 
 **The Strict Guardrail:** A trained Transformer is **not** literally an amplituhedron. Its residual stream is a discrete dynamical trajectory across layers rather than a recursive residue traversal down a boundary lattice, and its training objective does not natively optimize a meromorphic canonical form $\Omega$. Using a probability simplex inside softmax does not by itself turn a layer into a positive geometry.
 
