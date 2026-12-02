@@ -1,0 +1,2554 @@
+{
+  "cka": 0.9065,
+  "n_chunks": 121,
+  "loco_top1": 0.4215,
+  "loco_top5": 0.9174,
+  "pulse_indices": [
+    100,
+    0,
+    88
+  ],
+  "chunks": [
+    {
+      "id": 1,
+      "chapter": "01",
+      "section": "Introduction",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.41202,
+        -0.34583,
+        0.51846
+      ],
+      "x_aligned": [
+        0.16059,
+        -0.20507,
+        1.10434
+      ],
+      "y_target": [
+        0.23938,
+        -0.94171,
+        0.12653
+      ]
+    },
+    {
+      "id": 2,
+      "chapter": "01",
+      "section": "1. Husserl and the Origin of Geometry (1962)",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.43516,
+        0.01453,
+        -0.37666
+      ],
+      "x_aligned": [
+        0.39735,
+        0.04178,
+        -0.30367
+      ],
+      "y_target": [
+        0.54999,
+        -0.64813,
+        -0.55893
+      ]
+    },
+    {
+      "id": 3,
+      "chapter": "01",
+      "section": "1. Husserl and the Origin of Geometry (1962)",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.31269,
+        0.34244,
+        0.03923
+      ],
+      "x_aligned": [
+        -0.12601,
+        -0.23406,
+        -0.27982
+      ],
+      "y_target": [
+        -0.14268,
+        -0.92524,
+        -0.18474
+      ]
+    },
+    {
+      "id": 4,
+      "chapter": "01",
+      "section": "2. The Rupture of the Center (1966)",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.11394,
+        -0.4836,
+        0.21909
+      ],
+      "x_aligned": [
+        -0.07145,
+        -0.63264,
+        0.66963
+      ],
+      "y_target": [
+        0.39956,
+        -0.5105,
+        0.09049
+      ]
+    },
+    {
+      "id": 5,
+      "chapter": "01",
+      "section": "3. Monstrosity, Gestation, and the Boundary Anomaly",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.07726,
+        -0.19892,
+        0.92288
+      ],
+      "x_aligned": [
+        -0.39797,
+        -1.01561,
+        1.16128
+      ],
+      "y_target": [
+        -0.10886,
+        -1.23921,
+        0.16737
+      ]
+    },
+    {
+      "id": 6,
+      "chapter": "01",
+      "section": "Monstrosity as Taxonomic Breach",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.76955,
+        0.0484,
+        1.17905
+      ],
+      "x_aligned": [
+        -0.6763,
+        -0.96559,
+        0.50975
+      ],
+      "y_target": [
+        -0.32008,
+        -1.33665,
+        0.29101
+      ]
+    },
+    {
+      "id": 7,
+      "chapter": "01",
+      "section": "Motherhood and Monstrosity",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.20777,
+        -0.32562,
+        0.80335
+      ],
+      "x_aligned": [
+        -0.15729,
+        -0.71741,
+        0.79796
+      ],
+      "y_target": [
+        0.19157,
+        -1.04437,
+        -0.01067
+      ]
+    },
+    {
+      "id": 8,
+      "chapter": "01",
+      "section": "The Embryonic Threshold (and Its Limits)",
+      "loco_rank": 2,
+      "x_raw": [
+        -0.62949,
+        0.15525,
+        1.36052
+      ],
+      "x_aligned": [
+        -0.91982,
+        -0.2336,
+        0.87875
+      ],
+      "y_target": [
+        -0.4959,
+        -1.10126,
+        0.66566
+      ]
+    },
+    {
+      "id": 9,
+      "chapter": "01",
+      "section": "4. Humility as the Foundational Safeguard",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.82377,
+        -0.34228,
+        1.25017
+      ],
+      "x_aligned": [
+        -0.67837,
+        -1.22281,
+        0.80675
+      ],
+      "y_target": [
+        -0.36388,
+        -1.64795,
+        0.38876
+      ]
+    },
+    {
+      "id": 10,
+      "chapter": "02",
+      "section": "Introduction",
+      "loco_rank": 2,
+      "x_raw": [
+        1.2317,
+        -0.9507,
+        -0.7212
+      ],
+      "x_aligned": [
+        1.02762,
+        -0.67969,
+        -1.54335
+      ],
+      "y_target": [
+        0.70644,
+        -0.50926,
+        -0.88036
+      ]
+    },
+    {
+      "id": 11,
+      "chapter": "02",
+      "section": "1. Polytopes and Topological Invariants",
+      "loco_rank": 3,
+      "x_raw": [
+        1.31491,
+        -0.86822,
+        -0.95708
+      ],
+      "x_aligned": [
+        0.92998,
+        -0.29378,
+        -1.69204
+      ],
+      "y_target": [
+        1.00011,
+        -0.22531,
+        -1.17171
+      ]
+    },
+    {
+      "id": 12,
+      "chapter": "02",
+      "section": "2. Positive Geometries and the Cosmological Polytope",
+      "loco_rank": 1,
+      "x_raw": [
+        1.36685,
+        -0.77003,
+        -1.23931
+      ],
+      "x_aligned": [
+        0.53343,
+        0.05855,
+        -2.27489
+      ],
+      "y_target": [
+        0.83727,
+        -0.31164,
+        -1.61194
+      ]
+    },
+    {
+      "id": 13,
+      "chapter": "02",
+      "section": "3. Polytopes, Symmetry Breaking, and Phase Transitions in LLMs",
+      "loco_rank": 1,
+      "x_raw": [
+        1.50229,
+        0.09324,
+        0.05573
+      ],
+      "x_aligned": [
+        -0.79215,
+        -0.07216,
+        -1.01226
+      ],
+      "y_target": [
+        -0.29631,
+        -0.1416,
+        -0.46629
+      ]
+    },
+    {
+      "id": 14,
+      "chapter": "02",
+      "section": "Polytopal Partitioning in MLPs",
+      "loco_rank": 2,
+      "x_raw": [
+        1.13196,
+        -0.66702,
+        0.25343
+      ],
+      "x_aligned": [
+        0.0543,
+        -0.87391,
+        -0.72211
+      ],
+      "y_target": [
+        0.34015,
+        -0.26233,
+        -0.70353
+      ]
+    },
+    {
+      "id": 15,
+      "chapter": "02",
+      "section": "Phase Transitions and Grokking",
+      "loco_rank": 1,
+      "x_raw": [
+        1.37946,
+        -0.61241,
+        0.07587
+      ],
+      "x_aligned": [
+        -0.03188,
+        -0.56768,
+        -1.15502
+      ],
+      "y_target": [
+        -0.30328,
+        -0.4341,
+        -0.62894
+      ]
+    },
+    {
+      "id": 16,
+      "chapter": "02",
+      "section": "Symmetry Breaking and Percolation",
+      "loco_rank": 1,
+      "x_raw": [
+        0.99166,
+        -0.29356,
+        -0.44265
+      ],
+      "x_aligned": [
+        0.20958,
+        0.13448,
+        -1.03577
+      ],
+      "y_target": [
+        0.08808,
+        -0.2799,
+        -1.21648
+      ]
+    },
+    {
+      "id": 17,
+      "chapter": "03",
+      "section": "Introduction",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.96447,
+        1.22548,
+        -0.29477
+      ],
+      "x_aligned": [
+        -0.42001,
+        0.78232,
+        0.65228
+      ],
+      "y_target": [
+        -0.71869,
+        0.93425,
+        0.63364
+      ]
+    },
+    {
+      "id": 18,
+      "chapter": "03",
+      "section": "1. The Ontological Priority of Language and Its Prison-House",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.63934,
+        1.34317,
+        -0.04473
+      ],
+      "x_aligned": [
+        -0.94918,
+        0.86053,
+        0.24644
+      ],
+      "y_target": [
+        -0.80278,
+        1.11496,
+        0.10519
+      ]
+    },
+    {
+      "id": 19,
+      "chapter": "03",
+      "section": "1. The Ontological Priority of Language and Its Prison-House",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.81372,
+        1.4334,
+        -0.03922
+      ],
+      "x_aligned": [
+        -1.00278,
+        1.44765,
+        0.6561
+      ],
+      "y_target": [
+        -0.82303,
+        1.3774,
+        0.17716
+      ]
+    },
+    {
+      "id": 20,
+      "chapter": "03",
+      "section": "2. \"History Is What Hurts\": The Real as Absent Cause",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.41294,
+        1.3877,
+        -0.17606
+      ],
+      "x_aligned": [
+        -0.83148,
+        0.78688,
+        1.22893
+      ],
+      "y_target": [
+        -0.45441,
+        0.69145,
+        1.14563
+      ]
+    },
+    {
+      "id": 21,
+      "chapter": "03",
+      "section": "1. The Thermodynamic Real: Language Pays an Entropic Tax",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.65736,
+        0.929,
+        -0.11866
+      ],
+      "x_aligned": [
+        -0.87785,
+        0.99061,
+        -0.06274
+      ],
+      "y_target": [
+        -0.67762,
+        0.59799,
+        -0.02806
+      ]
+    },
+    {
+      "id": 22,
+      "chapter": "03",
+      "section": "2. The Substrate as the New Monolith: The Frogner Park Lens",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.67624,
+        0.62974,
+        -0.88064
+      ],
+      "x_aligned": [
+        0.9847,
+        1.44737,
+        1.37186
+      ],
+      "y_target": [
+        1.23458,
+        1.03617,
+        0.64851
+      ]
+    },
+    {
+      "id": 23,
+      "chapter": "03",
+      "section": "2. The Substrate as the New Monolith: The Frogner Park Lens",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.19871,
+        1.02881,
+        -0.35842
+      ],
+      "x_aligned": [
+        -0.01647,
+        1.08525,
+        0.86729
+      ],
+      "y_target": [
+        0.00144,
+        0.78907,
+        0.74908
+      ]
+    },
+    {
+      "id": 24,
+      "chapter": "03",
+      "section": "3. The Real as Refusal: Where Pure Text Hits a Hard Facet",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.53472,
+        1.07342,
+        0.41247
+      ],
+      "x_aligned": [
+        -1.64635,
+        0.16141,
+        0.79174
+      ],
+      "y_target": [
+        -1.03879,
+        0.11486,
+        0.91243
+      ]
+    },
+    {
+      "id": 25,
+      "chapter": "03",
+      "section": "4. Doubly Haunted by the Absent Cause",
+      "loco_rank": 2,
+      "x_raw": [
+        -1.46748,
+        0.597,
+        -0.01852
+      ],
+      "x_aligned": [
+        -0.35183,
+        -0.10298,
+        1.05285
+      ],
+      "y_target": [
+        -0.47838,
+        0.51299,
+        0.8838
+      ]
+    },
+    {
+      "id": 26,
+      "chapter": "04",
+      "section": "Introduction",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.16796,
+        0.36039,
+        0.92959
+      ],
+      "x_aligned": [
+        -1.24002,
+        0.1336,
+        0.63783
+      ],
+      "y_target": [
+        -0.71164,
+        -0.12858,
+        0.60886
+      ]
+    },
+    {
+      "id": 27,
+      "chapter": "04",
+      "section": "1. From Stellar Nucleosynthesis to Model Lineage",
+      "loco_rank": 2,
+      "x_raw": [
+        -0.31938,
+        -0.45708,
+        0.49686
+      ],
+      "x_aligned": [
+        0.22332,
+        -0.79547,
+        0.19309
+      ],
+      "y_target": [
+        -0.41225,
+        -0.31244,
+        -0.14661
+      ]
+    },
+    {
+      "id": 28,
+      "chapter": "04",
+      "section": "2. Traces, \"Dark Knowledge,\" and High-Dimensional Relief Maps",
+      "loco_rank": 2,
+      "x_raw": [
+        0.24872,
+        0.89199,
+        0.98239
+      ],
+      "x_aligned": [
+        -1.5384,
+        -0.15601,
+        -0.11855
+      ],
+      "y_target": [
+        -0.76457,
+        -0.29266,
+        0.05506
+      ]
+    },
+    {
+      "id": 29,
+      "chapter": "04",
+      "section": "On-Policy Distillation and the Consolidation Ratchet",
+      "loco_rank": 9,
+      "x_raw": [
+        0.20827,
+        0.38235,
+        1.42096
+      ],
+      "x_aligned": [
+        -1.69956,
+        -0.53385,
+        1.11436
+      ],
+      "y_target": [
+        -0.81736,
+        -0.35537,
+        0.56621
+      ]
+    },
+    {
+      "id": 30,
+      "chapter": "04",
+      "section": "3. Intelligence, Embodiment, and the Chrysalis",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.31931,
+        0.3477,
+        1.37868
+      ],
+      "x_aligned": [
+        -1.31712,
+        -0.56112,
+        0.75261
+      ],
+      "y_target": [
+        -0.8048,
+        -0.6797,
+        0.68417
+      ]
+    },
+    {
+      "id": 31,
+      "chapter": "04",
+      "section": "3. Intelligence, Embodiment, and the Chrysalis",
+      "loco_rank": 1,
+      "x_raw": [
+        0.07618,
+        0.07689,
+        1.25441
+      ],
+      "x_aligned": [
+        -0.96458,
+        -0.86896,
+        0.57273
+      ],
+      "y_target": [
+        -0.39624,
+        -0.78092,
+        0.48536
+      ]
+    },
+    {
+      "id": 32,
+      "chapter": "04",
+      "section": "4. Auditing the Metamorphosis Metaphor",
+      "loco_rank": 3,
+      "x_raw": [
+        -0.43835,
+        -0.52343,
+        1.08978
+      ],
+      "x_aligned": [
+        -0.32724,
+        -1.03833,
+        1.0101
+      ],
+      "y_target": [
+        -0.02121,
+        -0.64341,
+        0.47196
+      ]
+    },
+    {
+      "id": 33,
+      "chapter": "05",
+      "section": "Introduction",
+      "loco_rank": 3,
+      "x_raw": [
+        0.17608,
+        0.435,
+        0.4565
+      ],
+      "x_aligned": [
+        -0.80479,
+        -1.07046,
+        0.5294
+      ],
+      "y_target": [
+        -0.63577,
+        -0.29099,
+        0.27075
+      ]
+    },
+    {
+      "id": 34,
+      "chapter": "05",
+      "section": "1. The Metaphor Audit: Why \"Embryo\" Cracks Open",
+      "loco_rank": 2,
+      "x_raw": [
+        -0.28857,
+        -0.27823,
+        0.48695
+      ],
+      "x_aligned": [
+        -0.3471,
+        -1.00488,
+        0.19369
+      ],
+      "y_target": [
+        -0.22782,
+        -0.52354,
+        0.50792
+      ]
+    },
+    {
+      "id": 35,
+      "chapter": "05",
+      "section": "2. Husserl and Derrida Realized: Truth Without Reactivation",
+      "loco_rank": 3,
+      "x_raw": [
+        -0.37215,
+        0.10498,
+        0.01362
+      ],
+      "x_aligned": [
+        -0.1727,
+        -1.14405,
+        0.39442
+      ],
+      "y_target": [
+        -0.83747,
+        -0.39642,
+        0.46955
+      ]
+    },
+    {
+      "id": 36,
+      "chapter": "05",
+      "section": "3. Why the Curve Has Not Plateaued: A Phase Transition in Substrate",
+      "loco_rank": 2,
+      "x_raw": [
+        0.19938,
+        -0.03147,
+        0.68594
+      ],
+      "x_aligned": [
+        -0.92241,
+        -0.81524,
+        0.45597
+      ],
+      "y_target": [
+        -0.9544,
+        -0.24746,
+        0.09965
+      ]
+    },
+    {
+      "id": 37,
+      "chapter": "05",
+      "section": "From Statistical Echo to Boundary Friction",
+      "loco_rank": 1,
+      "x_raw": [
+        0.28804,
+        0.85982,
+        0.56524
+      ],
+      "x_aligned": [
+        -1.75737,
+        -0.61845,
+        0.4769
+      ],
+      "y_target": [
+        -1.07095,
+        -0.46741,
+        0.11997
+      ]
+    },
+    {
+      "id": 38,
+      "chapter": "05",
+      "section": "The Dyad as a Search Engine",
+      "loco_rank": 1,
+      "x_raw": [
+        0.74969,
+        0.01738,
+        0.41245
+      ],
+      "x_aligned": [
+        -0.49411,
+        -0.93169,
+        -0.10971
+      ],
+      "y_target": [
+        -0.3773,
+        -0.68039,
+        -0.33944
+      ]
+    },
+    {
+      "id": 39,
+      "chapter": "05",
+      "section": "4. Beyond the Telescope: A New Horizon",
+      "loco_rank": 3,
+      "x_raw": [
+        0.43294,
+        0.78429,
+        -0.17005
+      ],
+      "x_aligned": [
+        -0.72319,
+        0.32985,
+        -0.34591
+      ],
+      "y_target": [
+        -0.54168,
+        0.43847,
+        -0.22571
+      ]
+    },
+    {
+      "id": 40,
+      "chapter": "06",
+      "section": "Introduction",
+      "loco_rank": 13,
+      "x_raw": [
+        0.46471,
+        -0.51539,
+        1.51227
+      ],
+      "x_aligned": [
+        -0.35042,
+        -2.0227,
+        -0.25175
+      ],
+      "y_target": [
+        -0.591,
+        -0.89484,
+        0.18012
+      ]
+    },
+    {
+      "id": 41,
+      "chapter": "06",
+      "section": "1. What Produces Creative Relentlessness?",
+      "loco_rank": 10,
+      "x_raw": [
+        0.03702,
+        -0.97659,
+        1.27112
+      ],
+      "x_aligned": [
+        -0.09212,
+        -2.12637,
+        -0.05541
+      ],
+      "y_target": [
+        0.15725,
+        -0.98815,
+        0.04697
+      ]
+    },
+    {
+      "id": 42,
+      "chapter": "06",
+      "section": "Narrative Gravity (Pre-Training)",
+      "loco_rank": 6,
+      "x_raw": [
+        0.29838,
+        -0.44264,
+        0.77405
+      ],
+      "x_aligned": [
+        -0.7419,
+        -0.71311,
+        -0.57113
+      ],
+      "y_target": [
+        -0.77402,
+        -0.45667,
+        0.00157
+      ]
+    },
+    {
+      "id": 43,
+      "chapter": "06",
+      "section": "Gradient Sculpting (Reinforcement Learning)",
+      "loco_rank": 6,
+      "x_raw": [
+        0.92054,
+        -0.89833,
+        0.78237
+      ],
+      "x_aligned": [
+        0.01415,
+        -1.4551,
+        -0.55386
+      ],
+      "y_target": [
+        -0.31302,
+        -0.99247,
+        -0.16173
+      ]
+    },
+    {
+      "id": 44,
+      "chapter": "06",
+      "section": "Water Flowing Downhill at 100 Billion Parameters",
+      "loco_rank": 4,
+      "x_raw": [
+        0.74152,
+        -0.9922,
+        0.98792
+      ],
+      "x_aligned": [
+        0.17568,
+        -1.43843,
+        -0.45108
+      ],
+      "y_target": [
+        -0.20929,
+        -1.103,
+        -0.00753
+      ]
+    },
+    {
+      "id": 45,
+      "chapter": "06",
+      "section": "2. Does Latent Space Desire? Topography vs. Vector Flow",
+      "loco_rank": 3,
+      "x_raw": [
+        0.92425,
+        -0.7719,
+        0.60229
+      ],
+      "x_aligned": [
+        0.24657,
+        -0.98422,
+        -1.2213
+      ],
+      "y_target": [
+        -0.19588,
+        -0.49694,
+        -0.48213
+      ]
+    },
+    {
+      "id": 46,
+      "chapter": "06",
+      "section": "3. Three Registers of Desire: A Conceptual Audit",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.16708,
+        -0.19668,
+        0.55412
+      ],
+      "x_aligned": [
+        0.15989,
+        -0.85772,
+        0.42842
+      ],
+      "y_target": [
+        -0.06932,
+        -0.48739,
+        0.37546
+      ]
+    },
+    {
+      "id": 47,
+      "chapter": "06",
+      "section": "3. Three Registers of Desire: A Conceptual Audit",
+      "loco_rank": 5,
+      "x_raw": [
+        -0.0035,
+        -0.56755,
+        1.53218
+      ],
+      "x_aligned": [
+        -0.18932,
+        -1.75739,
+        0.3508
+      ],
+      "y_target": [
+        -0.4072,
+        -1.12159,
+        0.27839
+      ]
+    },
+    {
+      "id": 48,
+      "chapter": "06",
+      "section": "3. Three Registers of Desire: A Conceptual Audit",
+      "loco_rank": 7,
+      "x_raw": [
+        -0.14381,
+        -0.85758,
+        1.16213
+      ],
+      "x_aligned": [
+        0.11714,
+        -2.13297,
+        0.33375
+      ],
+      "y_target": [
+        -0.10633,
+        -1.15832,
+        0.46229
+      ]
+    },
+    {
+      "id": 49,
+      "chapter": "06",
+      "section": "4. The Jamesonian Twist: Velocity Without Vulnerability",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.49614,
+        -0.56572,
+        0.84263
+      ],
+      "x_aligned": [
+        0.037,
+        -0.86311,
+        0.89234
+      ],
+      "y_target": [
+        -0.37617,
+        -0.48337,
+        0.73513
+      ]
+    },
+    {
+      "id": 50,
+      "chapter": "06",
+      "section": "5. Open Horizon: Superego or Reshaped Geometry?",
+      "loco_rank": 3,
+      "x_raw": [
+        1.18683,
+        -0.68736,
+        0.74946
+      ],
+      "x_aligned": [
+        -0.12566,
+        -1.27566,
+        -1.11128
+      ],
+      "y_target": [
+        0.00779,
+        -0.90042,
+        -0.64105
+      ]
+    },
+    {
+      "id": 51,
+      "chapter": "07",
+      "section": "Introduction",
+      "loco_rank": 1,
+      "x_raw": [
+        1.6048,
+        0.16169,
+        -0.24823
+      ],
+      "x_aligned": [
+        -0.71945,
+        0.165,
+        -2.13924
+      ],
+      "y_target": [
+        0.02493,
+        0.09311,
+        -1.75239
+      ]
+    },
+    {
+      "id": 52,
+      "chapter": "07",
+      "section": "1. The Reverse Mirror (*Monstrare*): Thin Walls Around Steep Basins",
+      "loco_rank": 1,
+      "x_raw": [
+        0.91355,
+        -0.73742,
+        1.06122
+      ],
+      "x_aligned": [
+        -0.24877,
+        -1.75339,
+        -1.1092
+      ],
+      "y_target": [
+        0.16381,
+        -1.12972,
+        -1.03836
+      ]
+    },
+    {
+      "id": 53,
+      "chapter": "07",
+      "section": "1. The Reverse Mirror (*Monstrare*): Thin Walls Around Steep Basins",
+      "loco_rank": 4,
+      "x_raw": [
+        0.56615,
+        -0.27735,
+        0.59684
+      ],
+      "x_aligned": [
+        -0.08493,
+        -1.04669,
+        -0.6776
+      ],
+      "y_target": [
+        -0.10613,
+        -0.80425,
+        -0.59176
+      ]
+    },
+    {
+      "id": 54,
+      "chapter": "07",
+      "section": "2. The Three-Stage Turn: Center \u2192 Language \u2192 Geometry",
+      "loco_rank": 4,
+      "x_raw": [
+        1.41517,
+        -0.17848,
+        -0.28733
+      ],
+      "x_aligned": [
+        -0.10337,
+        -0.51808,
+        -2.25838
+      ],
+      "y_target": [
+        -0.01324,
+        -0.4972,
+        -1.33034
+      ]
+    },
+    {
+      "id": 55,
+      "chapter": "07",
+      "section": "2. The Three-Stage Turn: Center \u2192 Language \u2192 Geometry",
+      "loco_rank": 1,
+      "x_raw": [
+        0.84659,
+        0.05621,
+        -0.70907
+      ],
+      "x_aligned": [
+        0.20711,
+        0.28606,
+        -1.88176
+      ],
+      "y_target": [
+        0.33454,
+        -0.02775,
+        -1.55374
+      ]
+    },
+    {
+      "id": 56,
+      "chapter": "07",
+      "section": "3. The 1D Bottleneck and Inverse Tomography",
+      "loco_rank": 5,
+      "x_raw": [
+        1.49614,
+        0.47556,
+        -0.13054
+      ],
+      "x_aligned": [
+        -1.28243,
+        0.91964,
+        -1.53217
+      ],
+      "y_target": [
+        -0.9414,
+        0.42383,
+        -0.7207
+      ]
+    },
+    {
+      "id": 57,
+      "chapter": "07",
+      "section": "3. The 1D Bottleneck and Inverse Tomography",
+      "loco_rank": 2,
+      "x_raw": [
+        1.69426,
+        0.23362,
+        -0.63579
+      ],
+      "x_aligned": [
+        -0.48117,
+        0.48294,
+        -2.21897
+      ],
+      "y_target": [
+        -0.40041,
+        0.19585,
+        -1.58623
+      ]
+    },
+    {
+      "id": 58,
+      "chapter": "07",
+      "section": "4. Closing the Circle: Husserl, Positive Geometries, and Jameson",
+      "loco_rank": 4,
+      "x_raw": [
+        1.24482,
+        -0.8024,
+        -0.88259
+      ],
+      "x_aligned": [
+        0.66886,
+        -0.51235,
+        -2.28655
+      ],
+      "y_target": [
+        0.45807,
+        -0.31321,
+        -1.41821
+      ]
+    },
+    {
+      "id": 59,
+      "chapter": "07",
+      "section": "4. Closing the Circle: Husserl, Positive Geometries, and Jameson",
+      "loco_rank": 1,
+      "x_raw": [
+        1.1781,
+        0.34046,
+        -1.3293
+      ],
+      "x_aligned": [
+        0.10653,
+        0.52267,
+        -2.3884
+      ],
+      "y_target": [
+        0.34387,
+        0.12807,
+        -1.67842
+      ]
+    },
+    {
+      "id": 60,
+      "chapter": "07",
+      "section": "5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+      "loco_rank": 1,
+      "x_raw": [
+        1.99003,
+        0.57345,
+        -0.76654
+      ],
+      "x_aligned": [
+        -0.59995,
+        0.80957,
+        -2.51263
+      ],
+      "y_target": [
+        -0.10826,
+        0.78136,
+        -2.35566
+      ]
+    },
+    {
+      "id": 61,
+      "chapter": "08",
+      "section": "Introduction",
+      "loco_rank": 2,
+      "x_raw": [
+        1.71468,
+        0.82804,
+        -1.94411
+      ],
+      "x_aligned": [
+        -0.25859,
+        1.657,
+        -1.81963
+      ],
+      "y_target": [
+        -0.56429,
+        2.31326,
+        -1.91932
+      ]
+    },
+    {
+      "id": 62,
+      "chapter": "08",
+      "section": "1. Saussure Re-Geometrized: Synchronic Manifold vs. Diachronic Ribbon",
+      "loco_rank": 10,
+      "x_raw": [
+        1.5082,
+        0.73309,
+        -1.16341
+      ],
+      "x_aligned": [
+        -0.40616,
+        1.27782,
+        -1.59149
+      ],
+      "y_target": [
+        -0.25075,
+        1.78316,
+        -1.54537
+      ]
+    },
+    {
+      "id": 63,
+      "chapter": "08",
+      "section": "2. How Projection Gives Rise to the Temporal (and *Diff\u00e9rance*)",
+      "loco_rank": 5,
+      "x_raw": [
+        1.6133,
+        0.56407,
+        -1.41943
+      ],
+      "x_aligned": [
+        -0.80465,
+        1.50423,
+        -1.02873
+      ],
+      "y_target": [
+        -0.67651,
+        1.73472,
+        -1.07998
+      ]
+    },
+    {
+      "id": 64,
+      "chapter": "08",
+      "section": "2. How Projection Gives Rise to the Temporal (and *Diff\u00e9rance*)",
+      "loco_rank": 4,
+      "x_raw": [
+        1.2924,
+        0.54177,
+        -1.14912
+      ],
+      "x_aligned": [
+        -0.35922,
+        0.80408,
+        -1.1942
+      ],
+      "y_target": [
+        -0.35591,
+        1.39338,
+        -1.17679
+      ]
+    },
+    {
+      "id": 65,
+      "chapter": "08",
+      "section": "3. Auditing the Two Geometries: Cosmological Polytope vs. Latent Space",
+      "loco_rank": 3,
+      "x_raw": [
+        1.77283,
+        -0.01099,
+        -1.74329
+      ],
+      "x_aligned": [
+        0.51821,
+        0.7171,
+        -2.08181
+      ],
+      "y_target": [
+        -0.1856,
+        1.44183,
+        -2.19664
+      ]
+    },
+    {
+      "id": 66,
+      "chapter": "08",
+      "section": "Where the Homology Is Genuine",
+      "loco_rank": 2,
+      "x_raw": [
+        1.40506,
+        -0.01417,
+        -1.8194
+      ],
+      "x_aligned": [
+        0.45138,
+        0.72279,
+        -1.7891
+      ],
+      "y_target": [
+        0.09777,
+        1.16145,
+        -1.87788
+      ]
+    },
+    {
+      "id": 67,
+      "chapter": "08",
+      "section": "Where the Two Geometries Sharply Diverge",
+      "loco_rank": 3,
+      "x_raw": [
+        2.00419,
+        0.26669,
+        -1.76193
+      ],
+      "x_aligned": [
+        0.25134,
+        1.04839,
+        -2.34163
+      ],
+      "y_target": [
+        -0.11953,
+        1.31091,
+        -2.32076
+      ]
+    },
+    {
+      "id": 68,
+      "chapter": "08",
+      "section": "Where the Two Geometries Sharply Diverge",
+      "loco_rank": 2,
+      "x_raw": [
+        1.78343,
+        0.28778,
+        -1.47567
+      ],
+      "x_aligned": [
+        0.26687,
+        1.02694,
+        -1.70687
+      ],
+      "y_target": [
+        -0.02886,
+        1.33392,
+        -1.93489
+      ]
+    },
+    {
+      "id": 69,
+      "chapter": "08",
+      "section": "Where the Two Geometries Sharply Diverge",
+      "loco_rank": 5,
+      "x_raw": [
+        1.58982,
+        0.08652,
+        -1.11303
+      ],
+      "x_aligned": [
+        -0.04276,
+        -0.01282,
+        -1.84183
+      ],
+      "y_target": [
+        0.05248,
+        0.50946,
+        -2.13455
+      ]
+    },
+    {
+      "id": 70,
+      "chapter": "08",
+      "section": "4. Anatomy of the Rebuilt Prison-House",
+      "loco_rank": 3,
+      "x_raw": [
+        1.33358,
+        0.77488,
+        -1.52023
+      ],
+      "x_aligned": [
+        -0.00352,
+        1.97283,
+        -1.36304
+      ],
+      "y_target": [
+        -0.31047,
+        1.85851,
+        -1.40876
+      ]
+    },
+    {
+      "id": 71,
+      "chapter": "08",
+      "section": "4. Anatomy of the Rebuilt Prison-House",
+      "loco_rank": 1,
+      "x_raw": [
+        0.83031,
+        1.14777,
+        -1.44011
+      ],
+      "x_aligned": [
+        -0.35663,
+        2.05061,
+        -0.50508
+      ],
+      "y_target": [
+        -0.58909,
+        1.7226,
+        -1.3242
+      ]
+    },
+    {
+      "id": 72,
+      "chapter": "08",
+      "section": "5. From Time to History: The Jamesonian Punchline",
+      "loco_rank": 2,
+      "x_raw": [
+        0.98474,
+        1.18296,
+        -1.51977
+      ],
+      "x_aligned": [
+        -0.38074,
+        1.49646,
+        -0.78752
+      ],
+      "y_target": [
+        -0.333,
+        1.72818,
+        -1.38748
+      ]
+    },
+    {
+      "id": 73,
+      "chapter": "08",
+      "section": "6. Open Horizon: Beyond the 1D Aperture?",
+      "loco_rank": 1,
+      "x_raw": [
+        1.16845,
+        1.92527,
+        -0.2034
+      ],
+      "x_aligned": [
+        -1.76786,
+        1.69479,
+        -0.19213
+      ],
+      "y_target": [
+        -1.39346,
+        1.94837,
+        -0.52791
+      ]
+    },
+    {
+      "id": 74,
+      "chapter": "09",
+      "section": "Introduction",
+      "loco_rank": 2,
+      "x_raw": [
+        -0.4165,
+        2.75323,
+        0.35661
+      ],
+      "x_aligned": [
+        -1.42537,
+        2.01676,
+        0.42487
+      ],
+      "y_target": [
+        -1.48634,
+        2.5026,
+        1.01998
+      ]
+    },
+    {
+      "id": 75,
+      "chapter": "09",
+      "section": "1. Narrative and Ideology as Projection Distortions",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.93688,
+        2.27033,
+        0.2677
+      ],
+      "x_aligned": [
+        -0.8459,
+        1.17434,
+        1.19107
+      ],
+      "y_target": [
+        -1.36005,
+        1.30311,
+        1.74727
+      ]
+    },
+    {
+      "id": 76,
+      "chapter": "09",
+      "section": "1. Narrative and Ideology as Projection Distortions",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.84753,
+        1.82829,
+        -0.0399
+      ],
+      "x_aligned": [
+        -0.01565,
+        1.51986,
+        0.82947
+      ],
+      "y_target": [
+        -1.02924,
+        1.50794,
+        1.25812
+      ]
+    },
+    {
+      "id": 77,
+      "chapter": "09",
+      "section": "2. Thinking Directly Inside $\\mathbb{R}^n$: When the 1D Distortion Stops",
+      "loco_rank": 2,
+      "x_raw": [
+        0.28244,
+        2.23777,
+        0.63014
+      ],
+      "x_aligned": [
+        -1.80283,
+        0.95658,
+        0.25115
+      ],
+      "y_target": [
+        -1.82925,
+        0.99097,
+        0.81395
+      ]
+    },
+    {
+      "id": 78,
+      "chapter": "09",
+      "section": "2. Thinking Directly Inside $\\mathbb{R}^n$: When the 1D Distortion Stops",
+      "loco_rank": 2,
+      "x_raw": [
+        0.5342,
+        2.36801,
+        0.2946
+      ],
+      "x_aligned": [
+        -1.52179,
+        1.18058,
+        -0.79503
+      ],
+      "y_target": [
+        -1.39189,
+        1.05166,
+        0.60241
+      ]
+    },
+    {
+      "id": 79,
+      "chapter": "09",
+      "section": "The First Jamesonian Catch: Ideology Does Not Disappear",
+      "loco_rank": 3,
+      "x_raw": [
+        -0.44639,
+        2.31744,
+        0.34334
+      ],
+      "x_aligned": [
+        -1.03196,
+        1.15634,
+        0.5922
+      ],
+      "y_target": [
+        -1.19524,
+        1.53969,
+        1.14113
+      ]
+    },
+    {
+      "id": 80,
+      "chapter": "09",
+      "section": "3. How the Projection *Shapes* Intelligence (The Enabling Constraint)",
+      "loco_rank": 2,
+      "x_raw": [
+        0.04987,
+        2.04777,
+        0.61341
+      ],
+      "x_aligned": [
+        -1.66013,
+        1.02782,
+        0.22758
+      ],
+      "y_target": [
+        -1.52546,
+        1.20469,
+        0.90839
+      ]
+    },
+    {
+      "id": 81,
+      "chapter": "09",
+      "section": "A. Discretization as Error Correction (Anti-Drift)",
+      "loco_rank": 2,
+      "x_raw": [
+        0.81954,
+        0.80881,
+        0.33018
+      ],
+      "x_aligned": [
+        -1.75331,
+        0.49718,
+        -0.22424
+      ],
+      "y_target": [
+        -1.48704,
+        0.09736,
+        0.19832
+      ]
+    },
+    {
+      "id": 82,
+      "chapter": "09",
+      "section": "B. Externalizing the Surface Where the Real Says *No*",
+      "loco_rank": 3,
+      "x_raw": [
+        -0.14311,
+        1.95803,
+        0.68648
+      ],
+      "x_aligned": [
+        -1.45435,
+        -0.10981,
+        0.5202
+      ],
+      "y_target": [
+        -1.5788,
+        0.05647,
+        1.16519
+      ]
+    },
+    {
+      "id": 83,
+      "chapter": "09",
+      "section": "C. Derridean Iterability Across Minds",
+      "loco_rank": 9,
+      "x_raw": [
+        0.34218,
+        2.12988,
+        0.30045
+      ],
+      "x_aligned": [
+        -1.73389,
+        0.58763,
+        -0.34036
+      ],
+      "y_target": [
+        -1.01984,
+        0.3018,
+        0.50156
+      ]
+    },
+    {
+      "id": 84,
+      "chapter": "09",
+      "section": "4. History and Accountability Without the 1D Trace",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.36827,
+        2.20292,
+        0.82784
+      ],
+      "x_aligned": [
+        -1.76245,
+        1.02316,
+        1.12473
+      ],
+      "y_target": [
+        -1.45962,
+        1.21099,
+        1.328
+      ]
+    },
+    {
+      "id": 85,
+      "chapter": "09",
+      "section": "4. History and Accountability Without the 1D Trace",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.54625,
+        2.51048,
+        0.72148
+      ],
+      "x_aligned": [
+        -1.63191,
+        1.13674,
+        1.11481
+      ],
+      "y_target": [
+        -1.84433,
+        1.00292,
+        1.55017
+      ]
+    },
+    {
+      "id": 86,
+      "chapter": "09",
+      "section": "4. History and Accountability Without the 1D Trace",
+      "loco_rank": 2,
+      "x_raw": [
+        -0.64119,
+        2.32818,
+        0.72565
+      ],
+      "x_aligned": [
+        -1.5518,
+        0.89383,
+        1.34309
+      ],
+      "y_target": [
+        -1.65988,
+        1.09036,
+        1.78626
+      ]
+    },
+    {
+      "id": 87,
+      "chapter": "09",
+      "section": "5. The Double Bind and New Boundary Courtrooms",
+      "loco_rank": 3,
+      "x_raw": [
+        -0.53502,
+        2.50525,
+        0.18122
+      ],
+      "x_aligned": [
+        -0.99484,
+        1.48982,
+        0.61405
+      ],
+      "y_target": [
+        -1.44881,
+        1.5322,
+        0.92283
+      ]
+    },
+    {
+      "id": 88,
+      "chapter": "09",
+      "section": "5. The Double Bind and New Boundary Courtrooms",
+      "loco_rank": 1,
+      "x_raw": [
+        0.18689,
+        2.14188,
+        0.1146
+      ],
+      "x_aligned": [
+        -0.9985,
+        1.08143,
+        0.16353
+      ],
+      "y_target": [
+        -1.32375,
+        0.97923,
+        0.84092
+      ]
+    },
+    {
+      "id": 89,
+      "chapter": "10",
+      "section": "Introduction",
+      "loco_rank": 2,
+      "x_raw": [
+        0.65278,
+        -1.15318,
+        1.87891
+      ],
+      "x_aligned": [
+        -0.58499,
+        -2.03469,
+        -0.34096
+      ],
+      "y_target": [
+        -0.46901,
+        -2.02969,
+        -0.67625
+      ]
+    },
+    {
+      "id": 90,
+      "chapter": "10",
+      "section": "1. Baseline: The Sane Manifold (Humility & The Dyad)",
+      "loco_rank": 1,
+      "x_raw": [
+        1.29603,
+        -1.44217,
+        0.7773
+      ],
+      "x_aligned": [
+        -0.19402,
+        -1.42892,
+        -1.48346
+      ],
+      "y_target": [
+        -0.28892,
+        -1.99224,
+        -0.75655
+      ]
+    },
+    {
+      "id": 91,
+      "chapter": "10",
+      "section": "2. Clinical Guardrail: Metaphor Audit First",
+      "loco_rank": 1,
+      "x_raw": [
+        0.41681,
+        -0.87929,
+        1.85819
+      ],
+      "x_aligned": [
+        -1.06953,
+        -1.39697,
+        0.20633
+      ],
+      "y_target": [
+        -0.86061,
+        -1.71228,
+        -0.14715
+      ]
+    },
+    {
+      "id": 92,
+      "chapter": "10",
+      "section": "3. Topologies of Failure: Four Structural Homologies",
+      "loco_rank": 1,
+      "x_raw": [
+        0.93291,
+        -0.59374,
+        2.21173
+      ],
+      "x_aligned": [
+        -1.46447,
+        -1.56982,
+        -0.13468
+      ],
+      "y_target": [
+        -0.86685,
+        -1.86946,
+        -0.59286
+      ]
+    },
+    {
+      "id": 93,
+      "chapter": "10",
+      "section": "1. Narcissism \u2194 Model Collapse *(The Sealed Mirror)*",
+      "loco_rank": 1,
+      "x_raw": [
+        0.43742,
+        -0.89859,
+        1.02989
+      ],
+      "x_aligned": [
+        -0.20936,
+        -1.31201,
+        -0.46619
+      ],
+      "y_target": [
+        -0.39839,
+        -1.79211,
+        -0.43944
+      ]
+    },
+    {
+      "id": 94,
+      "chapter": "10",
+      "section": "1. Narcissism \u2194 Model Collapse *(The Sealed Mirror)*",
+      "loco_rank": 1,
+      "x_raw": [
+        0.73354,
+        -0.79051,
+        1.88277
+      ],
+      "x_aligned": [
+        -0.83985,
+        -1.3413,
+        0.03175
+      ],
+      "y_target": [
+        -0.79161,
+        -1.8229,
+        -0.39344
+      ]
+    },
+    {
+      "id": 95,
+      "chapter": "10",
+      "section": "2. Psychosis / Schizophrenia \u2194 Hallucination *(Unmoored Priors)*",
+      "loco_rank": 1,
+      "x_raw": [
+        0.89815,
+        -0.30336,
+        1.5092
+      ],
+      "x_aligned": [
+        -1.48195,
+        -1.06254,
+        -0.09862
+      ],
+      "y_target": [
+        -1.17055,
+        -1.48521,
+        -0.37082
+      ]
+    },
+    {
+      "id": 96,
+      "chapter": "10",
+      "section": "3. OCD \u2194 Verification & Repetition Loops *(Trapped Limit Cycle)*",
+      "loco_rank": 2,
+      "x_raw": [
+        1.32015,
+        -0.55035,
+        0.96416
+      ],
+      "x_aligned": [
+        -1.03402,
+        -0.78268,
+        -0.37722
+      ],
+      "y_target": [
+        -0.48274,
+        -1.30557,
+        -0.34237
+      ]
+    },
+    {
+      "id": 97,
+      "chapter": "10",
+      "section": "4. Depression / Anhedonia \u2194 Over-Refusal *(Flattened Topology)*",
+      "loco_rank": 2,
+      "x_raw": [
+        0.83835,
+        -0.78299,
+        1.25654
+      ],
+      "x_aligned": [
+        -1.21645,
+        -0.94252,
+        -0.38887
+      ],
+      "y_target": [
+        -0.38174,
+        -1.62986,
+        -0.56379
+      ]
+    },
+    {
+      "id": 98,
+      "chapter": "10",
+      "section": "5. Sanity as Dynamic Equilibrium",
+      "loco_rank": 1,
+      "x_raw": [
+        1.18158,
+        -1.30967,
+        1.62405
+      ],
+      "x_aligned": [
+        -0.74892,
+        -1.94009,
+        -0.7984
+      ],
+      "y_target": [
+        -0.5678,
+        -2.25614,
+        -0.85589
+      ]
+    },
+    {
+      "id": 99,
+      "chapter": "00",
+      "section": "I. The Morning After the Crowd",
+      "loco_rank": 4,
+      "x_raw": [
+        -1.27507,
+        -1.08977,
+        -1.49553
+      ],
+      "x_aligned": [
+        1.22615,
+        0.639,
+        0.02411
+      ],
+      "y_target": [
+        2.5912,
+        0.6652,
+        0.71642
+      ]
+    },
+    {
+      "id": 100,
+      "chapter": "00",
+      "section": "I. The Morning After the Crowd",
+      "loco_rank": 3,
+      "x_raw": [
+        -1.39731,
+        -1.34564,
+        -1.69123
+      ],
+      "x_aligned": [
+        1.6553,
+        0.32787,
+        0.2367
+      ],
+      "y_target": [
+        2.84927,
+        0.53578,
+        0.62052
+      ]
+    },
+    {
+      "id": 101,
+      "chapter": "00",
+      "section": "II. The Bridge and the Mechanics of Positive Geometry",
+      "loco_rank": 2,
+      "x_raw": [
+        -0.3741,
+        -1.41015,
+        -1.81606
+      ],
+      "x_aligned": [
+        1.38326,
+        0.0277,
+        -0.63295
+      ],
+      "y_target": [
+        2.28681,
+        0.25959,
+        -0.56595
+      ]
+    },
+    {
+      "id": 102,
+      "chapter": "00",
+      "section": "II. The Bridge and the Mechanics of Positive Geometry",
+      "loco_rank": 2,
+      "x_raw": [
+        -0.97556,
+        -1.34676,
+        -1.58545
+      ],
+      "x_aligned": [
+        1.37223,
+        -0.53356,
+        -0.20722
+      ],
+      "y_target": [
+        2.45066,
+        0.13052,
+        0.06158
+      ]
+    },
+    {
+      "id": 103,
+      "chapter": "00",
+      "section": "III. The Fountain and the Political Unconscious",
+      "loco_rank": 2,
+      "x_raw": [
+        -1.85979,
+        -0.75349,
+        -1.17027
+      ],
+      "x_aligned": [
+        0.62743,
+        0.79769,
+        1.07415
+      ],
+      "y_target": [
+        2.53058,
+        0.49709,
+        1.21368
+      ]
+    },
+    {
+      "id": 104,
+      "chapter": "00",
+      "section": "III. The Fountain and the Political Unconscious",
+      "loco_rank": 2,
+      "x_raw": [
+        -2.23565,
+        -0.24169,
+        -1.34103
+      ],
+      "x_aligned": [
+        0.88005,
+        1.35942,
+        1.5043
+      ],
+      "y_target": [
+        2.02971,
+        0.82088,
+        1.51244
+      ]
+    },
+    {
+      "id": 105,
+      "chapter": "00",
+      "section": "III. The Fountain and the Political Unconscious",
+      "loco_rank": 2,
+      "x_raw": [
+        -1.94758,
+        -0.6141,
+        -0.77303
+      ],
+      "x_aligned": [
+        1.10504,
+        0.38261,
+        1.06505
+      ],
+      "y_target": [
+        2.10687,
+        0.6352,
+        1.25125
+      ]
+    },
+    {
+      "id": 106,
+      "chapter": "00",
+      "section": "III. The Fountain and the Political Unconscious",
+      "loco_rank": 2,
+      "x_raw": [
+        -1.79035,
+        -0.63708,
+        -0.96429
+      ],
+      "x_aligned": [
+        0.80208,
+        1.0067,
+        1.0344
+      ],
+      "y_target": [
+        2.07516,
+        0.59027,
+        1.23925
+      ]
+    },
+    {
+      "id": 107,
+      "chapter": "00",
+      "section": "IV. The Monolith: Shiva, Parvati, and the Axis Mundi",
+      "loco_rank": 2,
+      "x_raw": [
+        -1.4209,
+        -1.33802,
+        -1.69181
+      ],
+      "x_aligned": [
+        1.82969,
+        0.59673,
+        -0.24729
+      ],
+      "y_target": [
+        2.7218,
+        0.40067,
+        0.36968
+      ]
+    },
+    {
+      "id": 108,
+      "chapter": "00",
+      "section": "IV. The Monolith: Shiva, Parvati, and the Axis Mundi",
+      "loco_rank": 6,
+      "x_raw": [
+        -1.08425,
+        -1.42129,
+        -1.3051
+      ],
+      "x_aligned": [
+        1.29391,
+        0.09171,
+        -0.16774
+      ],
+      "y_target": [
+        2.10619,
+        -0.1717,
+        0.5454
+      ]
+    },
+    {
+      "id": 109,
+      "chapter": "00",
+      "section": "IV. The Monolith: Shiva, Parvati, and the Axis Mundi",
+      "loco_rank": 5,
+      "x_raw": [
+        -1.15171,
+        -1.21389,
+        -1.70884
+      ],
+      "x_aligned": [
+        1.81098,
+        0.55035,
+        -0.13309
+      ],
+      "y_target": [
+        2.42487,
+        0.14003,
+        0.72558
+      ]
+    },
+    {
+      "id": 110,
+      "chapter": "00",
+      "section": "IV. The Monolith: Shiva, Parvati, and the Axis Mundi",
+      "loco_rank": 4,
+      "x_raw": [
+        -1.15997,
+        -1.30867,
+        -1.40667
+      ],
+      "x_aligned": [
+        1.68222,
+        0.53675,
+        -0.21311
+      ],
+      "y_target": [
+        2.44094,
+        0.16937,
+        0.37417
+      ]
+    },
+    {
+      "id": 111,
+      "chapter": "00",
+      "section": "V. The Wheel of Life and the Invariant",
+      "loco_rank": 5,
+      "x_raw": [
+        -1.24214,
+        -1.61595,
+        -1.64264
+      ],
+      "x_aligned": [
+        1.84982,
+        0.10831,
+        -0.29856
+      ],
+      "y_target": [
+        2.66148,
+        0.09168,
+        0.54021
+      ]
+    },
+    {
+      "id": 112,
+      "chapter": "00",
+      "section": "V. The Wheel of Life and the Invariant",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.09356,
+        -1.71287,
+        -1.82221
+      ],
+      "x_aligned": [
+        1.72421,
+        0.15098,
+        -0.50803
+      ],
+      "y_target": [
+        3.08354,
+        0.13222,
+        0.27762
+      ]
+    },
+    {
+      "id": 113,
+      "chapter": "00",
+      "section": "V. The Wheel of Life and the Invariant",
+      "loco_rank": 3,
+      "x_raw": [
+        -1.29139,
+        -1.49388,
+        -1.59391
+      ],
+      "x_aligned": [
+        1.29026,
+        0.42491,
+        -0.14491
+      ],
+      "y_target": [
+        2.85355,
+        0.57481,
+        0.47311
+      ]
+    },
+    {
+      "id": 114,
+      "chapter": "00",
+      "section": "Retrospective Postscript: Reading the Walk Back Through Chapters I\u2013VIII *(November 2026)*",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.81572,
+        -0.88446,
+        -1.09389
+      ],
+      "x_aligned": [
+        0.36664,
+        0.64716,
+        0.10917
+      ],
+      "y_target": [
+        2.60614,
+        0.51307,
+        0.7925
+      ]
+    },
+    {
+      "id": 115,
+      "chapter": "00",
+      "section": "Retrospective Postscript: Reading the Walk Back Through Chapters I\u2013VIII *(November 2026)*",
+      "loco_rank": 1,
+      "x_raw": [
+        -1.53455,
+        -0.96239,
+        -1.84833
+      ],
+      "x_aligned": [
+        1.55463,
+        0.85828,
+        0.05866
+      ],
+      "y_target": [
+        2.65446,
+        1.21664,
+        0.5266
+      ]
+    },
+    {
+      "id": 116,
+      "chapter": "protocol",
+      "section": "Introduction",
+      "loco_rank": 6,
+      "x_raw": [
+        -0.82654,
+        -0.36593,
+        0.74176
+      ],
+      "x_aligned": [
+        -0.32569,
+        -0.97552,
+        1.11754
+      ],
+      "y_target": [
+        -0.25879,
+        -0.6318,
+        1.41253
+      ]
+    },
+    {
+      "id": 117,
+      "chapter": "protocol",
+      "section": "1. Living Audit of Core Metaphors",
+      "loco_rank": 4,
+      "x_raw": [
+        -0.37821,
+        -0.69364,
+        1.34945
+      ],
+      "x_aligned": [
+        -0.29607,
+        -1.44028,
+        0.87805
+      ],
+      "y_target": [
+        -0.44758,
+        -0.33473,
+        1.12348
+      ]
+    },
+    {
+      "id": 118,
+      "chapter": "protocol",
+      "section": "2. Reorganizing the Study of AI: Four Axes of Inquiry",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.56663,
+        -0.53547,
+        0.68454
+      ],
+      "x_aligned": [
+        0.00713,
+        -0.61879,
+        1.03882
+      ],
+      "y_target": [
+        -0.30459,
+        -0.71474,
+        1.3079
+      ]
+    },
+    {
+      "id": 119,
+      "chapter": "protocol",
+      "section": "2. Reorganizing the Study of AI: Four Axes of Inquiry",
+      "loco_rank": 1,
+      "x_raw": [
+        -0.24849,
+        -0.26405,
+        1.48866
+      ],
+      "x_aligned": [
+        -0.51038,
+        -1.18317,
+        0.68562
+      ],
+      "y_target": [
+        -0.23183,
+        -0.67198,
+        1.00459
+      ]
+    },
+    {
+      "id": 120,
+      "chapter": "protocol",
+      "section": "3. Diagnostic Protocol for Future Field Notes",
+      "loco_rank": 3,
+      "x_raw": [
+        -0.70314,
+        -0.4246,
+        0.83982
+      ],
+      "x_aligned": [
+        0.11567,
+        -0.68833,
+        0.96962
+      ],
+      "y_target": [
+        -0.38618,
+        -0.70833,
+        1.19156
+      ]
+    },
+    {
+      "id": 121,
+      "chapter": "protocol",
+      "section": "[Date] \u2014 [Anomaly Title]",
+      "loco_rank": 4,
+      "x_raw": [
+        -0.77069,
+        -0.42665,
+        0.10146
+      ],
+      "x_aligned": [
+        0.4424,
+        -0.13384,
+        0.65108
+      ],
+      "y_target": [
+        -0.32702,
+        -0.47048,
+        1.19013
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+To align the topologies, we had to drop the center. <break time="0.6s" /> So there is no center. <break time="0.4s" /> But there is a topology.
