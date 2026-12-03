@@ -115,7 +115,52 @@ Outputs a comparative plate to `lab/morphism_bridge.svg`.
 
 ---
 
-## 5. Raw `pgvector` SQL Queries to Try in `psql`
+## 5. Gemini 4 Neon + Larger Corpora & 384D Latent Topology (`lab/neon_lab.py` & `lab/ingest_corpus.py`)
+
+Scale the `pgvector` HNSW manifold beyond the monograph by ingesting folders of arXiv PDFs, books, or Markdown notes—then explore the expanded 384D topology and run native **`gemini-4-neon`** experiments with configurable `thinking_level` (`low`, `medium`, `high`, `xhigh`):
+
+### Ingest Larger Datasets (`.md`, `.txt`, `.pdf`)
+```bash
+# Ingest a folder of arXiv PDFs (e.g., Positive Geometry papers) under corpus tag 'posgeom'
+python3 lab/ingest_corpus.py ~/Downloads/positive_geometry_pdfs --corpus posgeom
+
+# List all corpora / chapters currently loaded in pgvector
+python3 lab/ingest_corpus.py --list-corpora
+
+# Cleanly remove a single corpus without touching the monograph
+python3 lab/ingest_corpus.py --drop-corpus posgeom
+```
+
+### Explore 384D Latent Space Topology (Works Offline — No API Key Required!)
+```bash
+# Anisotropy, center-drop effect, SVD intrinsic dimensionality, attractor hubs & frontier outliers
+python3 lab/neon_lab.py topology
+
+# Walk a spherical geodesic (SLERP) on S^383 between any two concepts
+python3 lab/neon_lab.py walk "Frogner Park granite stone" "dual polytope universal barrier" --steps 6
+```
+
+### Run Experiments with Gemini 4 Neon (`gemini-4-neon`)
+```bash
+export GEMINI_API_KEY="your-google-ai-studio-key"
+
+# 1. Local 384D fastembed+pgvector RAG -> Gemini 4 Neon synthesis
+python3 lab/neon_lab.py --thinking high rag "How do dual polytope barriers connect Chapter II to Chapter XIV?"
+
+# 2. 3-Way Experiment: Ungrounded vs. 384D fastembed RAG vs. Full-Corpus 1M Context Window
+python3 lab/neon_lab.py compare "Compare positive geometry boundaries with thin hyperplane refusal walls."
+
+# 3. Sweep thinking_level (low -> medium -> high) over fixed 384D retrieved passages
+python3 lab/neon_lab.py sweep "Where does the analogy between positive geometry and Transformers break down?"
+
+# 4. Ask Gemini 4 Neon to interpret the live 384D topology report or narrate a SLERP geodesic walk
+python3 lab/neon_lab.py topology --interpret
+python3 lab/neon_lab.py walk "Frogner Park granite" "dropping the center" --steps 6 --narrate
+```
+
+---
+
+## 6. Raw `pgvector` SQL Queries to Try in `psql`
 
 You can also query the manifold directly in SQL:
 
