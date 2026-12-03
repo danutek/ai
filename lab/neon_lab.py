@@ -655,6 +655,239 @@ def cmd_walk(args: argparse.Namespace) -> None:
         print_neon_result(res, show_thinking=args.show_thinking)
 
 
+# ---------------------------------------------------------------------------
+# Subcommand 6: Centered & All-But-The-Top (ABTT-k) Bridge + Singularity Audit
+# ---------------------------------------------------------------------------
+def _normalize_rows(M: np.ndarray) -> np.ndarray:
+    return M / np.maximum(np.linalg.norm(M, axis=1, keepdims=True), 1e-12)
+
+
+def _group_centroid_matrix(V: np.ndarray, groups: dict[str, list[int]], names: list[str]) -> np.ndarray:
+    C = np.vstack([V[groups[g]].mean(axis=0) for g in names])
+    C = _normalize_rows(C)
+    return C @ C.T
+
+
+def cmd_abtt(args: argparse.Namespace) -> None:
+    meta, X_raw = load_all_vectors(args.db, corpus=args.corpus)
+    n, d = X_raw.shape
+    X_raw = _normalize_rows(X_raw)
+
+    # 1. Build raw, centered, ABTT-1, and ABTT-2 representations
+    mu = X_raw.mean(axis=0)
+    Xc = X_raw - mu
+    X_cent = _normalize_rows(Xc)
+
+    _, svals, Vt = np.linalg.svd(Xc, full_matrices=False)
+    eigvals = (svals ** 2) / max(1, n - 1)
+    var_ratio = eigvals / max(float(np.sum(eigvals)), 1e-12)
+
+    def make_abtt(k: int) -> np.ndarray:
+        Vk = Vt[:k]  # (k, d)
+        proj = Xc - (Xc @ Vk.T) @ Vk
+        return _normalize_rows(proj)
+
+    X_abtt1 = make_abtt(1)
+    X_abtt2 = make_abtt(2)
+
+    views = {
+        "raw": X_raw,
+        "centered": X_cent,
+        "abtt1": X_abtt1,
+        "abtt2": X_abtt2,
+    }
+
+    groups: dict[str, list[int]] = {}
+    for idx, m in enumerate(meta):
+        groups.setdefault(m["chapter_num"], []).append(idx)
+    g_names = sorted(groups.keys())
+    g_idx = {g: i for i, g in enumerate(g_names)}
+
+    mats = {k: _group_centroid_matrix(V, groups, g_names) for k, V in views.items()}
+
+    lines: list[str] = []
+    lines.append(f"CENTERED & ALL-BUT-THE-TOP (ABTT) BRIDGE + SINGULARITY AUDIT (N={n}, D={d})")
+    lines.append("=" * 82)
+
+    # Part A: PC1 & PC2 Extreme-Chunk Inspection
+    lines.append("\n1. WHAT ARE PC1 AND PC2? (Extreme Projections on Centered Manifold)")
+    for pc_i in range(min(2, Vt.shape[0])):
+        scores = Xc @ Vt[pc_i]
+        hi = np.argsort(-scores)[: args.extremes]
+        lo = np.argsort(scores)[: args.extremes]
+        lines.append(f"\n   ── PC{pc_i + 1} ({var_ratio[pc_i] * 100:.2f}% variance) ──")
+        lines.append("   [+ POSITIVE POLE]")
+        for idx in hi:
+            m = meta[idx]
+            src = pathlib.Path(m["source_file"]).name
+            lines.append(f"     +{scores[idx]:.4f}  [{m['chapter_num']}] {src} | {m['section_heading']} (id={m['id']})")
+            lines.append(f"              {snippet(m['content'], 95)}")
+        lines.append("   [- NEGATIVE POLE]")
+        for idx in lo:
+            m = meta[idx]
+            src = pathlib.Path(m["source_file"]).name
+            lines.append(f"     {scores[idx]:+.4f}  [{m['chapter_num']}] {src} | {m['section_heading']} (id={m['id']})")
+            lines.append(f"              {snippet(m['content'], 95)}")
+
+    # Part B: Cone-Inflation Check on Top Raw Bridges
+    raw_pairs = []
+    for i in range(len(g_names)):
+        for j in range(i + 1, len(g_names)):
+            raw_pairs.append((float(mats["raw"][i, j]), g_names[i], g_names[j]))
+    raw_pairs.sort(reverse=True)
+
+    lines.append("\n2. CONE-INFLATION AUDIT: TOP-10 RAW BRIDGES vs. CENTERED / ABTT-1 / ABTT-2")
+    lines.append(f"   {'PAIR':<22} {'RAW':>8} {'CENTERED':>10} {'ABTT-1':>9} {'ABTT-2':>9}  VERDICT")
+    lines.append("   " + "-" * 74)
+    for raw_c, ga, gb in raw_pairs[:10]:
+        i, j = g_idx[ga], g_idx[gb]
+        cc = float(mats["centered"][i, j])
+        a1 = float(mats["abtt1"][i, j])
+        a2 = float(mats["abtt2"][i, j])
+        verdict = "TRUE BRIDGE" if a1 >= 0.45 else ("MODERATE" if a1 >= 0.20 else "CONE-INFLATED")
+        lines.append(f"   {f'[{ga}] <-> [{gb}]':<22} {raw_c:>8.4f} {cc:>+10.4f} {a1:>+9.4f} {a2:>+9.4f}  {verdict}")
+
+    # Part C: True Top-10 Bridges After Dropping the Center (Centered & ABTT-1)
+    cent_pairs = []
+    abtt1_pairs = []
+    for i in range(len(g_names)):
+        for j in range(i + 1, len(g_names)):
+            cent_pairs.append((float(mats["centered"][i, j]), g_names[i], g_names[j]))
+            abtt1_pairs.append((float(mats["abtt1"][i, j]), g_names[i], g_names[j]))
+    cent_pairs.sort(reverse=True)
+    abtt1_pairs.sort(reverse=True)
+
+    lines.append("\n3. TRUE TOP-10 BRIDGES AFTER DROPPING THE CENTER (Ranked by ABTT-1)")
+    lines.append(f"   {'PAIR':<22} {'ABTT-1':>9} {'CENTERED':>10} {'RAW':>8}")
+    lines.append("   " + "-" * 54)
+    for a1, ga, gb in abtt1_pairs[:10]:
+        i, j = g_idx[ga], g_idx[gb]
+        lines.append(
+            f"   {f'[{ga}] <-> [{gb}]':<22} {a1:>+9.4f} {float(mats['centered'][i, j]):>+10.4f} {float(mats['raw'][i, j]):>8.4f}"
+        )
+
+    lines.append("\n   MOST STRONGLY OPPOSED PAIRS (Lowest ABTT-1 Cosine)")
+    for a1, ga, gb in abtt1_pairs[-5:]:
+        i, j = g_idx[ga], g_idx[gb]
+        lines.append(
+            f"   {f'[{ga}] <-> [{gb}]':<22} {a1:>+9.4f} {float(mats['centered'][i, j]):>+10.4f} {float(mats['raw'][i, j]):>8.4f}"
+        )
+
+    # Part D: Source-File Decomposition Inside External Corpora (e.g. posgeom) vs Chapter 02!
+    ext_sources: dict[str, list[int]] = {}
+    for idx, m in enumerate(meta):
+        if m["source_file"].startswith("corpus/"):
+            ext_sources.setdefault(m["source_file"], []).append(idx)
+
+    if ext_sources and "02" in groups:
+        lines.append("\n4. EXTERNAL SOURCE-FILE DECOMPOSITION vs. CHAPTER II ([02])")
+        lines.append(f"   {'EXTERNAL DOCUMENT':<42} {'N':>5} {'RAW':>7} {'CENT':>8} {'ABTT-1':>8}")
+        lines.append("   " + "-" * 76)
+        ch2_vecs = {k: _normalize_rows(V[groups["02"]].mean(axis=0, keepdims=True))[0] for k, V in views.items()}
+        src_rows = []
+        for sf, idxs in sorted(ext_sources.items()):
+            c_raw = float(np.dot(ch2_vecs["raw"], _normalize_rows(X_raw[idxs].mean(axis=0, keepdims=True))[0]))
+            c_cen = float(np.dot(ch2_vecs["centered"], _normalize_rows(X_cent[idxs].mean(axis=0, keepdims=True))[0]))
+            c_ab1 = float(np.dot(ch2_vecs["abtt1"], _normalize_rows(X_abtt1[idxs].mean(axis=0, keepdims=True))[0]))
+            src_rows.append((c_ab1, c_cen, c_raw, len(idxs), pathlib.Path(sf).name))
+        src_rows.sort(reverse=True)
+        for c_ab1, c_cen, c_raw, cnt, fname in src_rows:
+            short = fname if len(fname) <= 41 else fname[:38] + "..."
+            lines.append(f"   {short:<42} {cnt:>5} {c_raw:>7.4f} {c_cen:>+8.4f} {c_ab1:>+8.4f}")
+
+    # Part E: Symbolic Collapse Singularities & Reverse k-NN Hubness Audit
+    k_hub = min(10, max(1, n - 1))
+    rev_counts_raw = np.zeros(n, dtype=np.int32)
+    rev_counts_ab1 = np.zeros(n, dtype=np.int32)
+    adj_collapse: dict[int, list[int]] = {}
+
+    for i in range(n):
+        sims_r = X_raw @ X_raw[i]
+        sims_r[i] = -2.0
+        nn_r = np.argpartition(sims_r, -k_hub)[-k_hub:]
+        rev_counts_raw[nn_r] += 1
+
+        # Flag adjacent near-duplicate collapse pairs (|id_i - id_j| <= 5 and raw_cos > 0.95)
+        for j in range(max(0, i - 5), min(n, i + 6)):
+            if j > i and sims_r[j] > 0.95 and meta[i]["source_file"] == meta[j]["source_file"]:
+                adj_collapse.setdefault(i, []).append(j)
+                adj_collapse.setdefault(j, []).append(i)
+
+        sims_a = X_abtt1 @ X_abtt1[i]
+        sims_a[i] = -2.0
+        nn_a = np.argpartition(sims_a, -k_hub)[-k_hub:]
+        rev_counts_ab1[nn_a] += 1
+
+    # Connected components of adjacent collapse clusters
+    visited: set[int] = set()
+    clusters: list[list[int]] = []
+    for node in sorted(adj_collapse.keys()):
+        if node in visited:
+            continue
+        stack = [node]
+        comp = []
+        while stack:
+            cur = stack.pop()
+            if cur in visited:
+                continue
+            visited.add(cur)
+            comp.append(cur)
+            stack.extend(adj_collapse.get(cur, []))
+        if len(comp) >= 2:
+            clusters.append(sorted(comp))
+    clusters.sort(key=len, reverse=True)
+
+    lines.append(f"\n5. SINGULARITY & HUBNESS AUDIT (Adjacent raw_cos > 0.95; Reverse {k_hub}-NN Hubness)")
+    lines.append(f"   Collapse clusters found (adjacent same-doc >0.95) : {len(clusters)} clusters ({sum(len(c) for c in clusters)} chunks)")
+    for ci, comp in enumerate(clusters[:5], start=1):
+        m0 = meta[comp[0]]
+        ids_str = f"id={meta[comp[0]]['id']}..{meta[comp[-1]]['id']}"
+        lines.append(
+            f"     #{ci} size={len(comp):<2} [{m0['chapter_num']}] {pathlib.Path(m0['source_file']).name} "
+            f"| {m0['section_heading']} ({ids_str})"
+        )
+        lines.append(f"        {snippet(m0['content'], 95)}")
+
+    lines.append(f"   Reverse {k_hub}-NN Hubness (max incoming neighbors | mean={k_hub}.0):")
+    lines.append(
+        f"     RAW    max={int(rev_counts_raw.max()):>3}  std={float(rev_counts_raw.std()):.2f}  "
+        f"zero-in-degree={int(np.sum(rev_counts_raw == 0))} chunks"
+    )
+    lines.append(
+        f"     ABTT-1 max={int(rev_counts_ab1.max()):>3}  std={float(rev_counts_ab1.std()):.2f}  "
+        f"zero-in-degree={int(np.sum(rev_counts_ab1 == 0))} chunks"
+    )
+    top_hubs = np.argsort(-rev_counts_raw)[:3]
+    lines.append("   Top-3 RAW Reverse-kNN Hubs:")
+    for idx in top_hubs:
+        m = meta[idx]
+        lines.append(
+            f"     • in_raw={rev_counts_raw[idx]:>3} (in_abtt1={rev_counts_ab1[idx]:>3})  "
+            f"[{m['chapter_num']}] {pathlib.Path(m['source_file']).name} | {m['section_heading']} (id={m['id']})"
+        )
+
+    report = "\n".join(lines)
+    print(report)
+
+    if args.interpret:
+        print("\n" + "=" * 82)
+        print(f"GEMINI 4 NEON ABTT AUDIT INTERPRETATION (thinking={args.thinking})")
+        print("=" * 82)
+        res = call_neon(
+            prompt=(
+                "Analyze this Centered & All-But-The-Top (ABTT-1 / ABTT-2) topology audit of our 384D "
+                "pgvector manifold. Evaluate: (1) what PC1 and PC2 actually represent, (2) which bridges "
+                "survived vs. collapsed after removing cone inflation, (3) which external PDFs actually "
+                "drive the Chapter II alignment, and (4) whether ABTT-1 improves hubness & retrieval geometry.\n\n"
+                + report
+            ),
+            model=args.model,
+            thinking_level=args.thinking,
+            include_thoughts=args.show_thinking,
+        )
+        print_neon_result(res, show_thinking=args.show_thinking)
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         description="Gemini 4 Neon + fastembed ONNX + pgvector 384D Latent Topology Lab."
@@ -725,6 +958,13 @@ def build_parser() -> argparse.ArgumentParser:
     sp_wk.add_argument("--corpus", default=None, help="Optional corpus filter.")
     sp_wk.add_argument("--narrate", action="store_true", help="Ask Gemini 4 Neon to narrate the geodesic bridge.")
     sp_wk.set_defaults(func=cmd_walk)
+
+    # abtt
+    sp_ab = sub.add_parser("abtt", help="Centered & All-But-The-Top (ABTT-1/2) bridge, PC1/PC2 & singularity audit.")
+    sp_ab.add_argument("--corpus", default=None, help="Optional corpus filter.")
+    sp_ab.add_argument("--extremes", type=int, default=4, help="Top/bottom extreme chunks per PC axis (default: 4).")
+    sp_ab.add_argument("--interpret", action="store_true", help="Send the ABTT audit report to Gemini 4 Neon.")
+    sp_ab.set_defaults(func=cmd_abtt)
 
     return p
 

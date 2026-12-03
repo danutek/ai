@@ -138,6 +138,9 @@ python3 lab/ingest_corpus.py --drop-corpus posgeom
 # Anisotropy, center-drop effect, SVD intrinsic dimensionality, attractor hubs & frontier outliers
 python3 lab/neon_lab.py topology
 
+# Centered & All-But-The-Top (ABTT-1/2) bridge audit, PC1/PC2 extremes, PDF source split & hubness check
+python3 lab/neon_lab.py abtt
+
 # Walk a spherical geodesic (SLERP) on S^383 between any two concepts
 python3 lab/neon_lab.py walk "Frogner Park granite stone" "dual polytope universal barrier" --steps 6
 ```
