@@ -117,6 +117,8 @@ Outputs a comparative plate to `lab/morphism_bridge.svg`.
 
 ## 5. Gemini 4 Neon + Larger Corpora & 384D Latent Topology (`lab/neon_lab.py` & `lab/ingest_corpus.py`)
 
+* **Live Experiment Field Report (`N = 186 → 1,272` chunks + Gemini 4 Neon benchmarks):** [`lab/neon_experiments.md`](neon_experiments.md)
+
 Scale the `pgvector` HNSW manifold beyond the monograph by ingesting folders of arXiv PDFs, books, or Markdown notes—then explore the expanded 384D topology and run native **`gemini-4-neon`** experiments with configurable `thinking_level` (`low`, `medium`, `high`, `xhigh`):
 
 ### Ingest Larger Datasets (`.md`, `.txt`, `.pdf`)

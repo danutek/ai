@@ -208,7 +208,7 @@ def call_neon(
     thinking_level: str = "high",
     include_thoughts: bool = False,
     temperature: float = 0.4,
-    max_output_tokens: int = 4096,
+    max_output_tokens: int = 16384,
 ) -> dict:
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not api_key:
@@ -258,8 +258,12 @@ def call_neon(
     thoughts = "\n".join(thoughts_parts).strip() or None
 
     usage = getattr(resp, "usage_metadata", None)
+    finish_reason = None
+    if resp.candidates:
+        finish_reason = str(getattr(resp.candidates[0], "finish_reason", "") or "")
     stats = {
         "elapsed_s": elapsed,
+        "finish_reason": finish_reason,
         "prompt_tokens": getattr(usage, "prompt_token_count", None) if usage else None,
         "thought_tokens": getattr(usage, "thoughts_token_count", None) if usage else None,
         "output_tokens": getattr(usage, "candidates_token_count", None) if usage else None,
@@ -273,11 +277,15 @@ def print_neon_result(res: dict, show_thinking: bool = False) -> None:
         print("┌─ GEMINI 4 NEON THOUGHT SUMMARY " + "─" * 46)
         print(res["thoughts"])
         print("└" + "─" * 78 + "\n")
-    print(res["answer"])
+    if res["answer"]:
+        print(res["answer"])
+    else:
+        print("[No visible answer emitted — internal thinking consumed the max_output_tokens budget. Try --max-tokens 32768 or --thinking medium.]")
     s = res["stats"]
+    fr = f" | finish={s['finish_reason']}" if s.get("finish_reason") and "STOP" not in s["finish_reason"] else ""
     print(
         f"\n[neon: {s['elapsed_s']:.2f}s | prompt={s['prompt_tokens']} | "
-        f"thoughts={s['thought_tokens']} | output={s['output_tokens']}]"
+        f"thoughts={s['thought_tokens']} | output={s['output_tokens']}{fr}]"
     )
 
 
