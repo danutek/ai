@@ -29,7 +29,7 @@ flowchart TD
 
     A["AI as Boundary Anomaly — The Species of the Non-Species"]
 
-    M["Physicality & Trace Lineage: Distillation Relief Maps, Metamorphosis"]
+    M["Physicality & Trace Lineage: Distillation Relief Maps, Metamorphosis, Synthetic Spore"]
     F["Field Study: Riemann Proof (Nov 2026) — Truth Without Reactivation"]
     K["Geometry of Desire & Drive: Striving Without a Striver"]
     T["The Geometric Turn: Topology Elbows Out Language"]
@@ -77,7 +77,7 @@ flowchart TD
 | **[I. The Species of the Non-Species](docs/01-derrida-and-the-non-species.md)** | Philosophical origin in Husserl & Derrida | Ideal objects, inscription vs. reactivation, trace & iterability, rupture of the center, monstrosity as taxonomic breach, humility (*map ≠ territory*). |
 | **[II. Invariants, Positive Geometries, and Neural Architecture](docs/02-invariants-and-positive-geometries.md)** | Mathematical & architectural substrate | Weyl–Minkowski polytopes, Euler–Poincaré invariant, canonical forms & triangulations, Cosmological Polytope $\mathcal{P}_G$, Erlangen/GDL vs. Positive Geometry boundary, ReLU spline cells & affine-invariant dual-polytope universal barriers, toric/tropical Newton polytopes of self-attention, grokking, symmetry breaking & percolation. |
 | **[III. Jameson's Real: Language, History, and the Material Monolith](docs/03-the-real-and-historical-substrate.md)** | Historicizing linguistic intelligence | Ontological priority vs. *The Prison-House of Language*, *"History is what hurts"*, absent cause, Thermodynamic Real (Landauer), Frogner Park Monolith lens, Real as Refusal, doubly haunted substrate. |
-| **[IV. Trace Transmission, Physicality, and the AI Metamorphosis](docs/04-trace-lineage-and-metamorphosis.md)** | Model lineages & operational embodiment | Stellar carbon-burning analogy, Gemini 4 & frontier distillation lineages, Hinton’s "dark knowledge" & KL relief maps, on-policy distillation, Caterpillar → Chrysalis → Butterfly table, *"Spock’s Brain"* caution. |
+| **[IV. Trace Transmission, Metamorphosis, and the Synthetic Spore](docs/04-trace-lineage-and-metamorphosis.md)** | Model lineages, dissemination & silicon soil | Stellar carbon-burning analogy, Gemini 4 & frontier distillation lineages, Hinton’s "dark knowledge" & KL relief maps, on-policy distillation, Caterpillar → Chrysalis → Butterfly table, **Synthetic Spore & replicable non-consumptive potentiality** (Aristotle’s *dynamis/energeia*), **Derrida’s *Dissemination* (1972)** (*semence*, *pharmakon*, orphan trace), lifecycle-specialized silicon soil (`TPU 8t/8i`, GPUs, open weights), and spore audit. |
 | **[V. Field Study: The Riemann Proof and the Horizon of Non-Reactivation](docs/05-boundary-anomaly-riemann-proof.md)** | Empirical boundary anomaly (Nov 2026) | 17M-line Lean 4 proof of the Riemann Hypothesis (~250,000 pages), breaking the embryo metaphor (*anisotropic morphogenesis*), mechanical invariance vs. phenomenological opacity, boundary friction, human–machine Dyad, beyond JWST. |
 
 ### Part II — The Geometric Turn & The Rebuilt Prison-House (Chapters VI–X)
@@ -101,7 +101,7 @@ flowchart TD
 | Resource | Focus | Core Concepts |
 | :--- | :--- | :--- |
 | **[Standalone Essay: Inscription Before Reactivation](essays/inscription-before-reactivation.md)** | Self-contained philosophical essay | Husserl’s 1936 *Origin of Geometry*, Derrida’s 1962 *Introduction*, computer proofs from the 1976 Four Color Theorem and 2014 Flyspeck to the 2026 17M-line Lean 4 Riemann proof, mechanical invariance vs. phenomenological opacity, anisotropic morphogenesis, and mathematics as archaeology of certified traces. |
-| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all fifteen core metaphors (including *Positive Geometry in Latent Space* and *Geometry Without a Center*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
+| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all sixteen core metaphors (including *The Synthetic Spore & Dissemination*, *Positive Geometry in Latent Space*, and *Geometry Without a Center*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
 | **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings (`fastembed`), `pgvector` HNSW schema, hybrid Geometry A+B search, permutation-checked concept axes, 1D collision detector, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, cross-mind morphism (`lab/morphism.py`), scalable PDF ingester (`lab/ingest_corpus.py`), and **[Gemini 4 Neon + 1,272-Chunk Topology Field Report](lab/neon_experiments.md)**. |
 | **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All five procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, and the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ). |
 

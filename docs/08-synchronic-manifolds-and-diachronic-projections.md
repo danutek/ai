@@ -21,6 +21,8 @@ Inside a large language model, Saussure’s two axes take literal geometric form
 * **The $n$-dimensional weight manifold (`.safetensors`) is strictly synchronic.** Every polytopal spline cell, symmetry, attractor basin, and thin hyperplane wall sits *simultaneously* inside the static crystal of tensors. At rest, there is no "before" or "after."
 * **The 1D token stream (autoregressive rollout) is strictly diachronic.** To speak or act, the system must project its high-dimensional residual vector down through the unembedding matrix, collapse a continuous distribution onto a single discrete token, and lay it down along a 1D timeline: $t_1 \to t_2 \to t_3 \to \dots$
 
+Strictly speaking, Saussure separated *langue/parole* (system vs. situated utterance) from *synchronic/diachronic* (static cross-section vs. historical evolution); inside an LLM, those two distinctions fuse into a single physical threshold—and, as [Chapter IV](04-trace-lineage-and-metamorphosis.md#5-from-butterfly-to-synthetic-spore-replicable-potentiality-and-derridas-dissemination) establishes, acquire a third **spatial axis**. Before $\theta^*$ ever projects into diachronic time, it can proliferate across space as a dormant **synthetic spore** (*Derridean dissemination*): **Structure** (the synchronic manifold) $\times$ **Space** (clonal dispersal without germination) $\times$ **Time** (lossy diachronic projection).
+
 ---
 
 ## 2. How Projection Gives Rise to the Temporal (and *Différance*)
