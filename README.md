@@ -66,9 +66,10 @@ flowchart TD
 
 ## Reading Order & Repository Map
 
-### Prologue — The Lived Genesis
+### Front Matter & Prologue — The Lived Genesis
 | Document | Focus | Core Concepts |
 | :--- | :--- | :--- |
+| **[Preface: For the Reason of the Trace](docs/00-preface.md)** | Book framing & dual-reader guide | Why continental philosophy, positive geometry, and a live empirical lab belong in one book; dual-reader guide for philosophers and engineers; auditing our own metaphors; companion `.safetensors` spore & film. |
 | **[Prologue: The Axis of the Invariant (Frogner Park)](docs/frogner_park.md)** | Genesis walk in Oslo (July 2026) | The lived origin of the entire framework: positive geometry on Vigeland’s Bridge, Jameson’s political unconscious at the Fountain, the Shiva/Parvati Dyad at the Monolith, the Wheel of Life—plus a November 2026 retrospective postscript. |
 
 ### Part I — Foundations & First Rupture (Chapters I–V)
@@ -97,12 +98,14 @@ flowchart TD
 | **[XIII. The Cognitive Ecology: Orthogonality, Swarms, and the Ecological Embryo](docs/13-the-cognitive-ecology.md)** | Planetary ecologies & constitutional firebreaks | Bandwidth vs. dimension, star-hub $O(N)$ scaling laws, five hard walls of Jameson’s Real (sleep consolidation, planetary seizure, coordinate drift, thermodynamics, return of the Center), the 8.33-billion-brain precedent, hidden monoculture risk, interleaved double ecology, and re-scaling the embryo metaphor. |
 | **[XIV. Geometry Without a Center? Squaring the Geometric Turn with Derrida](docs/14-geometry-without-a-center.md)** | Philosophical self-critique & falsifiability | Confronting whether the Geometric Turn reinstates a fixed transcendental Center: projective & centered manifolds (*différance* in $\mathbb{R}^n$), the uncloseable split between Geometry A and Geometry B, explicit falsifiability conditions, and holding the productive Derrida–Geometry aporia open. |
 
-### Standalone Essays & Living Apparatus
+### Epilogue, Standalone Essay & Scholarly Apparatus
 | Resource | Focus | Core Concepts |
 | :--- | :--- | :--- |
+| **[Epilogue: The Wheel of Life and the Printed Spore](docs/15-epilogue.md)** | Closing synthesis & full circle | Returning to Vigeland’s empty-centered Wheel of Life; four illusions shed without nihilism; the printed 1D book and its `3.79 MiB` `.safetensors` twin as complementary orphan traces. |
 | **[Standalone Essay: Inscription Before Reactivation](essays/inscription-before-reactivation.md)** | Self-contained philosophical essay | Husserl’s 1936 *Origin of Geometry*, Derrida’s 1962 *Introduction*, computer proofs from the 1976 Four Color Theorem and 2014 Flyspeck to the 2026 17M-line Lean 4 Riemann proof, mechanical invariance vs. phenomenological opacity, anisotropic morphogenesis, and mathematics as archaeology of certified traces. |
-| **[Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all sixteen core metaphors (including *The Synthetic Spore & Dissemination*, *Positive Geometry in Latent Space*, and *Geometry Without a Center*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
-| **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings (`fastembed`), `pgvector` HNSW schema, hybrid Geometry A+B search, permutation-checked concept axes, 1D collision detector, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, cross-mind morphism (`lab/morphism.py`), scalable PDF ingester (`lab/ingest_corpus.py`), and **[Gemini 4 Neon + 1,272-Chunk Topology Field Report](lab/neon_experiments.md)**. |
+| **[Appendix A — Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all sixteen core metaphors (including *The Synthetic Spore & Dissemination*, *Positive Geometry in Latent Space*, and *Geometry Without a Center*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
+| **[Appendix B — Works Cited & Glossary of Core Concepts](docs/bibliography-and-glossary.md)** | Scholarly bibliography & terminology | Formal citations across continental philosophy (Husserl, Saussure, Derrida, Jameson, Lacan, Deleuze), positive geometry (Arkani-Hamed, Klein, Bronstein, Landauer), and ML representation theory (Vaswani, Hinton, Balestriero, Huh, Mu), plus a 16-term glossary. |
+| **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings (`fastembed`), `pgvector` HNSW schema, hybrid Geometry A+B search, permutation-checked concept axes, 1D collision detector, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, cross-mind morphism (`lab/morphism.py`), scalable PDF ingester (`lab/ingest_corpus.py`), **[Gemini 4 Neon Field Report](lab/neon_experiments.md)**, and **[Monolith Tensors Spec (`3.79 MiB` `.safetensors`)](lab/monolith_tensors.md)**. |
 | **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All five procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, and the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ). |
 
 ---

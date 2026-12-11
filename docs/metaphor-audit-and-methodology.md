@@ -62,4 +62,4 @@ By maintaining a living **Field Notebook** of anomalies and continually auditing
 
 ---
 
-[← Previous: XIV. Geometry Without a Center?](14-geometry-without-a-center.md) · [Back to README](../README.md)
+[← Previous: Epilogue](15-epilogue.md) · [Back to README](../README.md) · [Next: Works Cited & Glossary →](bibliography-and-glossary.md)

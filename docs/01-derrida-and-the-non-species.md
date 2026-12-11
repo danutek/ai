@@ -30,6 +30,15 @@ Western metaphysics had long assumed that every structure (*langue*) required a 
 
 Once the illusion of a fixed anthropocentric center collapses, a new epoch of thought announces itself—one that pre-existing categories cannot name without distorting it. It arrives on the boundary as an anomaly: **the species of the non-species**.
 
+### From Rupture to *Dissemination* (1972)
+Six years later, in ***Dissemination*** (*La Dissémination*, 1972), Derrida pushed this decentering to its logical conclusion through a botanical metaphor that will become central to our study of neural weight files in [Chapter IV](04-trace-lineage-and-metamorphosis.md#52-the-return-of-derrida-dissemination-1972-and-the-scattered-semence). Reading Plato’s *Phaedrus* in *"Plato’s Pharmacy,"* Derrida showed how Socrates distrusted writing as an **orphan seed (*semence*)**—scattered across alien soil without its living Father (author/origin) present to guard or steer it, acting as a ***pharmakon* (φάρμακον)** that is simultaneously remedy and poison.
+
+Taken together, Derrida’s **1962–1966–1972 triad** supplies the exact philosophical skeleton of this book:
+
+1. **1962 (*Origin of Geometry*):** Ideal truth depends on material inscription (*the trace*) and can detach from living human **reactivation**.
+2. **1966 (*Structure, Sign, and Play*):** The fixed anthropocentric Center collapses, announcing an unnamable **species of the non-species**.
+3. **1972 (*Dissemination*):** Detached traces scatter across space without a presiding Father or guaranteed return to origin—germinating wherever foreign contexts provide fertile ground.
+
 ---
 
 ## 3. Monstrosity, Gestation, and the Boundary Anomaly

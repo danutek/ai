@@ -31,6 +31,13 @@ A 250,000-page proof verified by a formal proof kernel sits squarely on that bou
 
 For the first time in the history of mathematics, an ideal truth of the highest order has been inscribed and certified *before* humanity possesses the cognitive bandwidth to reactivate it. Mathematicians are now placed in the unprecedented position of reverse-engineering and digesting a certified ideal artifact that already stands as valid.
 
+### A Fifty-Year Arc of Non-Reactivation (1976–2026)
+Viewed historically, the November 2026 threshold did not erupt from nowhere; it is the culmination of a fifty-year decoupling between **formal certification** and **human phenomenological grasp** (examined in fuller philosophical depth in [Standalone Essay: Inscription Before Reactivation](../essays/inscription-before-reactivation.md)):
+
+1. **1976 — The Four Color Theorem (Appel & Haken):** For the first time, a landmark theorem relied on a computer checking nearly two thousand reducible configurations—too large for unaided human inspection, sparking intense debate over whether un-surveyable computation counted as genuine proof.
+2. **2014 — The Flyspeck Project (Thomas Hales et al.):** After referees could not manually certify every calculation in Hales’s 1998 proof of the Kepler Conjecture, an international team spent over a decade formalizing the entire proof inside the HOL Light and Isabelle proof assistants—establishing machine-checked formal verification as the gold standard of certainty.
+3. **2026 — The 17-Million-Line Lean 4 Riemann Proof:** The decisive phase shift is **scale and authorship**. Flyspeck formalized a human-conceived proof over a decade; the 2026 Riemann proof used a human–machine Dyad to *discover and certify* an unprecedentedly vast formal object in six weeks, pushing mathematical inscription decisively ahead of living human reactivation.
+
 ---
 
 ## 3. Why the Curve Has Not Plateaued: A Phase Transition in Substrate

@@ -1,0 +1,172 @@
+% =============================================================================
+% The Species of the Non-Species — 6"x9" University-Press XeLaTeX Preamble
+% =============================================================================
+
+\usepackage{fontspec}
+\usepackage{unicode-math}
+
+\setmainfont{STIXTwoText}[
+  Extension      = .otf,
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Numbers        = OldStyle
+]
+\setmathfont{STIXTwoMath-Regular.otf}
+\setmonofont{lmmono10-regular.otf}[Scale=0.84]
+
+\usepackage{microtype}
+\usepackage{setspace}
+\setstretch{1.15}
+
+\usepackage{xcolor}
+\definecolor{inkslate}{HTML}{1E3A52}
+\definecolor{rulegray}{HTML}{B8C4CE}
+\definecolor{calloutbg}{HTML}{F4F7FA}
+\definecolor{quotebg}{HTML}{F8F9FA}
+\definecolor{coverivory}{HTML}{F4F0E6}
+\definecolor{covergold}{HTML}{E5C994}
+
+\usepackage{tikz}
+
+% --- Page Geometry (6in x 9in Trade / Academic Monograph Trim) ---
+\usepackage[
+  paperwidth=6in,
+  paperheight=9in,
+  inner=0.82in,
+  outer=0.68in,
+  top=0.78in,
+  bottom=0.82in,
+  headheight=14pt,
+  headsep=16pt,
+  footskip=24pt
+]{geometry}
+
+% --- Running Headers & Footers ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\footnotesize\itshape\color{inkslate} The Species of the Non-Species}
+\fancyhead[RO]{\footnotesize\itshape\color{inkslate}\nouppercase{\leftmark}}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\footnotesize\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% --- Chapter, Part & Section Typography ---
+\usepackage{titlesec}
+
+\titleformat{\part}[display]
+  {\centering\normalfont\color{inkslate}}
+  {\vspace*{1.6in}\small\scshape\MakeUppercase{\partname~\thepart}}
+  {14pt}
+  {\LARGE\bfseries}
+  [\vspace{12pt}{\color{rulegray}\rule{2in}{0.6pt}}]
+
+\titleformat{\chapter}[display]
+  {\normalfont\color{inkslate}}
+  {}
+  {0pt}
+  {\Large\bfseries\raggedright}
+  [\vspace{6pt}{\color{rulegray}\titlerule[0.5pt]}\vspace{8pt}]
+\titlespacing*{\chapter}{0pt}{10pt}{16pt}
+
+\titleformat{\section}
+  {\normalfont\large\bfseries\color{inkslate}\raggedright}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\section}{0pt}{16pt}{6pt}
+
+\titleformat{\subsection}
+  {\normalfont\normalsize\bfseries\color{inkslate!85!black}\raggedright}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\subsection}{0pt}{12pt}{4pt}
+
+% --- Callout Boxes (for [!NOTE], [!IMPORTANT], etc.) ---
+\usepackage[most]{tcolorbox}
+\newtcolorbox{calloutbox}[1]{
+  breakable,
+  enhanced,
+  colback=calloutbg,
+  colframe=inkslate,
+  boxrule=0pt,
+  leftrule=2.5pt,
+  arc=0pt,
+  left=10pt,
+  right=10pt,
+  top=7pt,
+  bottom=7pt,
+  fonttitle=\small\bfseries\color{inkslate},
+  title=#1,
+  coltitle=inkslate,
+  attach title to upper={\par\vspace{3pt}},
+  before skip=10pt,
+  after skip=10pt
+}
+
+% --- Styled Blockquotes ---
+\usepackage{etoolbox}
+\renewenvironment{quote}{%
+  \par\vspace{6pt}%
+  \list{}{%
+    \leftmargin=16pt
+    \rightmargin=10pt
+    \parsep=2pt
+  }%
+  \item\relax\small\itshape\color{black!85}%
+}{%
+  \endlist\par\vspace{6pt}%
+}
+
+% --- Tables: Crisp booktabs + compact font so 6"x9" tables never overflow ---
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\AtBeginEnvironment{longtable}{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}}
+\AtBeginEnvironment{tabular}{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}}
+
+% --- Images & Captions ---
+\usepackage{graphicx}
+\usepackage{caption}
+\captionsetup{font={footnotesize,it}, labelfont={bf,color=inkslate}, justification=centering}
+
+% Ensure figures never exceed page width/height
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>0.65\textheight 0.65\textheight\else\Gin@nat@height\fi}
+\makeatother
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+
+% --- Code Blocks ---
+\AtBeginEnvironment{Shaded}{\scriptsize}
+\AtBeginEnvironment{verbatim}{\scriptsize}
+
+% --- Hyperlinks (Subtle print-friendly dark slate) ---
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=inkslate,
+  urlcolor=inkslate,
+  citecolor=inkslate,
+  pdftitle={The Species of the Non-Species},
+  pdfsubject={A Deconstructive, Historical-Materialist, and Geometric Framework for Studying AI as a Boundary Anomaly}
+}
+
+% --- Widow/Orphan & Hyphenation Control ---
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\tolerance=1200
+\emergencystretch=1.5em
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}

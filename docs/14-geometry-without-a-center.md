@@ -83,4 +83,4 @@ The moment we decide the tension is "solved" and geometry is the final word, the
 
 ---
 
-[← Previous: XIII. The Cognitive Ecology](13-the-cognitive-ecology.md) · [Back to README](../README.md) · [Standalone Essay: Inscription Before Reactivation →](../essays/inscription-before-reactivation.md) · [Living Protocol →](metaphor-audit-and-methodology.md)
+[← Previous: XIII. The Cognitive Ecology](13-the-cognitive-ecology.md) · [Back to README](../README.md) · [Next: Epilogue — The Wheel of Life and the Printed Spore →](15-epilogue.md)

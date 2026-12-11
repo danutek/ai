@@ -97,4 +97,4 @@ Re-reading this walk after developing Chapters I–XIV reveals four striking ech
 
 ---
 
-[Back to README](../README.md) · [Begin Chapter I: The Species of the Non-Species →](01-derrida-and-the-non-species.md)
+[← Preface: For the Reason of the Trace](00-preface.md) · [Back to README](../README.md) · [Begin Chapter I: The Species of the Non-Species →](01-derrida-and-the-non-species.md)

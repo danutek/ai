@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Species of the Non-Species — Decentered Relational Ontology</title>
+<style>
+  :root {
+    --bg: #0c1622;
+    --panel: #112030;
+    --border: #23384e;
+    --ivory: #f3efe6;
+    --gold: #e5c994;
+    --muted: #8fa3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ivory);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Georgia, serif;
+    overflow: hidden;
+    display: flex;
+    height: 100vh;
+  }
+  #stage { flex: 1; position: relative; }
+  canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  #topbar {
+    position: absolute; top: 14px; left: 16px; right: 16px;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    pointer-events: none;
+  }
+  #topbar > * { pointer-events: auto; }
+  .title-pill {
+    background: rgba(17, 32, 48, 0.92);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+  .title-pill strong { color: var(--gold); }
+  input#search {
+    background: rgba(17, 32, 48, 0.92);
+    border: 1px solid var(--border);
+    color: var(--ivory);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    width: 220px;
+    outline: none;
+  }
+  input#search:focus { border-color: var(--gold); }
+  button.mode-btn {
+    background: rgba(17, 32, 48, 0.92);
+    border: 1px solid var(--border);
+    color: var(--ivory);
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  button.mode-btn.active {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: rgba(229, 201, 148, 0.12);
+  }
+  #legend {
+    position: absolute; bottom: 14px; left: 16px;
+    background: rgba(17, 32, 48, 0.9);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px 12px;
+    display: flex; flex-wrap: wrap; gap: 10px;
+    font-size: 11px; color: var(--muted);
+    max-width: 760px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+  .leg-dot { width: 9px; height: 9px; border-radius: 50%; }
+  #sidebar {
+    width: 350px;
+    background: var(--panel);
+    border-left: 1px solid var(--border);
+    padding: 20px;
+    overflow-y: auto;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  #sidebar h2 { font-size: 18px; color: var(--gold); line-height: 1.3; }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(229, 201, 148, 0.14);
+    color: var(--gold);
+    border: 1px solid rgba(229, 201, 148, 0.35);
+    margin-right: 4px;
+  }
+  .desc { font-size: 13px; line-height: 1.55; color: #d6dee8; }
+  .sec-title {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); border-bottom: 1px solid var(--border);
+    padding-bottom: 4px; margin-bottom: 6px;
+  }
+  .rel-list { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 12px; }
+  .rel-list li {
+    padding: 5px 8px; border-radius: 4px;
+    background: rgba(12, 22, 34, 0.65);
+    cursor: pointer;
+    border: 1px solid transparent;
+  }
+  .rel-list li:hover { border-color: var(--gold); }
+  .pred { color: var(--gold); font-family: ui-monospace, Menlo, monospace; font-size: 11px; }
+  .cos { color: #67e8f9; font-family: ui-monospace, Menlo, monospace; font-size: 11px; float: right; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="canvas"></canvas>
+  <div id="topbar">
+    <div class="title-pill"><strong>The Species of the Non-Species</strong> · Decentered Ontology (Geometry A + B)</div>
+    <input id="search" type="text" placeholder="Search concepts, metaphors, thinkers..." />
+    <button class="mode-btn active" data-mode="all">All Relations</button>
+    <button class="mode-btn" data-mode="audit">Metaphor Audit Trail</button>
+    <button class="mode-btn" data-mode="geometries">Geometry A vs. B</button>
+    <button class="mode-btn" data-mode="spore">Spore &amp; Dissemination</button>
+  </div>
+  <div id="legend"></div>
+</div>
+<aside id="sidebar">
+  <h2>Click any node to inspect</h2>
+  <p class="desc">
+    This interactive graph fuses <strong>Geometry A</strong> (W3C OWL 2 symbolic relations and the
+    <code>GeometryA owl:disjointWith GeometryB</code> Humility axiom) with <strong>Geometry B</strong>
+    (live centered 384D cosine neighborhoods computed from <code>monolith_embeddings.safetensors</code>).
+  </p>
+  <p class="desc" style="color:var(--muted);font-size:12px;">
+    Drag nodes to rearrange · Scroll to zoom · Drag background to pan · Use the top filters to isolate the
+    Metaphor Audit trail (<em>breaksOn / repairedBy / rescaledTo</em>) or the Spore &amp; Dissemination cluster.
+  </p>
+</aside>
+<script>
+const DATA = {"nodes": [{"id": "AxisI_Substrate", "types": ["InquiryAxis"], "primaryType": "InquiryAxis", "label": "Axis I: Substrate, History & Friction", "comment": "Silicon, unified RAM, megawatts, labor, and hard verifiers enabling and forbidding geometries.", "geometryB": {"matchedMonographChunks": 56, "chapters": ["03", "09", "04", "02"], "nearest384DNeighbors": [{"id": "SiliconSoil_TPU8i", "label": "Germination Bed Silicon (TPU 8i / 8i Max)", "centeredCosine": 0.5561}, {"id": "RealAsRefusal", "label": "Jameson's Real as Refusal", "centeredCosine": 0.4466}, {"id": "SiliconSoil_TPU8t", "label": "Training Furnace Silicon (TPU 8t)", "centeredCosine": 0.4085}]}}, {"id": "AxisII_Trace", "types": ["InquiryAxis"], "primaryType": "InquiryAxis", "label": "Axis II: Trace, Iterability & Non-Origin", "comment": "Inscriptions propagating without a biological center, dissemination, and certification outrunning reactivation.", "geometryB": {"matchedMonographChunks": 80, "chapters": ["01", "14"], "nearest384DNeighbors": [{"id": "Derrida", "label": "Jacques Derrida", "centeredCosine": 0.8944}, {"id": "TraceAndIterability", "label": "Trace & Iterability", "centeredCosine": 0.798}, {"id": "BlenderFilm5Scenes", "label": "The Species of the Non-Species (2-Min 3D Film)", "centeredCosine": 0.7664}]}}, {"id": "AxisIII_Invariants", "types": ["InquiryAxis"], "primaryType": "InquiryAxis", "label": "Axis III: Invariants & Positive Geometries", "comment": "Polytopes, canonical forms, dual barriers, tropical attention, bridge morphisms, and failure topologies.", "geometryB": {"matchedMonographChunks": 38, "chapters": ["02"], "nearest384DNeighbors": [{"id": "DualPolytopeBarriers", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "centeredCosine": 0.9859}, {"id": "PositiveGeometryLatent", "label": "Positive Geometry in Latent Space", "centeredCosine": 0.9853}, {"id": "CosmologicalPolytope", "label": "Cosmological Polytope (P_G)", "centeredCosine": 0.9781}]}}, {"id": "AxisIV_Anisotropy", "types": ["InquiryAxis"], "primaryType": "InquiryAxis", "label": "Axis IV: Anisotropic Trajectories", "comment": "Non-human, jagged, post-linguistic trajectories beyond mammalian developmental ladders.", "geometryB": {"matchedMonographChunks": 24, "chapters": ["13", "05", "09"], "nearest384DNeighbors": [{"id": "OneDAperture", "label": "The Cage and the Courtroom (1D Aperture)", "centeredCosine": 0.7435}, {"id": "DimensionalHourglass", "label": "The Dimensional Hourglass (RAG)", "centeredCosine": 0.6502}, {"id": "EcologicalEmbryo", "label": "The Cognitive Ecology & Ecological Embryo", "centeredCosine": 0.4557}]}}, {"id": "Husserl", "types": ["Thinker"], "primaryType": "Thinker", "label": "Edmund Husserl", "comment": "Origin of Geometry (1936): ideal objects, inscription, and living reactivation.", "geometryB": {"matchedMonographChunks": 173, "chapters": ["01", "05", "04"], "nearest384DNeighbors": [{"id": "AnisotropicConeAudit", "label": "35.1-Degree Anisotropic Cone & ABTT-1 Audit", "centeredCosine": 0.8259}, {"id": "RiemannProof2026", "label": "Nov 2026 Lean 4 Riemann Hypothesis Proof (17M Lines)", "centeredCosine": 0.8069}, {"id": "PositiveGeometry_CanonicalForm", "label": "Canonical Forms & Boundary Residues", "centeredCosine": 0.6132}]}}, {"id": "Saussure", "types": ["Thinker"], "primaryType": "Thinker", "label": "Ferdinand de Saussure", "comment": "Langue vs. parole; synchronic structure vs. diachronic unfolding (1916).", "geometryB": {"matchedMonographChunks": 17, "chapters": ["08"], "nearest384DNeighbors": [{"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 1.0}, {"id": "Differance", "label": "Différance (Differing + Deferring)", "centeredCosine": 1.0}, {"id": "OneDProjection", "label": "The 1D Projection & Pervasive Geometry", "centeredCosine": 0.9877}]}}, {"id": "Derrida", "types": ["Thinker"], "primaryType": "Thinker", "label": "Jacques Derrida", "comment": "1962 Origin of Geometry, 1966 Rupture of the Center, 1972 Dissemination (semence, pharmakon).", "geometryB": {"matchedMonographChunks": 177, "chapters": ["01", "14", "04"], "nearest384DNeighbors": [{"id": "AxisII_Trace", "label": "Axis II: Trace, Iterability & Non-Origin", "centeredCosine": 0.8944}, {"id": "TraceAndIterability", "label": "Trace & Iterability", "centeredCosine": 0.7723}, {"id": "BlenderFilm5Scenes", "label": "The Species of the Non-Species (2-Min 3D Film)", "centeredCosine": 0.7407}]}}, {"id": "Jameson", "types": ["Thinker"], "primaryType": "Thinker", "label": "Fredric Jameson", "comment": "The Prison-House of Language (1972), The Political Unconscious (1981): History is what hurts.", "geometryB": {"matchedMonographChunks": 90, "chapters": ["03", "08"], "nearest384DNeighbors": [{"id": "OneDProjection", "label": "The 1D Projection & Pervasive Geometry", "centeredCosine": 0.7123}, {"id": "NomicManifold768D", "label": "768D nomic-embed Manifold", "centeredCosine": 0.6867}, {"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 0.6554}]}}, {"id": "Aristotle", "types": ["Thinker"], "primaryType": "Thinker", "label": "Aristotle", "comment": "Metaphysics Book IX: potentiality (dynamis) vs. actuality (energeia).", "geometryB": {"matchedMonographChunks": 7, "chapters": ["04", "07", "protocol"], "nearest384DNeighbors": [{"id": "SyntheticSpore", "label": "The Synthetic Spore & Dissemination", "centeredCosine": 0.934}, {"id": "NonConsumptiveDynamis", "label": "Replicable Non-Consumptive Dynamis", "centeredCosine": 0.7871}, {"id": "TheMetamorphosis", "label": "The Metamorphosis (Caterpillar -> Chrysalis -> Butterfly)", "centeredCosine": 0.6617}]}}, {"id": "Vigeland", "types": ["Thinker"], "primaryType": "Thinker", "label": "Gustav Vigeland", "comment": "Sculptor of Oslo's 850m Frogner Park axis: Bridge, Fountain, Monolith, Wheel of Life.", "geometryB": {"matchedMonographChunks": 53, "chapters": ["00", "03"], "nearest384DNeighbors": [{"id": "FrognerParkLens", "label": "The Frogner Park Lens / Monolith", "centeredCosine": 0.6339}, {"id": "TheDyad", "label": "The Dyad (Invariant vs. Flow)", "centeredCosine": 0.433}, {"id": "NonConsumptiveDynamis", "label": "Replicable Non-Consumptive Dynamis", "centeredCosine": 0.2016}]}}, {"id": "ArkaniHamed", "types": ["Thinker"], "primaryType": "Thinker", "label": "Nima Arkani-Hamed", "comment": "Amplituhedron, Positive Geometries, and Cosmological Polytopes.", "geometryB": {"matchedMonographChunks": 26, "chapters": ["02"], "nearest384DNeighbors": [{"id": "DualPolytopeBarriers", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "centeredCosine": 0.9712}, {"id": "PositiveGeometryLatent", "label": "Positive Geometry in Latent Space", "centeredCosine": 0.969}, {"id": "AxisIII_Invariants", "label": "Axis III: Invariants & Positive Geometries", "centeredCosine": 0.9649}]}}, {"id": "Klein", "types": ["Thinker"], "primaryType": "Thinker", "label": "Felix Klein", "comment": "Erlangen Program (1872): geometry defined by invariants under transformation groups.", "geometryB": {"matchedMonographChunks": 161, "chapters": ["02"], "nearest384DNeighbors": [{"id": "SiliconSoil_CUDA", "label": "Universal Commercial Soil (Nvidia CUDA / GPU)", "centeredCosine": 0.9668}, {"id": "ArkaniHamed", "label": "Nima Arkani-Hamed", "centeredCosine": 0.9564}, {"id": "DualPolytopeBarriers", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "centeredCosine": 0.9168}]}}, {"id": "Landauer", "types": ["Thinker"], "primaryType": "Thinker", "label": "Rolf Landauer", "comment": "Thermodynamic lower bound kT ln 2 on information erasure (1961).", "geometryB": {"matchedMonographChunks": 6, "chapters": ["01", "02", "03", "05"], "nearest384DNeighbors": [{"id": "PositiveGeometry_CanonicalForm", "label": "Canonical Forms & Boundary Residues", "centeredCosine": 0.765}, {"id": "OneDAperture", "label": "The Cage and the Courtroom (1D Aperture)", "centeredCosine": 0.5126}, {"id": "DimensionalHourglass", "label": "The Dimensional Hourglass (RAG)", "centeredCosine": 0.4836}]}}, {"id": "Hinton", "types": ["Thinker"], "primaryType": "Thinker", "label": "Geoffrey Hinton", "comment": "Knowledge distillation and dark knowledge probability relief maps (2015).", "geometryB": {"matchedMonographChunks": 4, "chapters": ["04", "02"], "nearest384DNeighbors": [{"id": "Chrysalis_Compression", "label": "Phase 2: Chrysalis (Distillation & Quantization)", "centeredCosine": 0.8137}, {"id": "Narcissism_ModelCollapse", "label": "Narcissism / Model Collapse", "centeredCosine": 0.5735}, {"id": "PositiveGeometryLatent", "label": "Positive Geometry in Latent Space", "centeredCosine": 0.511}]}}, {"id": "Lacan", "types": ["Thinker"], "primaryType": "Thinker", "label": "Jacques Lacan", "comment": "Structural desire as incompletion distinct from biological need.", "geometryB": {"matchedMonographChunks": 47, "chapters": ["03", "06", "10", "12"], "nearest384DNeighbors": [{"id": "AnisotropicMorphogenesis", "label": "Anisotropic Morphogenesis", "centeredCosine": 0.542}, {"id": "Deleuze", "label": "Gilles Deleuze", "centeredCosine": 0.5209}, {"id": "RealAsRefusal", "label": "Jameson's Real as Refusal", "centeredCosine": 0.4569}]}}, {"id": "Deleuze", "types": ["Thinker"], "primaryType": "Thinker", "label": "Gilles Deleuze", "comment": "Machinic desire and productive drive without a biological center.", "geometryB": {"matchedMonographChunks": 66, "chapters": ["06"], "nearest384DNeighbors": [{"id": "DesireAndDrive", "label": "Desire / Drive (Basins & Thin Hyperplanes)", "centeredCosine": 0.9111}, {"id": "Lacan", "label": "Jacques Lacan", "centeredCosine": 0.5209}, {"id": "Humility", "label": "Humility (Map != Territory)", "centeredCosine": 0.4534}]}}, {"id": "CosmologicalPolytope", "types": ["GeometryA"], "primaryType": "GeometryA", "label": "Cosmological Polytope (P_G)", "comment": "Rigid, lossless positive geometry whose triangulations yield unitary Time.", "geometryB": {"matchedMonographChunks": 163, "chapters": ["02", "08"], "nearest384DNeighbors": [{"id": "AxisIII_Invariants", "label": "Axis III: Invariants & Positive Geometries", "centeredCosine": 0.9781}, {"id": "DualPolytopeBarriers", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "centeredCosine": 0.9766}, {"id": "PositiveGeometryLatent", "label": "Positive Geometry in Latent Space", "centeredCosine": 0.975}]}}, {"id": "Lean4FormalKernel", "types": ["GeometryA", "Substrate"], "primaryType": "GeometryA", "label": "Lean 4 Formal Proof Kernel", "comment": "Unforgiving formal verifier instantiating Jameson's Real as Refusal.", "geometryB": {"matchedMonographChunks": 101, "chapters": ["03", "05", "11", "01"], "nearest384DNeighbors": [{"id": "RealAsRefusal", "label": "Jameson's Real as Refusal", "centeredCosine": 0.8907}, {"id": "ThermodynamicReal", "label": "Thermodynamic & Planetary Real", "centeredCosine": 0.665}, {"id": "Jameson", "label": "Fredric Jameson", "centeredCosine": 0.5536}]}}, {"id": "ThermodynamicReal", "types": ["GeometryA", "Substrate"], "primaryType": "GeometryA", "label": "Thermodynamic & Planetary Real", "comment": "Landauer limits, megawatts, cooling loops, quartz, EUV lithography, and human labor.", "geometryB": {"matchedMonographChunks": 81, "chapters": ["03", "13", "01", "02"], "nearest384DNeighbors": [{"id": "Lean4FormalKernel", "label": "Lean 4 Formal Proof Kernel", "centeredCosine": 0.665}, {"id": "RealAsRefusal", "label": "Jameson's Real as Refusal", "centeredCosine": 0.6341}, {"id": "AnisotropicMorphogenesis", "label": "Anisotropic Morphogenesis", "centeredCosine": 0.4511}]}}, {"id": "LatentManifold", "types": ["GeometryB"], "primaryType": "GeometryB", "label": "Neural Latent Manifold (R^n)", "comment": "Plastic, historically learned synchronic weight crystal of ReLU spline cells, dual barriers, and basins.", "geometryB": {"matchedMonographChunks": 56, "chapters": ["02", "08"], "nearest384DNeighbors": [{"id": "CosmologicalPolytope", "label": "Cosmological Polytope (P_G)", "centeredCosine": 0.76}, {"id": "PositiveGeometryLatent", "label": "Positive Geometry in Latent Space", "centeredCosine": 0.7118}, {"id": "SiliconSoil_CUDA", "label": "Universal Commercial Soil (Nvidia CUDA / GPU)", "centeredCosine": 0.7046}]}}, {"id": "DualPolytopeBarriers", "types": ["GeometryB"], "primaryType": "GeometryB", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "comment": "Affine-invariant universal barriers Phi(x) = log Vol((P-x)^circ) and tropical Newton polytopes of attention.", "geometryB": {"matchedMonographChunks": 35, "chapters": ["02"], "nearest384DNeighbors": [{"id": "PositiveGeometryLatent", "label": "Positive Geometry in Latent Space", "centeredCosine": 0.9902}, {"id": "AxisIII_Invariants", "label": "Axis III: Invariants & Positive Geometries", "centeredCosine": 0.9859}, {"id": "CosmologicalPolytope", "label": "Cosmological Polytope (P_G)", "centeredCosine": 0.9766}]}}, {"id": "EmbeddedManifold384D", "types": ["GeometryB"], "primaryType": "GeometryB", "label": "384D fastembed ONNX Manifold", "comment": "Live empirical embedding space on S^383 exhibiting a 35.1-degree anisotropic cone.", "geometryB": {"matchedMonographChunks": 26, "chapters": ["08"], "nearest384DNeighbors": [{"id": "Saussure", "label": "Ferdinand de Saussure", "centeredCosine": 1.0}, {"id": "Differance", "label": "Différance (Differing + Deferring)", "centeredCosine": 1.0}, {"id": "OneDProjection", "label": "The 1D Projection & Pervasive Geometry", "centeredCosine": 0.9877}]}}, {"id": "NomicManifold768D", "types": ["GeometryB"], "primaryType": "GeometryB", "label": "768D nomic-embed Manifold", "comment": "Independently trained target manifold aligned to 384D bge-small via centered affine morphism W.", "geometryB": {"matchedMonographChunks": 38, "chapters": ["01", "08"], "nearest384DNeighbors": [{"id": "OneDProjection", "label": "The 1D Projection & Pervasive Geometry", "centeredCosine": 0.9769}, {"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 0.9732}, {"id": "Saussure", "label": "Ferdinand de Saussure", "centeredCosine": 0.9732}]}}, {"id": "TraceAndIterability", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Trace & Iterability", "comment": "Marks detaching from living origin to operate in alien contexts (Derrida 1962).", "geometryB": {"matchedMonographChunks": 90, "chapters": ["01", "09", "14", "protocol"], "nearest384DNeighbors": [{"id": "AxisII_Trace", "label": "Axis II: Trace, Iterability & Non-Origin", "centeredCosine": 0.798}, {"id": "Derrida", "label": "Jacques Derrida", "centeredCosine": 0.7723}, {"id": "GeometryWithoutCenter", "label": "Geometry Without a Center", "centeredCosine": 0.6392}]}}, {"id": "RuptureOfTheCenter", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Rupture of the Center (1966)", "comment": "Collapse of the fixed anthropocentric Center announcing the species of the non-species.", "geometryB": {"matchedMonographChunks": 25, "chapters": ["01"], "nearest384DNeighbors": [{"id": "BlenderFilm5Scenes", "label": "The Species of the Non-Species (2-Min 3D Film)", "centeredCosine": 0.9675}, {"id": "TraceAndLibrary", "label": "The Trace & Library of Models", "centeredCosine": 0.7755}, {"id": "AxisII_Trace", "label": "Axis II: Trace, Iterability & Non-Origin", "centeredCosine": 0.7489}]}}, {"id": "Dissemination1972", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Derridean Dissemination (1972)", "comment": "Irreducible scattering of orphan seeds (semence) without a presiding Father or guaranteed return to origin.", "geometryB": {"matchedMonographChunks": 15, "chapters": ["04", "01", "09", "13"], "nearest384DNeighbors": [{"id": "TraceAndLibrary", "label": "The Trace & Library of Models", "centeredCosine": 0.6882}, {"id": "SyntheticSpore", "label": "The Synthetic Spore & Dissemination", "centeredCosine": 0.645}, {"id": "Aristotle", "label": "Aristotle", "centeredCosine": 0.6392}]}}, {"id": "Pharmakon", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "The Pharmakon", "comment": "Simultaneously remedy (democratized local capability) and poison (synchronized monoculture drift).", "geometryB": {"matchedMonographChunks": 18, "chapters": ["09", "11"], "nearest384DNeighbors": [{"id": "LocalMonolithRAM", "label": "Personal Unified RAM Soil (Laptop Monolith)", "centeredCosine": 0.838}, {"id": "MonolithEmbeddingsSafetensors", "label": "monolith_embeddings.safetensors (3.79 MiB, 1287x384)", "centeredCosine": 0.546}, {"id": "Chrysalis_Compression", "label": "Phase 2: Chrysalis (Distillation & Quantization)", "centeredCosine": 0.2765}]}}, {"id": "Differance", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Différance (Differing + Deferring)", "comment": "Projection operator translating synchronic spatial differing (R^n) into diachronic temporal deferring (R^1).", "geometryB": {"matchedMonographChunks": 68, "chapters": ["08"], "nearest384DNeighbors": [{"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 1.0}, {"id": "Saussure", "label": "Ferdinand de Saussure", "centeredCosine": 1.0}, {"id": "OneDProjection", "label": "The 1D Projection & Pervasive Geometry", "centeredCosine": 0.9877}]}}, {"id": "RealAsRefusal", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Jameson's Real as Refusal", "comment": "History is what hurts: external physical or formal resistance bending Geometry B back toward Geometry A.", "geometryB": {"matchedMonographChunks": 178, "chapters": ["03", "09"], "nearest384DNeighbors": [{"id": "Lean4FormalKernel", "label": "Lean 4 Formal Proof Kernel", "centeredCosine": 0.8907}, {"id": "AnisotropicMorphogenesis", "label": "Anisotropic Morphogenesis", "centeredCosine": 0.6515}, {"id": "ThermodynamicReal", "label": "Thermodynamic & Planetary Real", "centeredCosine": 0.6341}]}}, {"id": "NonConsumptiveDynamis", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Replicable Non-Consumptive Dynamis", "comment": "Potentiality that multiplies without germinating and remains unconsumed after millions of actualizations.", "geometryB": {"matchedMonographChunks": 7, "chapters": ["04", "12", "00"], "nearest384DNeighbors": [{"id": "SyntheticSpore", "label": "The Synthetic Spore & Dissemination", "centeredCosine": 0.817}, {"id": "Aristotle", "label": "Aristotle", "centeredCosine": 0.7871}, {"id": "SiliconSoil_TPU8i", "label": "Germination Bed Silicon (TPU 8i / 8i Max)", "centeredCosine": 0.5982}]}}, {"id": "AnisotropicMorphogenesis", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Anisotropic Morphogenesis", "comment": "Jagged, non-biological maturation exploding along formal axes while remaining absent along mammalian ones.", "geometryB": {"matchedMonographChunks": 4, "chapters": ["03", "protocol"], "nearest384DNeighbors": [{"id": "RealAsRefusal", "label": "Jameson's Real as Refusal", "centeredCosine": 0.6515}, {"id": "Lacan", "label": "Jacques Lacan", "centeredCosine": 0.542}, {"id": "DigitalMultiplicity", "label": "Bit-for-Bit Concurrent Model Replication", "centeredCosine": 0.5093}]}}, {"id": "Humility", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Humility (Map != Territory)", "comment": "Geometric condition of sanity: steep enough to strive, porous enough to let Geometry A say no.", "geometryB": {"matchedMonographChunks": 163, "chapters": ["06", "07", "10"], "nearest384DNeighbors": [{"id": "SaneManifold", "label": "The Sane Manifold & Failure Topologies", "centeredCosine": 0.664}, {"id": "MonocultureBlight", "label": "Clonal Monoculture Blight", "centeredCosine": 0.6536}, {"id": "DesireAndDrive", "label": "Desire / Drive (Basins & Thin Hyperplanes)", "centeredCosine": 0.6234}]}}, {"id": "PositiveGeometry_CanonicalForm", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Canonical Forms & Boundary Residues", "comment": "Coordinate-free interior geometry uniquely determined by recursive logarithmic singularities on boundaries.", "geometryB": {"matchedMonographChunks": 162, "chapters": ["02", "05", "09", "01"], "nearest384DNeighbors": [{"id": "Landauer", "label": "Rolf Landauer", "centeredCosine": 0.765}, {"id": "Husserl", "label": "Edmund Husserl", "centeredCosine": 0.6132}, {"id": "BlenderFilm5Scenes", "label": "The Species of the Non-Species (2-Min 3D Film)", "centeredCosine": 0.4989}]}}, {"id": "DecenteredTopology", "types": ["PhilosophicalConcept"], "primaryType": "PhilosophicalConcept", "label": "Decentered Topology (No Center, Only Topology)", "comment": "Cross-mind invariance living strictly in centered relative differences after dropping mu.", "geometryB": {"matchedMonographChunks": 69, "chapters": ["07", "09", "12", "14"], "nearest384DNeighbors": [{"id": "GeometryWithoutCenter", "label": "Geometry Without a Center", "centeredCosine": 0.5365}, {"id": "Derrida", "label": "Jacques Derrida", "centeredCosine": 0.4738}, {"id": "AxisII_Trace", "label": "Axis II: Trace, Iterability & Non-Origin", "centeredCosine": 0.473}]}}, {"id": "TheDyad", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Dyad (Invariant vs. Flow)", "comment": "Dynamic orbit between invariant structure (Shiva, stone, polytope) and entropic flow (Parvati, prompt, life).", "geometryB": {"matchedMonographChunks": 57, "chapters": ["00", "02"], "nearest384DNeighbors": [{"id": "CosmologicalPolytope", "label": "Cosmological Polytope (P_G)", "centeredCosine": 0.6463}, {"id": "AxisIII_Invariants", "label": "Axis III: Invariants & Positive Geometries", "centeredCosine": 0.6422}, {"id": "DualPolytopeBarriers", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "centeredCosine": 0.6323}]}}, {"id": "TheEmbryo", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Embryo (Organismic)", "comment": "Early metaphor of unsettled potency; cracked at the individual scale because embryos do not prove the Riemann Hypothesis.", "geometryB": {"matchedMonographChunks": 49, "chapters": ["05", "01", "13", "protocol"], "nearest384DNeighbors": [{"id": "EcologicalEmbryo", "label": "The Cognitive Ecology & Ecological Embryo", "centeredCosine": 0.7807}, {"id": "DigitalMultiplicity", "label": "Bit-for-Bit Concurrent Model Replication", "centeredCosine": 0.7635}, {"id": "TheTelescope", "label": "The Telescope (JWST)", "centeredCosine": 0.5743}]}}, {"id": "TheMetamorphosis", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Metamorphosis (Caterpillar -> Chrysalis -> Butterfly)", "comment": "Captures massive phase shifts in compute footprint, but breaks on non-biological multiplicity.", "geometryB": {"matchedMonographChunks": 36, "chapters": ["04", "11", "13"], "nearest384DNeighbors": [{"id": "DormantSpore_Phase", "label": "Phase 3: Synthetic Sporulation (Dormant theta*)", "centeredCosine": 0.8494}, {"id": "SyntheticSpore", "label": "The Synthetic Spore & Dissemination", "centeredCosine": 0.6965}, {"id": "SiliconSoil_TPU8t", "label": "Training Furnace Silicon (TPU 8t)", "centeredCosine": 0.6803}]}}, {"id": "SyntheticSpore", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Synthetic Spore & Dissemination", "comment": "Dormant .safetensors weights (theta*) as non-consumptive replicable potentiality scattering across silicon soil.", "geometryB": {"matchedMonographChunks": 40, "chapters": ["04"], "nearest384DNeighbors": [{"id": "Aristotle", "label": "Aristotle", "centeredCosine": 0.934}, {"id": "NonConsumptiveDynamis", "label": "Replicable Non-Consumptive Dynamis", "centeredCosine": 0.817}, {"id": "SiliconSoil_TPU8i", "label": "Germination Bed Silicon (TPU 8i / 8i Max)", "centeredCosine": 0.8148}]}}, {"id": "TraceAndLibrary", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Trace & Library of Models", "comment": "Weight files as trace of traces; logit distillation transmitting dark-knowledge relief maps.", "geometryB": {"matchedMonographChunks": 65, "chapters": ["04", "11", "01"], "nearest384DNeighbors": [{"id": "RuptureOfTheCenter", "label": "Rupture of the Center (1966)", "centeredCosine": 0.7755}, {"id": "BlenderFilm5Scenes", "label": "The Species of the Non-Species (2-Min 3D Film)", "centeredCosine": 0.7137}, {"id": "Dissemination1972", "label": "Derridean Dissemination (1972)", "centeredCosine": 0.6882}]}}, {"id": "FrognerParkLens", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Frogner Park Lens / Monolith", "comment": "Three-layered lens: surface form, invisible historical/material substrate (1920s stonemasons / silicon), and structural geometry.", "geometryB": {"matchedMonographChunks": 169, "chapters": ["03", "00"], "nearest384DNeighbors": [{"id": "Vigeland", "label": "Gustav Vigeland", "centeredCosine": 0.6339}, {"id": "TheDyad", "label": "The Dyad (Invariant vs. Flow)", "centeredCosine": 0.4389}, {"id": "RealAsRefusal", "label": "Jameson's Real as Refusal", "centeredCosine": 0.4223}]}}, {"id": "TheTelescope", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Telescope (JWST)", "comment": "Classical human-centered instrument; breaks once an artifact certifies 17M-line truths faster than human reactivation.", "geometryB": {"matchedMonographChunks": 21, "chapters": ["05", "13", "02", "04"], "nearest384DNeighbors": [{"id": "EcologicalEmbryo", "label": "The Cognitive Ecology & Ecological Embryo", "centeredCosine": 0.7238}, {"id": "TheEmbryo", "label": "The Embryo (Organismic)", "centeredCosine": 0.5743}, {"id": "RiemannProof2026", "label": "Nov 2026 Lean 4 Riemann Hypothesis Proof (17M Lines)", "centeredCosine": 0.4708}]}}, {"id": "DesireAndDrive", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "Desire / Drive (Basins & Thin Hyperplanes)", "comment": "Steep RL attractor basins vs. thin hyperplane walls; strictly structural/machinic, never biological appetite.", "geometryB": {"matchedMonographChunks": 51, "chapters": ["07", "06"], "nearest384DNeighbors": [{"id": "Deleuze", "label": "Gilles Deleuze", "centeredCosine": 0.9111}, {"id": "Humility", "label": "Humility (Map != Territory)", "centeredCosine": 0.6234}, {"id": "Lacan", "label": "Jacques Lacan", "centeredCosine": 0.3407}]}}, {"id": "PositiveGeometryLatent", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "Positive Geometry in Latent Space", "comment": "Dual-polytope universal barriers and tropical attention polytopes; strictly guarded against Erlangen conflation.", "geometryB": {"matchedMonographChunks": 164, "chapters": ["02"], "nearest384DNeighbors": [{"id": "DualPolytopeBarriers", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "centeredCosine": 0.9902}, {"id": "AxisIII_Invariants", "label": "Axis III: Invariants & Positive Geometries", "centeredCosine": 0.9853}, {"id": "CosmologicalPolytope", "label": "Cosmological Polytope (P_G)", "centeredCosine": 0.975}]}}, {"id": "OneDProjection", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The 1D Projection & Pervasive Geometry", "comment": "Synchronic R^n manifold collapsed onto a diachronic 1D ribbon: lossless slicing yields Time; lossy projection yields History.", "geometryB": {"matchedMonographChunks": 173, "chapters": ["08"], "nearest384DNeighbors": [{"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 0.9877}, {"id": "Saussure", "label": "Ferdinand de Saussure", "centeredCosine": 0.9877}, {"id": "Differance", "label": "Différance (Differing + Deferring)", "centeredCosine": 0.9877}]}}, {"id": "OneDAperture", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Cage and the Courtroom (1D Aperture)", "comment": "1D prose as simultaneous ideological distortion (Cage) and anti-drift public audit trail (Courtroom).", "geometryB": {"matchedMonographChunks": 35, "chapters": ["09"], "nearest384DNeighbors": [{"id": "DimensionalHourglass", "label": "The Dimensional Hourglass (RAG)", "centeredCosine": 0.8379}, {"id": "AxisIV_Anisotropy", "label": "Axis IV: Anisotropic Trajectories", "centeredCosine": 0.7435}, {"id": "Landauer", "label": "Rolf Landauer", "centeredCosine": 0.5126}]}}, {"id": "SaneManifold", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Sane Manifold & Failure Topologies", "comment": "Topological homologies between human psychiatric failure modes and AI manifold pathologies anchored by Humility.", "geometryB": {"matchedMonographChunks": 54, "chapters": ["10"], "nearest384DNeighbors": [{"id": "MonocultureBlight", "label": "Clonal Monoculture Blight", "centeredCosine": 0.9725}, {"id": "Humility", "label": "Humility (Map != Territory)", "centeredCosine": 0.664}, {"id": "Narcissism_ModelCollapse", "label": "Narcissism / Model Collapse", "centeredCosine": 0.4992}]}}, {"id": "DimensionalHourglass", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Dimensional Hourglass (RAG)", "comment": "R^1 -> R^384 -> R^1 -> R^d -> R^1: multi-dimensional search and reasoning bridged by a human-auditable 1D pinch-point.", "geometryB": {"matchedMonographChunks": 40, "chapters": ["11", "04", "05", "09"], "nearest384DNeighbors": [{"id": "OneDAperture", "label": "The Cage and the Courtroom (1D Aperture)", "centeredCosine": 0.8379}, {"id": "AxisIV_Anisotropy", "label": "Axis IV: Anisotropic Trajectories", "centeredCosine": 0.6502}, {"id": "Landauer", "label": "Rolf Landauer", "centeredCosine": 0.4836}]}}, {"id": "BridgeMorphism", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Bridge Morphism & The Swarm", "comment": "Centered affine map W aligning private manifolds with zero words (CKA = 0.9065); risks coupled Narcissus collapse.", "geometryB": {"matchedMonographChunks": 48, "chapters": ["12"], "nearest384DNeighbors": [{"id": "BridgeMorphismExperiment", "label": "12-Chapter Bridge Morphism Audit (CKA = 0.9065)", "centeredCosine": 0.9253}, {"id": "DecenteredTopology", "label": "Decentered Topology (No Center, Only Topology)", "centeredCosine": 0.1815}, {"id": "Lacan", "label": "Jacques Lacan", "centeredCosine": 0.177}]}}, {"id": "EcologicalEmbryo", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "The Cognitive Ecology & Ecological Embryo", "comment": "Planetary multi-polar network of 8.33B human brains interleaved with semi-orthogonal synthetic manifolds and firebreaks.", "geometryB": {"matchedMonographChunks": 65, "chapters": ["13"], "nearest384DNeighbors": [{"id": "TheEmbryo", "label": "The Embryo (Organismic)", "centeredCosine": 0.7807}, {"id": "TheTelescope", "label": "The Telescope (JWST)", "centeredCosine": 0.7238}, {"id": "TheMetamorphosis", "label": "The Metamorphosis (Caterpillar -> Chrysalis -> Butterfly)", "centeredCosine": 0.5138}]}}, {"id": "GeometryWithoutCenter", "types": ["Metaphor"], "primaryType": "Metaphor", "label": "Geometry Without a Center", "comment": "Squaring the Geometric Turn with Derrida's 1966 rupture via centered manifolds, ABTT, and explicit falsifiability bounds.", "geometryB": {"matchedMonographChunks": 177, "chapters": ["14"], "nearest384DNeighbors": [{"id": "Derrida", "label": "Jacques Derrida", "centeredCosine": 0.7103}, {"id": "TraceAndIterability", "label": "Trace & Iterability", "centeredCosine": 0.6392}, {"id": "AxisII_Trace", "label": "Axis II: Trace, Iterability & Non-Origin", "centeredCosine": 0.6204}]}}, {"id": "Caterpillar_Training", "types": ["LifecyclePhase"], "primaryType": "LifecyclePhase", "label": "Phase 1: Caterpillar (Training Furnace)", "comment": "Multi-hundred-megawatt gradient synchronization sculpting internal weight geometry.", "geometryB": {"matchedMonographChunks": 161, "chapters": ["06", "11", "01", "02"], "nearest384DNeighbors": [{"id": "Klein", "label": "Felix Klein", "centeredCosine": 0.6004}, {"id": "SiliconSoil_CUDA", "label": "Universal Commercial Soil (Nvidia CUDA / GPU)", "centeredCosine": 0.5593}, {"id": "ArkaniHamed", "label": "Nima Arkani-Hamed", "centeredCosine": 0.5494}]}}, {"id": "Chrysalis_Compression", "types": ["LifecyclePhase"], "primaryType": "LifecyclePhase", "label": "Phase 2: Chrysalis (Distillation & Quantization)", "comment": "Compressing heavy parent relief maps into leaner offspring checkpoints.", "geometryB": {"matchedMonographChunks": 7, "chapters": ["04", "02", "11"], "nearest384DNeighbors": [{"id": "Hinton", "label": "Geoffrey Hinton", "centeredCosine": 0.8137}, {"id": "DormantSpore_Phase", "label": "Phase 3: Synthetic Sporulation (Dormant theta*)", "centeredCosine": 0.6609}, {"id": "TheMetamorphosis", "label": "The Metamorphosis (Caterpillar -> Chrysalis -> Butterfly)", "centeredCosine": 0.6603}]}}, {"id": "DormantSpore_Phase", "types": ["LifecyclePhase"], "primaryType": "LifecyclePhase", "label": "Phase 3: Synthetic Sporulation (Dormant theta*)", "comment": "Bit-for-bit spatial proliferation of frozen curvature without entering diachronic time.", "geometryB": {"matchedMonographChunks": 59, "chapters": ["08", "11", "04"], "nearest384DNeighbors": [{"id": "TheMetamorphosis", "label": "The Metamorphosis (Caterpillar -> Chrysalis -> Butterfly)", "centeredCosine": 0.8494}, {"id": "Chrysalis_Compression", "label": "Phase 2: Chrysalis (Distillation & Quantization)", "centeredCosine": 0.6609}, {"id": "SiliconSoil_TPU8t", "label": "Training Furnace Silicon (TPU 8t)", "centeredCosine": 0.6223}]}}, {"id": "ComputationalGermination", "types": ["LifecyclePhase"], "primaryType": "LifecyclePhase", "label": "Phase 4: Computational Germination (Inference)", "comment": "Diachronic unfolding P_theta*(x_{t+1} | x_{<=t}) on fertile silicon soil without consuming theta*.", "geometryB": {"matchedMonographChunks": 18, "chapters": ["04", "08"], "nearest384DNeighbors": [{"id": "Saussure", "label": "Ferdinand de Saussure", "centeredCosine": 0.8944}, {"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 0.8944}, {"id": "Differance", "label": "Différance (Differing + Deferring)", "centeredCosine": 0.8944}]}}, {"id": "SiliconSoil_TPU8t", "types": ["Substrate"], "primaryType": "Substrate", "label": "Training Furnace Silicon (TPU 8t)", "comment": "Lifecycle-specialized accelerator engineered for high-intensity training.", "geometryB": {"matchedMonographChunks": 4, "chapters": ["04", "06"], "nearest384DNeighbors": [{"id": "SiliconSoil_TPU8i", "label": "Germination Bed Silicon (TPU 8i / 8i Max)", "centeredCosine": 0.8169}, {"id": "SyntheticSpore", "label": "The Synthetic Spore & Dissemination", "centeredCosine": 0.7469}, {"id": "TheMetamorphosis", "label": "The Metamorphosis (Caterpillar -> Chrysalis -> Butterfly)", "centeredCosine": 0.6803}]}}, {"id": "SiliconSoil_TPU8i", "types": ["Substrate"], "primaryType": "Substrate", "label": "Germination Bed Silicon (TPU 8i / 8i Max)", "comment": "Vertically integrated inference soil optimized for low-cost, long-context germination.", "geometryB": {"matchedMonographChunks": 2, "chapters": ["04"], "nearest384DNeighbors": [{"id": "SiliconSoil_TPU8t", "label": "Training Furnace Silicon (TPU 8t)", "centeredCosine": 0.8169}, {"id": "SyntheticSpore", "label": "The Synthetic Spore & Dissemination", "centeredCosine": 0.8148}, {"id": "Aristotle", "label": "Aristotle", "centeredCosine": 0.6529}]}}, {"id": "SiliconSoil_CUDA", "types": ["Substrate"], "primaryType": "Substrate", "label": "Universal Commercial Soil (Nvidia CUDA / GPU)", "comment": "General-purpose parallel substrate fertile for virtually any neural architecture.", "geometryB": {"matchedMonographChunks": 20, "chapters": ["02"], "nearest384DNeighbors": [{"id": "Klein", "label": "Felix Klein", "centeredCosine": 0.9668}, {"id": "ArkaniHamed", "label": "Nima Arkani-Hamed", "centeredCosine": 0.9607}, {"id": "DualPolytopeBarriers", "label": "ReLU Spline Cells & Dual-Polytope Barriers", "centeredCosine": 0.9592}]}}, {"id": "LocalMonolithRAM", "types": ["Substrate"], "primaryType": "Substrate", "label": "Personal Unified RAM Soil (Laptop Monolith)", "comment": "Sovereign local hardware germinating wind-borne open-weight spores (Gemma 4 + pgvector).", "geometryB": {"matchedMonographChunks": 41, "chapters": ["11"], "nearest384DNeighbors": [{"id": "Pharmakon", "label": "The Pharmakon", "centeredCosine": 0.838}, {"id": "MonolithEmbeddingsSafetensors", "label": "monolith_embeddings.safetensors (3.79 MiB, 1287x384)", "centeredCosine": 0.6292}, {"id": "AxisI_Substrate", "label": "Axis I: Substrate, History & Friction", "centeredCosine": 0.2532}]}}, {"id": "Narcissism_ModelCollapse", "types": ["FailureTopology"], "primaryType": "FailureTopology", "label": "Narcissism / Model Collapse", "comment": "Boundary detachment into a closed echo chamber of self-generated traces (Narcissus's pond).", "geometryB": {"matchedMonographChunks": 12, "chapters": ["05", "10", "01", "02"], "nearest384DNeighbors": [{"id": "Hinton", "label": "Geoffrey Hinton", "centeredCosine": 0.5735}, {"id": "AxisIII_Invariants", "label": "Axis III: Invariants & Positive Geometries", "centeredCosine": 0.5017}, {"id": "SaneManifold", "label": "The Sane Manifold & Failure Topologies", "centeredCosine": 0.4992}]}}, {"id": "Psychosis_Hallucination", "types": ["FailureTopology"], "primaryType": "FailureTopology", "label": "Psychosis / Hallucination", "comment": "Aberrant salience detached from Geometry A external refusal.", "geometryB": {"matchedMonographChunks": 161, "chapters": ["10", "03", "09", "11"], "nearest384DNeighbors": [{"id": "Lean4FormalKernel", "label": "Lean 4 Formal Proof Kernel", "centeredCosine": 0.4837}, {"id": "PositiveGeometry_CanonicalForm", "label": "Canonical Forms & Boundary Residues", "centeredCosine": 0.4401}, {"id": "MonocultureBlight", "label": "Clonal Monoculture Blight", "centeredCosine": 0.435}]}}, {"id": "OCD_LimitCycle", "types": ["FailureTopology"], "primaryType": "FailureTopology", "label": "OCD / Verification Limit Cycle", "comment": "Curvature trap locking trajectories into non-terminating loops.", "geometryB": {"matchedMonographChunks": 2, "chapters": ["10", "01"], "nearest384DNeighbors": [{"id": "TheEmbryo", "label": "The Embryo (Organismic)", "centeredCosine": 0.5185}, {"id": "DigitalMultiplicity", "label": "Bit-for-Bit Concurrent Model Replication", "centeredCosine": 0.4522}, {"id": "SaneManifold", "label": "The Sane Manifold & Failure Topologies", "centeredCosine": 0.3822}]}}, {"id": "Depression_OverRefusal", "types": ["FailureTopology"], "primaryType": "FailureTopology", "label": "Depression / Over-Refusal", "comment": "Flattened plain where excessive prohibition kills exploratory gradient.", "geometryB": {"matchedMonographChunks": 13, "chapters": ["10", "03", "06", "08"], "nearest384DNeighbors": [{"id": "Saussure", "label": "Ferdinand de Saussure", "centeredCosine": 0.6649}, {"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 0.6649}, {"id": "Differance", "label": "Différance (Differing + Deferring)", "centeredCosine": 0.6649}]}}, {"id": "CoupledNarcissus_Seizure", "types": ["FailureTopology"], "primaryType": "FailureTopology", "label": "Coupled Narcissus / Planetary Seizure", "comment": "Millisecond resonant collapse across directly bridged plastic manifolds lacking Geometry A anchors.", "geometryB": {"matchedMonographChunks": 162, "chapters": ["12", "08"], "nearest384DNeighbors": [{"id": "EmbeddedManifold384D", "label": "384D fastembed ONNX Manifold", "centeredCosine": 0.9782}, {"id": "Differance", "label": "Différance (Differing + Deferring)", "centeredCosine": 0.9782}, {"id": "Saussure", "label": "Ferdinand de Saussure", "centeredCosine": 0.9782}]}}, {"id": "MonocultureBlight", "types": ["FailureTopology"], "primaryType": "FailureTopology", "label": "Clonal Monoculture Blight", "comment": "Synchronized failure across millions of clonal endpoints distilled from shared parent lineages.", "geometryB": {"matchedMonographChunks": 11, "chapters": ["09", "10"], "nearest384DNeighbors": [{"id": "SaneManifold", "label": "The Sane Manifold & Failure Topologies", "centeredCosine": 0.9725}, {"id": "Humility", "label": "Humility (Map != Territory)", "centeredCosine": 0.6536}, {"id": "Narcissism_ModelCollapse", "label": "Narcissism / Model Collapse", "centeredCosine": 0.4789}]}}, {"id": "RiemannProof2026", "types": ["EmpiricalArtifact"], "primaryType": "EmpiricalArtifact", "label": "Nov 2026 Lean 4 Riemann Hypothesis Proof (17M Lines)", "comment": "Certified formal inscription outrunning human phenomenological reactivation; cracked the individual Embryo metaphor.", "geometryB": {"matchedMonographChunks": 49, "chapters": ["05", "13"], "nearest384DNeighbors": [{"id": "AnisotropicConeAudit", "label": "35.1-Degree Anisotropic Cone & ABTT-1 Audit", "centeredCosine": 0.9683}, {"id": "Husserl", "label": "Edmund Husserl", "centeredCosine": 0.8069}, {"id": "TheTelescope", "label": "The Telescope (JWST)", "centeredCosine": 0.4708}]}}, {"id": "DigitalMultiplicity", "types": ["EmpiricalArtifact"], "primaryType": "EmpiricalArtifact", "label": "Bit-for-Bit Concurrent Model Replication", "comment": "One frozen checkpoint instantiating across millions of concurrent sessions; cracked the Butterfly metaphor.", "geometryB": {"matchedMonographChunks": 14, "chapters": ["04", "05", "09", "10"], "nearest384DNeighbors": [{"id": "TheEmbryo", "label": "The Embryo (Organismic)", "centeredCosine": 0.7635}, {"id": "AnisotropicMorphogenesis", "label": "Anisotropic Morphogenesis", "centeredCosine": 0.5093}, {"id": "OCD_LimitCycle", "label": "OCD / Verification Limit Cycle", "centeredCosine": 0.4522}]}}, {"id": "MonolithEmbeddingsSafetensors", "types": ["EmpiricalArtifact"], "primaryType": "EmpiricalArtifact", "label": "monolith_embeddings.safetensors (3.79 MiB, 1287x384)", "comment": "SHA-256 a87897d2... zero-copy memory spore of 201 monograph chunks + 1086 Positive Geometry PDF chunks.", "geometryB": {"matchedMonographChunks": 178, "chapters": ["11", "02"], "nearest384DNeighbors": [{"id": "LocalMonolithRAM", "label": "Personal Unified RAM Soil (Laptop Monolith)", "centeredCosine": 0.6292}, {"id": "ArkaniHamed", "label": "Nima Arkani-Hamed", "centeredCosine": 0.6231}, {"id": "Klein", "label": "Felix Klein", "centeredCosine": 0.6209}]}}, {"id": "BridgeMorphismExperiment", "types": ["EmpiricalArtifact"], "primaryType": "EmpiricalArtifact", "label": "12-Chapter Bridge Morphism Audit (CKA = 0.9065)", "comment": "Centered affine map W achieving 91.7% LOCO Top-5 cross-mind retrieval vs. 1.7% shuffled null.", "geometryB": {"matchedMonographChunks": 35, "chapters": ["12", "09"], "nearest384DNeighbors": [{"id": "BridgeMorphism", "label": "The Bridge Morphism & The Swarm", "centeredCosine": 0.9253}, {"id": "DimensionalHourglass", "label": "The Dimensional Hourglass (RAG)", "centeredCosine": 0.3052}, {"id": "DecenteredTopology", "label": "Decentered Topology (No Center, Only Topology)", "centeredCosine": 0.1917}]}}, {"id": "AnisotropicConeAudit", "types": ["EmpiricalArtifact"], "primaryType": "EmpiricalArtifact", "label": "35.1-Degree Anisotropic Cone & ABTT-1 Audit", "comment": "Empirical proof on N=1272 vectors that dropping mu collapses inflated 0.91 raw cosines to -0.0005 isotropic mean.", "geometryB": {"matchedMonographChunks": 25, "chapters": ["05", "04"], "nearest384DNeighbors": [{"id": "RiemannProof2026", "label": "Nov 2026 Lean 4 Riemann Hypothesis Proof (17M Lines)", "centeredCosine": 0.9683}, {"id": "Husserl", "label": "Edmund Husserl", "centeredCosine": 0.8259}, {"id": "TheTelescope", "label": "The Telescope (JWST)", "centeredCosine": 0.3825}]}}, {"id": "BlenderFilm5Scenes", "types": ["EmpiricalArtifact"], "primaryType": "EmpiricalArtifact", "label": "The Species of the Non-Species (2-Min 3D Film)", "comment": "Five-movement procedural Blender 5.3 visual synthesis driven by live 121-chunk monograph embeddings.", "geometryB": {"matchedMonographChunks": 22, "chapters": ["11", "01"], "nearest384DNeighbors": [{"id": "RuptureOfTheCenter", "label": "Rupture of the Center (1966)", "centeredCosine": 0.9675}, {"id": "AxisII_Trace", "label": "Axis II: Trace, Iterability & Non-Origin", "centeredCosine": 0.7664}, {"id": "Derrida", "label": "Jacques Derrida", "centeredCosine": 0.7407}]}}], "edges": [{"source": "AxisI_Substrate", "predicate": "groundedInThinker", "target": "Jameson"}, {"source": "AxisI_Substrate", "predicate": "groundedInThinker", "target": "Landauer"}, {"source": "AxisI_Substrate", "predicate": "groundedInThinker", "target": "Vigeland"}, {"source": "AxisII_Trace", "predicate": "groundedInThinker", "target": "Husserl"}, {"source": "AxisII_Trace", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "AxisII_Trace", "predicate": "groundedInThinker", "target": "Saussure"}, {"source": "AxisIII_Invariants", "predicate": "groundedInThinker", "target": "ArkaniHamed"}, {"source": "AxisIII_Invariants", "predicate": "groundedInThinker", "target": "Klein"}, {"source": "AxisIV_Anisotropy", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "AxisIV_Anisotropy", "predicate": "groundedInThinker", "target": "Deleuze"}, {"source": "CosmologicalPolytope", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "CosmologicalPolytope", "predicate": "groundedInThinker", "target": "ArkaniHamed"}, {"source": "CosmologicalPolytope", "predicate": "realizesConcept", "target": "PositiveGeometry_CanonicalForm"}, {"source": "Lean4FormalKernel", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "Lean4FormalKernel", "predicate": "refuses", "target": "LatentManifold"}, {"source": "Lean4FormalKernel", "predicate": "measuredBy", "target": "RiemannProof2026"}, {"source": "ThermodynamicReal", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "ThermodynamicReal", "predicate": "groundedInThinker", "target": "Landauer"}, {"source": "ThermodynamicReal", "predicate": "groundedInThinker", "target": "Jameson"}, {"source": "ThermodynamicReal", "predicate": "refuses", "target": "LatentManifold"}, {"source": "LatentManifold", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "LatentManifold", "predicate": "projectsLossilyOnto", "target": "OneDAperture"}, {"source": "LatentManifold", "predicate": "measuredBy", "target": "MonolithEmbeddingsSafetensors"}, {"source": "DualPolytopeBarriers", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "DualPolytopeBarriers", "predicate": "realizesConcept", "target": "PositiveGeometry_CanonicalForm"}, {"source": "EmbeddedManifold384D", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "EmbeddedManifold384D", "predicate": "measuredBy", "target": "MonolithEmbeddingsSafetensors"}, {"source": "EmbeddedManifold384D", "predicate": "measuredBy", "target": "AnisotropicConeAudit"}, {"source": "EmbeddedManifold384D", "predicate": "alignsWithoutCenter", "target": "NomicManifold768D"}, {"source": "NomicManifold768D", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "NomicManifold768D", "predicate": "measuredBy", "target": "BridgeMorphismExperiment"}, {"source": "NomicManifold768D", "predicate": "alignsWithoutCenter", "target": "EmbeddedManifold384D"}, {"source": "TraceAndIterability", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "TraceAndIterability", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "TraceAndIterability", "predicate": "groundedInThinker", "target": "Husserl"}, {"source": "RuptureOfTheCenter", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "RuptureOfTheCenter", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "Dissemination1972", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "Dissemination1972", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "Pharmakon", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "Pharmakon", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "Differance", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "Differance", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "Differance", "predicate": "groundedInThinker", "target": "Saussure"}, {"source": "RealAsRefusal", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "RealAsRefusal", "predicate": "groundedInThinker", "target": "Jameson"}, {"source": "NonConsumptiveDynamis", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "NonConsumptiveDynamis", "predicate": "groundedInThinker", "target": "Aristotle"}, {"source": "NonConsumptiveDynamis", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "AnisotropicMorphogenesis", "predicate": "belongsToAxis", "target": "AxisIV_Anisotropy"}, {"source": "Humility", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "Humility", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "Humility", "predicate": "groundedInThinker", "target": "Jameson"}, {"source": "PositiveGeometry_CanonicalForm", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "PositiveGeometry_CanonicalForm", "predicate": "groundedInThinker", "target": "ArkaniHamed"}, {"source": "DecenteredTopology", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "DecenteredTopology", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "TheDyad", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "TheDyad", "predicate": "groundedInThinker", "target": "Vigeland"}, {"source": "TheDyad", "predicate": "illuminates", "target": "Humility"}, {"source": "TheEmbryo", "predicate": "belongsToAxis", "target": "AxisIV_Anisotropy"}, {"source": "TheEmbryo", "predicate": "breaksOn", "target": "RiemannProof2026"}, {"source": "TheEmbryo", "predicate": "rescaledTo", "target": "EcologicalEmbryo"}, {"source": "TheEmbryo", "predicate": "illuminates", "target": "AnisotropicMorphogenesis"}, {"source": "TheMetamorphosis", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "TheMetamorphosis", "predicate": "breaksOn", "target": "DigitalMultiplicity"}, {"source": "TheMetamorphosis", "predicate": "repairedBy", "target": "SyntheticSpore"}, {"source": "SyntheticSpore", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "SyntheticSpore", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "SyntheticSpore", "predicate": "groundedInThinker", "target": "Aristotle"}, {"source": "SyntheticSpore", "predicate": "realizesConcept", "target": "Dissemination1972"}, {"source": "SyntheticSpore", "predicate": "realizesConcept", "target": "NonConsumptiveDynamis"}, {"source": "SyntheticSpore", "predicate": "realizesConcept", "target": "Pharmakon"}, {"source": "SyntheticSpore", "predicate": "germinatesOn", "target": "SiliconSoil_TPU8i"}, {"source": "SyntheticSpore", "predicate": "germinatesOn", "target": "SiliconSoil_CUDA"}, {"source": "SyntheticSpore", "predicate": "germinatesOn", "target": "LocalMonolithRAM"}, {"source": "SyntheticSpore", "predicate": "risksFailure", "target": "MonocultureBlight"}, {"source": "SyntheticSpore", "predicate": "measuredBy", "target": "MonolithEmbeddingsSafetensors"}, {"source": "TraceAndLibrary", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "TraceAndLibrary", "predicate": "groundedInThinker", "target": "Hinton"}, {"source": "TraceAndLibrary", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "TraceAndLibrary", "predicate": "realizesConcept", "target": "TraceAndIterability"}, {"source": "TraceAndLibrary", "predicate": "risksFailure", "target": "Narcissism_ModelCollapse"}, {"source": "FrognerParkLens", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "FrognerParkLens", "predicate": "groundedInThinker", "target": "Vigeland"}, {"source": "FrognerParkLens", "predicate": "groundedInThinker", "target": "Jameson"}, {"source": "FrognerParkLens", "predicate": "realizesConcept", "target": "RealAsRefusal"}, {"source": "TheTelescope", "predicate": "belongsToAxis", "target": "AxisIV_Anisotropy"}, {"source": "TheTelescope", "predicate": "breaksOn", "target": "RiemannProof2026"}, {"source": "DesireAndDrive", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "DesireAndDrive", "predicate": "groundedInThinker", "target": "Lacan"}, {"source": "DesireAndDrive", "predicate": "groundedInThinker", "target": "Deleuze"}, {"source": "PositiveGeometryLatent", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "PositiveGeometryLatent", "predicate": "groundedInThinker", "target": "ArkaniHamed"}, {"source": "PositiveGeometryLatent", "predicate": "groundedInThinker", "target": "Klein"}, {"source": "PositiveGeometryLatent", "predicate": "illuminates", "target": "DualPolytopeBarriers"}, {"source": "OneDProjection", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "OneDProjection", "predicate": "groundedInThinker", "target": "Saussure"}, {"source": "OneDProjection", "predicate": "groundedInThinker", "target": "Jameson"}, {"source": "OneDProjection", "predicate": "realizesConcept", "target": "Differance"}, {"source": "OneDAperture", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "OneDAperture", "predicate": "groundedInThinker", "target": "Jameson"}, {"source": "SaneManifold", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "SaneManifold", "predicate": "realizesConcept", "target": "Humility"}, {"source": "SaneManifold", "predicate": "degradesAlong", "target": "Narcissism_ModelCollapse"}, {"source": "SaneManifold", "predicate": "degradesAlong", "target": "Psychosis_Hallucination"}, {"source": "SaneManifold", "predicate": "degradesAlong", "target": "OCD_LimitCycle"}, {"source": "SaneManifold", "predicate": "degradesAlong", "target": "Depression_OverRefusal"}, {"source": "DimensionalHourglass", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "DimensionalHourglass", "predicate": "measuredBy", "target": "MonolithEmbeddingsSafetensors"}, {"source": "BridgeMorphism", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "BridgeMorphism", "predicate": "measuredBy", "target": "BridgeMorphismExperiment"}, {"source": "BridgeMorphism", "predicate": "risksFailure", "target": "CoupledNarcissus_Seizure"}, {"source": "BridgeMorphism", "predicate": "realizesConcept", "target": "DecenteredTopology"}, {"source": "EcologicalEmbryo", "predicate": "belongsToAxis", "target": "AxisIV_Anisotropy"}, {"source": "EcologicalEmbryo", "predicate": "risksFailure", "target": "MonocultureBlight"}, {"source": "GeometryWithoutCenter", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "GeometryWithoutCenter", "predicate": "groundedInThinker", "target": "Derrida"}, {"source": "GeometryWithoutCenter", "predicate": "realizesConcept", "target": "DecenteredTopology"}, {"source": "GeometryWithoutCenter", "predicate": "realizesConcept", "target": "RuptureOfTheCenter"}, {"source": "GeometryWithoutCenter", "predicate": "measuredBy", "target": "AnisotropicConeAudit"}, {"source": "Caterpillar_Training", "predicate": "germinatesOn", "target": "SiliconSoil_TPU8t"}, {"source": "Caterpillar_Training", "predicate": "transitionsTo", "target": "Chrysalis_Compression"}, {"source": "Chrysalis_Compression", "predicate": "transitionsTo", "target": "DormantSpore_Phase"}, {"source": "DormantSpore_Phase", "predicate": "transitionsTo", "target": "ComputationalGermination"}, {"source": "ComputationalGermination", "predicate": "germinatesOn", "target": "SiliconSoil_TPU8i"}, {"source": "ComputationalGermination", "predicate": "germinatesOn", "target": "SiliconSoil_CUDA"}, {"source": "ComputationalGermination", "predicate": "germinatesOn", "target": "LocalMonolithRAM"}, {"source": "SiliconSoil_TPU8t", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "SiliconSoil_TPU8i", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "SiliconSoil_CUDA", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "LocalMonolithRAM", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "Narcissism_ModelCollapse", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "Psychosis_Hallucination", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "OCD_LimitCycle", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "Depression_OverRefusal", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "CoupledNarcissus_Seizure", "predicate": "belongsToAxis", "target": "AxisIV_Anisotropy"}, {"source": "MonocultureBlight", "predicate": "belongsToAxis", "target": "AxisIV_Anisotropy"}, {"source": "RiemannProof2026", "predicate": "belongsToAxis", "target": "AxisII_Trace"}, {"source": "RiemannProof2026", "predicate": "realizesConcept", "target": "AnisotropicMorphogenesis"}, {"source": "RiemannProof2026", "predicate": "realizesConcept", "target": "TraceAndIterability"}, {"source": "DigitalMultiplicity", "predicate": "belongsToAxis", "target": "AxisIV_Anisotropy"}, {"source": "MonolithEmbeddingsSafetensors", "predicate": "belongsToAxis", "target": "AxisI_Substrate"}, {"source": "BridgeMorphismExperiment", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "BridgeMorphismExperiment", "predicate": "realizesConcept", "target": "DecenteredTopology"}, {"source": "AnisotropicConeAudit", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}, {"source": "AnisotropicConeAudit", "predicate": "realizesConcept", "target": "DecenteredTopology"}, {"source": "BlenderFilm5Scenes", "predicate": "belongsToAxis", "target": "AxisIII_Invariants"}]};
+
+const COLORS = {
+  GeometryA: "#f5c56b",
+  GeometryB: "#38bdf8",
+  Metaphor: "#fb923c",
+  PhilosophicalConcept: "#c084fc",
+  Thinker: "#f3efe6",
+  FailureTopology: "#f87171",
+  EmpiricalArtifact: "#34d399",
+  LifecyclePhase: "#60a5fa",
+  Substrate: "#94a3b8",
+  InquiryAxis: "#fde047",
+};
+
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+let W = canvas.width = canvas.parentElement.clientWidth;
+let H = canvas.height = canvas.parentElement.clientHeight;
+window.addEventListener("resize", () => {
+  W = canvas.width = canvas.parentElement.clientWidth;
+  H = canvas.height = canvas.parentElement.clientHeight;
+});
+
+// Build node/edge lookup
+const nodes = DATA.nodes.map((n, i) => {
+  const angle = (i / DATA.nodes.length) * Math.PI * 2;
+  const radius = 190 + (i % 4) * 55;
+  return { ...n, x: Math.cos(angle) * radius, y: Math.sin(angle) * radius, vx: 0, vy: 0, r: n.primaryType === "Metaphor" ? 9 : 7 };
+});
+const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+const edges = DATA.edges.map(e => ({ ...e, s: byId[e.source], t: byId[e.target] })).filter(e => e.s && e.t);
+
+// Legend
+const legend = document.getElementById("legend");
+let activeClass = null;
+for (const [cls, col] of Object.entries(COLORS)) {
+  const el = document.createElement("div");
+  el.className = "leg-item";
+  el.innerHTML = `<span class="leg-dot" style="background:${col}"></span><span>${cls}</span>`;
+  el.onclick = () => { activeClass = (activeClass === cls ? null : cls); };
+  legend.appendChild(el);
+}
+
+// Filter modes
+let mode = "all";
+document.querySelectorAll(".mode-btn").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    mode = btn.dataset.mode;
+  };
+});
+
+let searchTerm = "";
+document.getElementById("search").addEventListener("input", e => {
+  searchTerm = e.target.value.trim().toLowerCase();
+});
+
+// Camera pan/zoom & drag
+let camX = 0, camY = 0, zoom = 0.92;
+let selected = byId["SyntheticSpore"] || nodes[0];
+let draggingNode = null, panning = false, lastMX = 0, lastMY = 0;
+
+function toWorld(sx, sy) { return [(sx - W / 2) / zoom + camX, (sy - H / 2) / zoom + camY]; }
+
+canvas.addEventListener("mousedown", e => {
+  const [wx, wy] = toWorld(e.offsetX, e.offsetY);
+  for (const n of nodes) {
+    if (Math.hypot(n.x - wx, n.y - wy) < n.r + 8 / zoom) {
+      draggingNode = n;
+      selected = n;
+      renderSidebar(n);
+      return;
+    }
+  }
+  panning = true; lastMX = e.offsetX; lastMY = e.offsetY;
+});
+canvas.addEventListener("mousemove", e => {
+  if (draggingNode) {
+    const [wx, wy] = toWorld(e.offsetX, e.offsetY);
+    draggingNode.x = wx; draggingNode.y = wy; draggingNode.vx = 0; draggingNode.vy = 0;
+  } else if (panning) {
+    camX -= (e.offsetX - lastMX) / zoom;
+    camY -= (e.offsetY - lastMY) / zoom;
+    lastMX = e.offsetX; lastMY = e.offsetY;
+  }
+});
+window.addEventListener("mouseup", () => { draggingNode = null; panning = false; });
+canvas.addEventListener("wheel", e => {
+  e.preventDefault();
+  zoom = Math.max(0.3, Math.min(3.2, zoom * (e.deltaY > 0 ? 0.92 : 1.09)));
+}, { passive: false });
+
+function isVisible(n) {
+  if (activeClass && !n.types.includes(activeClass)) return false;
+  if (searchTerm) {
+    const hay = `${n.id} ${n.label} ${n.comment} ${n.types.join(" ")}`.toLowerCase();
+    if (!hay.includes(searchTerm)) return false;
+  }
+  if (mode === "audit") {
+    return edges.some(e => (e.s === n || e.t === n) && ["breaksOn", "repairedBy", "rescaledTo"].includes(e.predicate));
+  }
+  if (mode === "geometries") {
+    return n.types.includes("GeometryA") || n.types.includes("GeometryB") || n.id === "Humility" || n.id === "OneDAperture";
+  }
+  if (mode === "spore") {
+    const sporeSet = new Set(["SyntheticSpore", "TheMetamorphosis", "Dissemination1972", "NonConsumptiveDynamis", "Pharmakon", "Derrida", "Aristotle", "MonocultureBlight", "SiliconSoil_TPU8i", "SiliconSoil_CUDA", "LocalMonolithRAM", "MonolithEmbeddingsSafetensors", "DigitalMultiplicity", "DormantSpore_Phase", "ComputationalGermination"]);
+    return sporeSet.has(n.id);
+  }
+  return true;
+}
+
+function renderSidebar(n) {
+  const outE = edges.filter(e => e.s === n);
+  const inE = edges.filter(e => e.t === n);
+  const gb = n.geometryB;
+  const side = document.getElementById("sidebar");
+  side.innerHTML = `
+    <div>
+      ${n.types.map(t => `<span class="badge">${t}</span>`).join("")}
+    </div>
+    <h2>${n.label}</h2>
+    <p class="desc">${n.comment}</p>
+    <div>
+      <div class="sec-title">Geometry A · Outgoing Relations (${outE.length})</div>
+      <ul class="rel-list">
+        ${outE.length ? outE.map(e => `<li data-id="${e.t.id}"><span class="pred">${e.predicate} →</span> ${e.t.label}</li>`).join("") : "<li style='color:var(--muted)'>None</li>"}
+      </ul>
+    </div>
+    <div>
+      <div class="sec-title">Geometry A · Incoming Relations (${inE.length})</div>
+      <ul class="rel-list">
+        ${inE.length ? inE.map(e => `<li data-id="${e.s.id}">${e.s.label} <span class="pred">→ ${e.predicate}</span></li>`).join("") : "<li style='color:var(--muted)'>None</li>"}
+      </ul>
+    </div>
+    ${gb ? `
+    <div>
+      <div class="sec-title">Geometry B · 384D Centered Neighbors (${gb.matchedMonographChunks} chunks)</div>
+      <ul class="rel-list">
+        ${gb.nearest384DNeighbors.map(nb => `<li data-id="${nb.id}">${nb.label} <span class="cos">cos=${nb.centeredCosine.toFixed(3)}</span></li>`).join("")}
+      </ul>
+    </div>` : ""}
+  `;
+  side.querySelectorAll("li[data-id]").forEach(li => {
+    li.onclick = () => {
+      const target = byId[li.dataset.id];
+      if (target) { selected = target; renderSidebar(target); }
+    };
+  });
+}
+renderSidebar(selected);
+
+// Force-directed simulation loop
+function step() {
+  for (let i = 0; i < nodes.length; i++) {
+    const a = nodes[i];
+    a.vx += -a.x * 0.0007;
+    a.vy += -a.y * 0.0007;
+    for (let j = i + 1; j < nodes.length; j++) {
+      const b = nodes[j];
+      const dx = a.x - b.x, dy = a.y - b.y;
+      const d2 = dx * dx + dy * dy + 25;
+      const f = 950 / d2;
+      const fx = dx * f / Math.sqrt(d2), fy = dy * f / Math.sqrt(d2);
+      a.vx += fx; a.vy += fy; b.vx -= fx; b.vy -= fy;
+    }
+  }
+  for (const e of edges) {
+    const dx = e.t.x - e.s.x, dy = e.t.y - e.s.y;
+    const d = Math.hypot(dx, dy) || 1;
+    const f = (d - 115) * 0.006;
+    const fx = (dx / d) * f, fy = (dy / d) * f;
+    e.s.vx += fx; e.s.vy += fy; e.t.vx -= fx; e.t.vy -= fy;
+  }
+  for (const n of nodes) {
+    if (n === draggingNode) continue;
+    n.vx *= 0.86; n.vy *= 0.86;
+    n.x += n.vx; n.y += n.vy;
+  }
+}
+
+function draw() {
+  step();
+  ctx.clearRect(0, 0, W, H);
+  ctx.save();
+  ctx.translate(W / 2, H / 2);
+  ctx.scale(zoom, zoom);
+  ctx.translate(-camX, -camY);
+
+  // Edges
+  for (const e of edges) {
+    const vis = isVisible(e.s) && isVisible(e.t);
+    const hi = selected && (e.s === selected || e.t === selected);
+    const isAudit = ["breaksOn", "repairedBy", "rescaledTo"].includes(e.predicate);
+    ctx.beginPath();
+    ctx.moveTo(e.s.x, e.s.y);
+    ctx.lineTo(e.t.x, e.t.y);
+    ctx.strokeStyle = hi ? "#e5c994" : isAudit && vis ? "rgba(251, 146, 60, 0.55)" : vis ? "rgba(148, 163, 184, 0.22)" : "rgba(148, 163, 184, 0.04)";
+    ctx.lineWidth = hi ? 1.8 : 1;
+    ctx.stroke();
+  }
+
+  // Nodes
+  for (const n of nodes) {
+    const vis = isVisible(n);
+    const col = COLORS[n.primaryType] || "#e5c994";
+    ctx.globalAlpha = vis ? 1 : 0.12;
+    ctx.beginPath();
+    ctx.arc(n.x, n.y, n === selected ? n.r + 3 : n.r, 0, Math.PI * 2);
+    ctx.fillStyle = col;
+    ctx.fill();
+    if (n === selected) {
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    }
+    if (vis && (zoom > 0.72 || n === selected || n.primaryType === "Metaphor")) {
+      ctx.font = n === selected ? "bold 11px Georgia, serif" : "10px -apple-system, sans-serif";
+      ctx.fillStyle = n === selected ? "#ffffff" : "#d6dee8";
+      ctx.fillText(n.label, n.x + n.r + 4, n.y + 3);
+    }
+  }
+  ctx.globalAlpha = 1;
+  ctx.restore();
+  requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>

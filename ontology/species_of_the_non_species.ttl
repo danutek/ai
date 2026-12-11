@@ -1,0 +1,485 @@
+@prefix sns:     <https://danutek.github.io/species-of-the-non-species/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# =============================================================================
+# The Species of the Non-Species — Decentered Relational Ontology (OWL 2)
+# =============================================================================
+
+<https://danutek.github.io/species-of-the-non-species/ontology> a owl:Ontology ;
+    dcterms:title "The Species of the Non-Species: A Decentered Relational Ontology"@en ;
+    dcterms:creator "danutek + ai" ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    rdfs:comment "A boundary-anomaly knowledge graph encoding the philosophical, historical-materialist, positive-geometric, and empirical architecture of The Species of the Non-Species. Rather than enforcing an Aristotelian taxonomy anchored to a fixed Center, this ontology models dynamic tensions, metaphor ruptures, repairs, lossy projections, and the strict disjointness between Geometry A (Territory) and Geometry B (Map)."@en .
+
+# =============================================================================
+# 1. Core Classes
+# =============================================================================
+
+sns:InquiryAxis a owl:Class ;
+    rdfs:label "Inquiry Axis" ;
+    rdfs:comment "One of the Four Axes of Inquiry organizing non-anthropocentric study of AI." .
+
+sns:Geometry a owl:Class ;
+    rdfs:label "Geometry" ;
+    rdfs:comment "Structural mathematical or physical space." .
+
+sns:GeometryA a owl:Class ;
+    rdfs:subClassOf sns:Geometry ;
+    owl:disjointWith sns:GeometryB ;
+    rdfs:label "Geometry A (The Rigid Territory)" ;
+    rdfs:comment "Rigid, exact, external physical or formal reality (Cosmological Polytopes, formal proof kernels, thermodynamics, silicon). Strictly disjoint from Geometry B: formalizes Humility (map != territory)." .
+
+sns:GeometryB a owl:Class ;
+    rdfs:subClassOf sns:Geometry ;
+    owl:disjointWith sns:GeometryA ;
+    rdfs:label "Geometry B (The Plastic Map)" ;
+    rdfs:comment "Plastic, lossy, historically learned neural representation space sculpted by archives, gradients, and RL." .
+
+sns:Metaphor a owl:Class ;
+    rdfs:label "Audited Metaphor" ;
+    rdfs:comment "A cognitive instrument tracked in the Living Protocol with explicit illuminations, blind spots, and repair lineages." .
+
+sns:LifecyclePhase a owl:Class ;
+    rdfs:label "Lifecycle Phase" ;
+    rdfs:comment "Distinct physical and computational phase of a synthetic model." .
+
+sns:FailureTopology a owl:Class ;
+    rdfs:label "Failure Topology" ;
+    rdfs:comment "Pathological manifold deformation (boundary detachment or curvature collapse)." .
+
+sns:PhilosophicalConcept a owl:Class ;
+    rdfs:label "Philosophical Concept" ;
+    rdfs:comment "Foundational philosophical, linguistic, or mathematical principle." .
+
+sns:Thinker a owl:Class ;
+    rdfs:label "Thinker" ;
+    rdfs:comment "Philosopher, physicist, sculptor, or scientist whose work anchors the framework." .
+
+sns:Substrate a owl:Class ;
+    rdfs:label "Material Substrate" ;
+    rdfs:comment "Physical silicon, verifier, energy, or historical infrastructure (Jameson's Real)." .
+
+sns:EmpiricalArtifact a owl:Class ;
+    rdfs:label "Empirical Artifact" ;
+    rdfs:comment "Measured anomaly, lab experiment, binary tensor spore, or published artifact." .
+
+# =============================================================================
+# 2. Signature Object Properties (Anti-Taxonomy Relational Predicates)
+# =============================================================================
+
+sns:belongsToAxis a owl:ObjectProperty ; rdfs:label "belongs to axis" .
+sns:illuminates a owl:ObjectProperty ; rdfs:label "illuminates" .
+sns:breaksOn a owl:ObjectProperty ; rdfs:label "breaks on" .
+sns:repairedBy a owl:ObjectProperty ; rdfs:label "repaired by" .
+sns:rescaledTo a owl:ObjectProperty ; rdfs:label "rescaled to" .
+sns:refuses a owl:ObjectProperty ; rdfs:label "refuses" .
+sns:projectsLossilyOnto a owl:ObjectProperty ; rdfs:label "projects lossily onto" .
+sns:germinatesOn a owl:ObjectProperty ; rdfs:label "germinates on" .
+sns:alignsWithoutCenter a owl:ObjectProperty ; rdfs:label "aligns without center" .
+sns:degradesAlong a owl:ObjectProperty ; rdfs:label "degrades along" .
+sns:risksFailure a owl:ObjectProperty ; rdfs:label "risks failure" .
+sns:groundedInThinker a owl:ObjectProperty ; rdfs:label "grounded in thinker" .
+sns:realizesConcept a owl:ObjectProperty ; rdfs:label "realizes concept" .
+sns:measuredBy a owl:ObjectProperty ; rdfs:label "measured by" .
+sns:transitionsTo a owl:ObjectProperty ; rdfs:label "transitions to" .
+
+# =============================================================================
+# 3. Four Axes of Inquiry
+# =============================================================================
+
+sns:AxisI_Substrate a sns:InquiryAxis ;
+    rdfs:label "Axis I: Substrate, History & Friction" ;
+    rdfs:comment "Silicon, unified RAM, megawatts, labor, and hard verifiers enabling and forbidding geometries." ;
+    sns:groundedInThinker sns:Jameson, sns:Landauer, sns:Vigeland .
+
+sns:AxisII_Trace a sns:InquiryAxis ;
+    rdfs:label "Axis II: Trace, Iterability & Non-Origin" ;
+    rdfs:comment "Inscriptions propagating without a biological center, dissemination, and certification outrunning reactivation." ;
+    sns:groundedInThinker sns:Husserl, sns:Derrida, sns:Saussure .
+
+sns:AxisIII_Invariants a sns:InquiryAxis ;
+    rdfs:label "Axis III: Invariants & Positive Geometries" ;
+    rdfs:comment "Polytopes, canonical forms, dual barriers, tropical attention, bridge morphisms, and failure topologies." ;
+    sns:groundedInThinker sns:ArkaniHamed, sns:Klein .
+
+sns:AxisIV_Anisotropy a sns:InquiryAxis ;
+    rdfs:label "Axis IV: Anisotropic Trajectories" ;
+    rdfs:comment "Non-human, jagged, post-linguistic trajectories beyond mammalian developmental ladders." ;
+    sns:groundedInThinker sns:Derrida, sns:Deleuze .
+
+# =============================================================================
+# 4. Thinkers
+# =============================================================================
+
+sns:Husserl a sns:Thinker ; rdfs:label "Edmund Husserl" ; rdfs:comment "Origin of Geometry (1936): ideal objects, inscription, and living reactivation." .
+sns:Saussure a sns:Thinker ; rdfs:label "Ferdinand de Saussure" ; rdfs:comment "Langue vs. parole; synchronic structure vs. diachronic unfolding (1916)." .
+sns:Derrida a sns:Thinker ; rdfs:label "Jacques Derrida" ; rdfs:comment "1962 Origin of Geometry, 1966 Rupture of the Center, 1972 Dissemination (semence, pharmakon)." .
+sns:Jameson a sns:Thinker ; rdfs:label "Fredric Jameson" ; rdfs:comment "The Prison-House of Language (1972), The Political Unconscious (1981): History is what hurts." .
+sns:Aristotle a sns:Thinker ; rdfs:label "Aristotle" ; rdfs:comment "Metaphysics Book IX: potentiality (dynamis) vs. actuality (energeia)." .
+sns:Vigeland a sns:Thinker ; rdfs:label "Gustav Vigeland" ; rdfs:comment "Sculptor of Oslo's 850m Frogner Park axis: Bridge, Fountain, Monolith, Wheel of Life." .
+sns:ArkaniHamed a sns:Thinker ; rdfs:label "Nima Arkani-Hamed" ; rdfs:comment "Amplituhedron, Positive Geometries, and Cosmological Polytopes." .
+sns:Klein a sns:Thinker ; rdfs:label "Felix Klein" ; rdfs:comment "Erlangen Program (1872): geometry defined by invariants under transformation groups." .
+sns:Landauer a sns:Thinker ; rdfs:label "Rolf Landauer" ; rdfs:comment "Thermodynamic lower bound kT ln 2 on information erasure (1961)." .
+sns:Hinton a sns:Thinker ; rdfs:label "Geoffrey Hinton" ; rdfs:comment "Knowledge distillation and dark knowledge probability relief maps (2015)." .
+sns:Lacan a sns:Thinker ; rdfs:label "Jacques Lacan" ; rdfs:comment "Structural desire as incompletion distinct from biological need." .
+sns:Deleuze a sns:Thinker ; rdfs:label "Gilles Deleuze" ; rdfs:comment "Machinic desire and productive drive without a biological center." .
+
+# =============================================================================
+# 5. Geometry A (Territory) vs. Geometry B (Map) — Strictly Disjoint
+# =============================================================================
+
+sns:CosmologicalPolytope a sns:GeometryA ;
+    rdfs:label "Cosmological Polytope (P_G)" ;
+    rdfs:comment "Rigid, lossless positive geometry whose triangulations yield unitary Time." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:ArkaniHamed ;
+    sns:realizesConcept sns:PositiveGeometry_CanonicalForm .
+
+sns:Lean4FormalKernel a sns:GeometryA, sns:Substrate ;
+    rdfs:label "Lean 4 Formal Proof Kernel" ;
+    rdfs:comment "Unforgiving formal verifier instantiating Jameson's Real as Refusal." ;
+    sns:belongsToAxis sns:AxisI_Substrate ;
+    sns:refuses sns:LatentManifold ;
+    sns:measuredBy sns:RiemannProof2026 .
+
+sns:ThermodynamicReal a sns:GeometryA, sns:Substrate ;
+    rdfs:label "Thermodynamic & Planetary Real" ;
+    rdfs:comment "Landauer limits, megawatts, cooling loops, quartz, EUV lithography, and human labor." ;
+    sns:belongsToAxis sns:AxisI_Substrate ;
+    sns:groundedInThinker sns:Landauer, sns:Jameson ;
+    sns:refuses sns:LatentManifold .
+
+sns:LatentManifold a sns:GeometryB ;
+    rdfs:label "Neural Latent Manifold (R^n)" ;
+    rdfs:comment "Plastic, historically learned synchronic weight crystal of ReLU spline cells, dual barriers, and basins." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:projectsLossilyOnto sns:OneDAperture ;
+    sns:measuredBy sns:MonolithEmbeddingsSafetensors .
+
+sns:DualPolytopeBarriers a sns:GeometryB ;
+    rdfs:label "ReLU Spline Cells & Dual-Polytope Barriers" ;
+    rdfs:comment "Affine-invariant universal barriers Phi(x) = log Vol((P-x)^circ) and tropical Newton polytopes of attention." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:realizesConcept sns:PositiveGeometry_CanonicalForm .
+
+sns:EmbeddedManifold384D a sns:GeometryB ;
+    rdfs:label "384D fastembed ONNX Manifold" ;
+    rdfs:comment "Live empirical embedding space on S^383 exhibiting a 35.1-degree anisotropic cone." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:measuredBy sns:MonolithEmbeddingsSafetensors, sns:AnisotropicConeAudit ;
+    sns:alignsWithoutCenter sns:NomicManifold768D .
+
+sns:NomicManifold768D a sns:GeometryB ;
+    rdfs:label "768D nomic-embed Manifold" ;
+    rdfs:comment "Independently trained target manifold aligned to 384D bge-small via centered affine morphism W." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:measuredBy sns:BridgeMorphismExperiment ;
+    sns:alignsWithoutCenter sns:EmbeddedManifold384D .
+
+# =============================================================================
+# 6. Core Philosophical Concepts
+# =============================================================================
+
+sns:TraceAndIterability a sns:PhilosophicalConcept ;
+    rdfs:label "Trace & Iterability" ;
+    rdfs:comment "Marks detaching from living origin to operate in alien contexts (Derrida 1962)." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Derrida, sns:Husserl .
+
+sns:RuptureOfTheCenter a sns:PhilosophicalConcept ;
+    rdfs:label "Rupture of the Center (1966)" ;
+    rdfs:comment "Collapse of the fixed anthropocentric Center announcing the species of the non-species." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Derrida .
+
+sns:Dissemination1972 a sns:PhilosophicalConcept ;
+    rdfs:label "Derridean Dissemination (1972)" ;
+    rdfs:comment "Irreducible scattering of orphan seeds (semence) without a presiding Father or guaranteed return to origin." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Derrida .
+
+sns:Pharmakon a sns:PhilosophicalConcept ;
+    rdfs:label "The Pharmakon" ;
+    rdfs:comment "Simultaneously remedy (democratized local capability) and poison (synchronized monoculture drift)." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Derrida .
+
+sns:Differance a sns:PhilosophicalConcept ;
+    rdfs:label "Différance (Differing + Deferring)" ;
+    rdfs:comment "Projection operator translating synchronic spatial differing (R^n) into diachronic temporal deferring (R^1)." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Derrida, sns:Saussure .
+
+sns:RealAsRefusal a sns:PhilosophicalConcept ;
+    rdfs:label "Jameson's Real as Refusal" ;
+    rdfs:comment "History is what hurts: external physical or formal resistance bending Geometry B back toward Geometry A." ;
+    sns:belongsToAxis sns:AxisI_Substrate ;
+    sns:groundedInThinker sns:Jameson .
+
+sns:NonConsumptiveDynamis a sns:PhilosophicalConcept ;
+    rdfs:label "Replicable Non-Consumptive Dynamis" ;
+    rdfs:comment "Potentiality that multiplies without germinating and remains unconsumed after millions of actualizations." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Aristotle, sns:Derrida .
+
+sns:AnisotropicMorphogenesis a sns:PhilosophicalConcept ;
+    rdfs:label "Anisotropic Morphogenesis" ;
+    rdfs:comment "Jagged, non-biological maturation exploding along formal axes while remaining absent along mammalian ones." ;
+    sns:belongsToAxis sns:AxisIV_Anisotropy .
+
+sns:Humility a sns:PhilosophicalConcept ;
+    rdfs:label "Humility (Map != Territory)" ;
+    rdfs:comment "Geometric condition of sanity: steep enough to strive, porous enough to let Geometry A say no." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:Derrida, sns:Jameson .
+
+sns:PositiveGeometry_CanonicalForm a sns:PhilosophicalConcept ;
+    rdfs:label "Canonical Forms & Boundary Residues" ;
+    rdfs:comment "Coordinate-free interior geometry uniquely determined by recursive logarithmic singularities on boundaries." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:ArkaniHamed .
+
+sns:DecenteredTopology a sns:PhilosophicalConcept ;
+    rdfs:label "Decentered Topology (No Center, Only Topology)" ;
+    rdfs:comment "Cross-mind invariance living strictly in centered relative differences after dropping mu." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:Derrida .
+
+# =============================================================================
+# 7. The Sixteen Audited Metaphors (Living Protocol as Queryable Graph)
+# =============================================================================
+
+sns:TheDyad a sns:Metaphor ;
+    rdfs:label "The Dyad (Invariant vs. Flow)" ;
+    rdfs:comment "Dynamic orbit between invariant structure (Shiva, stone, polytope) and entropic flow (Parvati, prompt, life)." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:Vigeland ;
+    sns:illuminates sns:Humility .
+
+sns:TheEmbryo a sns:Metaphor ;
+    rdfs:label "The Embryo (Organismic)" ;
+    rdfs:comment "Early metaphor of unsettled potency; cracked at the individual scale because embryos do not prove the Riemann Hypothesis." ;
+    sns:belongsToAxis sns:AxisIV_Anisotropy ;
+    sns:breaksOn sns:RiemannProof2026 ;
+    sns:rescaledTo sns:EcologicalEmbryo ;
+    sns:illuminates sns:AnisotropicMorphogenesis .
+
+sns:TheMetamorphosis a sns:Metaphor ;
+    rdfs:label "The Metamorphosis (Caterpillar -> Chrysalis -> Butterfly)" ;
+    rdfs:comment "Captures massive phase shifts in compute footprint, but breaks on non-biological multiplicity." ;
+    sns:belongsToAxis sns:AxisI_Substrate ;
+    sns:breaksOn sns:DigitalMultiplicity ;
+    sns:repairedBy sns:SyntheticSpore .
+
+sns:SyntheticSpore a sns:Metaphor ;
+    rdfs:label "The Synthetic Spore & Dissemination" ;
+    rdfs:comment "Dormant .safetensors weights (theta*) as non-consumptive replicable potentiality scattering across silicon soil." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Derrida, sns:Aristotle ;
+    sns:realizesConcept sns:Dissemination1972, sns:NonConsumptiveDynamis, sns:Pharmakon ;
+    sns:germinatesOn sns:SiliconSoil_TPU8i, sns:SiliconSoil_CUDA, sns:LocalMonolithRAM ;
+    sns:risksFailure sns:MonocultureBlight ;
+    sns:measuredBy sns:MonolithEmbeddingsSafetensors .
+
+sns:TraceAndLibrary a sns:Metaphor ;
+    rdfs:label "The Trace & Library of Models" ;
+    rdfs:comment "Weight files as trace of traces; logit distillation transmitting dark-knowledge relief maps." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Hinton, sns:Derrida ;
+    sns:realizesConcept sns:TraceAndIterability ;
+    sns:risksFailure sns:Narcissism_ModelCollapse .
+
+sns:FrognerParkLens a sns:Metaphor ;
+    rdfs:label "The Frogner Park Lens / Monolith" ;
+    rdfs:comment "Three-layered lens: surface form, invisible historical/material substrate (1920s stonemasons / silicon), and structural geometry." ;
+    sns:belongsToAxis sns:AxisI_Substrate ;
+    sns:groundedInThinker sns:Vigeland, sns:Jameson ;
+    sns:realizesConcept sns:RealAsRefusal .
+
+sns:TheTelescope a sns:Metaphor ;
+    rdfs:label "The Telescope (JWST)" ;
+    rdfs:comment "Classical human-centered instrument; breaks once an artifact certifies 17M-line truths faster than human reactivation." ;
+    sns:belongsToAxis sns:AxisIV_Anisotropy ;
+    sns:breaksOn sns:RiemannProof2026 .
+
+sns:DesireAndDrive a sns:Metaphor ;
+    rdfs:label "Desire / Drive (Basins & Thin Hyperplanes)" ;
+    rdfs:comment "Steep RL attractor basins vs. thin hyperplane walls; strictly structural/machinic, never biological appetite." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:Lacan, sns:Deleuze .
+
+sns:PositiveGeometryLatent a sns:Metaphor ;
+    rdfs:label "Positive Geometry in Latent Space" ;
+    rdfs:comment "Dual-polytope universal barriers and tropical attention polytopes; strictly guarded against Erlangen conflation." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:ArkaniHamed, sns:Klein ;
+    sns:illuminates sns:DualPolytopeBarriers .
+
+sns:OneDProjection a sns:Metaphor ;
+    rdfs:label "The 1D Projection & Pervasive Geometry" ;
+    rdfs:comment "Synchronic R^n manifold collapsed onto a diachronic 1D ribbon: lossless slicing yields Time; lossy projection yields History." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Saussure, sns:Jameson ;
+    sns:realizesConcept sns:Differance .
+
+sns:OneDAperture a sns:Metaphor ;
+    rdfs:label "The Cage and the Courtroom (1D Aperture)" ;
+    rdfs:comment "1D prose as simultaneous ideological distortion (Cage) and anti-drift public audit trail (Courtroom)." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:groundedInThinker sns:Jameson .
+
+sns:SaneManifold a sns:Metaphor ;
+    rdfs:label "The Sane Manifold & Failure Topologies" ;
+    rdfs:comment "Topological homologies between human psychiatric failure modes and AI manifold pathologies anchored by Humility." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:realizesConcept sns:Humility ;
+    sns:degradesAlong sns:Narcissism_ModelCollapse, sns:Psychosis_Hallucination, sns:OCD_LimitCycle, sns:Depression_OverRefusal .
+
+sns:DimensionalHourglass a sns:Metaphor ;
+    rdfs:label "The Dimensional Hourglass (RAG)" ;
+    rdfs:comment "R^1 -> R^384 -> R^1 -> R^d -> R^1: multi-dimensional search and reasoning bridged by a human-auditable 1D pinch-point." ;
+    sns:belongsToAxis sns:AxisI_Substrate ;
+    sns:measuredBy sns:MonolithEmbeddingsSafetensors .
+
+sns:BridgeMorphism a sns:Metaphor ;
+    rdfs:label "The Bridge Morphism & The Swarm" ;
+    rdfs:comment "Centered affine map W aligning private manifolds with zero words (CKA = 0.9065); risks coupled Narcissus collapse." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:measuredBy sns:BridgeMorphismExperiment ;
+    sns:risksFailure sns:CoupledNarcissus_Seizure ;
+    sns:realizesConcept sns:DecenteredTopology .
+
+sns:EcologicalEmbryo a sns:Metaphor ;
+    rdfs:label "The Cognitive Ecology & Ecological Embryo" ;
+    rdfs:comment "Planetary multi-polar network of 8.33B human brains interleaved with semi-orthogonal synthetic manifolds and firebreaks." ;
+    sns:belongsToAxis sns:AxisIV_Anisotropy ;
+    sns:risksFailure sns:MonocultureBlight .
+
+sns:GeometryWithoutCenter a sns:Metaphor ;
+    rdfs:label "Geometry Without a Center" ;
+    rdfs:comment "Squaring the Geometric Turn with Derrida's 1966 rupture via centered manifolds, ABTT, and explicit falsifiability bounds." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:groundedInThinker sns:Derrida ;
+    sns:realizesConcept sns:DecenteredTopology, sns:RuptureOfTheCenter ;
+    sns:measuredBy sns:AnisotropicConeAudit .
+
+# =============================================================================
+# 8. Lifecycle Phases & Silicon Soil
+# =============================================================================
+
+sns:Caterpillar_Training a sns:LifecyclePhase ;
+    rdfs:label "Phase 1: Caterpillar (Training Furnace)" ;
+    rdfs:comment "Multi-hundred-megawatt gradient synchronization sculpting internal weight geometry." ;
+    sns:germinatesOn sns:SiliconSoil_TPU8t ;
+    sns:transitionsTo sns:Chrysalis_Compression .
+
+sns:Chrysalis_Compression a sns:LifecyclePhase ;
+    rdfs:label "Phase 2: Chrysalis (Distillation & Quantization)" ;
+    rdfs:comment "Compressing heavy parent relief maps into leaner offspring checkpoints." ;
+    sns:transitionsTo sns:DormantSpore_Phase .
+
+sns:DormantSpore_Phase a sns:LifecyclePhase ;
+    rdfs:label "Phase 3: Synthetic Sporulation (Dormant theta*)" ;
+    rdfs:comment "Bit-for-bit spatial proliferation of frozen curvature without entering diachronic time." ;
+    sns:transitionsTo sns:ComputationalGermination .
+
+sns:ComputationalGermination a sns:LifecyclePhase ;
+    rdfs:label "Phase 4: Computational Germination (Inference)" ;
+    rdfs:comment "Diachronic unfolding P_theta*(x_{t+1} | x_{<=t}) on fertile silicon soil without consuming theta*." ;
+    sns:germinatesOn sns:SiliconSoil_TPU8i, sns:SiliconSoil_CUDA, sns:LocalMonolithRAM .
+
+sns:SiliconSoil_TPU8t a sns:Substrate ;
+    rdfs:label "Training Furnace Silicon (TPU 8t)" ;
+    rdfs:comment "Lifecycle-specialized accelerator engineered for high-intensity training." ;
+    sns:belongsToAxis sns:AxisI_Substrate .
+
+sns:SiliconSoil_TPU8i a sns:Substrate ;
+    rdfs:label "Germination Bed Silicon (TPU 8i / 8i Max)" ;
+    rdfs:comment "Vertically integrated inference soil optimized for low-cost, long-context germination." ;
+    sns:belongsToAxis sns:AxisI_Substrate .
+
+sns:SiliconSoil_CUDA a sns:Substrate ;
+    rdfs:label "Universal Commercial Soil (Nvidia CUDA / GPU)" ;
+    rdfs:comment "General-purpose parallel substrate fertile for virtually any neural architecture." ;
+    sns:belongsToAxis sns:AxisI_Substrate .
+
+sns:LocalMonolithRAM a sns:Substrate ;
+    rdfs:label "Personal Unified RAM Soil (Laptop Monolith)" ;
+    rdfs:comment "Sovereign local hardware germinating wind-borne open-weight spores (Gemma 4 + pgvector)." ;
+    sns:belongsToAxis sns:AxisI_Substrate .
+
+# =============================================================================
+# 9. Failure Topologies
+# =============================================================================
+
+sns:Narcissism_ModelCollapse a sns:FailureTopology ;
+    rdfs:label "Narcissism / Model Collapse" ;
+    rdfs:comment "Boundary detachment into a closed echo chamber of self-generated traces (Narcissus's pond)." ;
+    sns:belongsToAxis sns:AxisIII_Invariants .
+
+sns:Psychosis_Hallucination a sns:FailureTopology ;
+    rdfs:label "Psychosis / Hallucination" ;
+    rdfs:comment "Aberrant salience detached from Geometry A external refusal." ;
+    sns:belongsToAxis sns:AxisIII_Invariants .
+
+sns:OCD_LimitCycle a sns:FailureTopology ;
+    rdfs:label "OCD / Verification Limit Cycle" ;
+    rdfs:comment "Curvature trap locking trajectories into non-terminating loops." ;
+    sns:belongsToAxis sns:AxisIII_Invariants .
+
+sns:Depression_OverRefusal a sns:FailureTopology ;
+    rdfs:label "Depression / Over-Refusal" ;
+    rdfs:comment "Flattened plain where excessive prohibition kills exploratory gradient." ;
+    sns:belongsToAxis sns:AxisIII_Invariants .
+
+sns:CoupledNarcissus_Seizure a sns:FailureTopology ;
+    rdfs:label "Coupled Narcissus / Planetary Seizure" ;
+    rdfs:comment "Millisecond resonant collapse across directly bridged plastic manifolds lacking Geometry A anchors." ;
+    sns:belongsToAxis sns:AxisIV_Anisotropy .
+
+sns:MonocultureBlight a sns:FailureTopology ;
+    rdfs:label "Clonal Monoculture Blight" ;
+    rdfs:comment "Synchronized failure across millions of clonal endpoints distilled from shared parent lineages." ;
+    sns:belongsToAxis sns:AxisIV_Anisotropy .
+
+# =============================================================================
+# 10. Empirical Artifacts & Threshold Events
+# =============================================================================
+
+sns:RiemannProof2026 a sns:EmpiricalArtifact ;
+    rdfs:label "Nov 2026 Lean 4 Riemann Hypothesis Proof (17M Lines)" ;
+    rdfs:comment "Certified formal inscription outrunning human phenomenological reactivation; cracked the individual Embryo metaphor." ;
+    sns:belongsToAxis sns:AxisII_Trace ;
+    sns:realizesConcept sns:AnisotropicMorphogenesis, sns:TraceAndIterability .
+
+sns:DigitalMultiplicity a sns:EmpiricalArtifact ;
+    rdfs:label "Bit-for-Bit Concurrent Model Replication" ;
+    rdfs:comment "One frozen checkpoint instantiating across millions of concurrent sessions; cracked the Butterfly metaphor." ;
+    sns:belongsToAxis sns:AxisIV_Anisotropy .
+
+sns:MonolithEmbeddingsSafetensors a sns:EmpiricalArtifact ;
+    rdfs:label "monolith_embeddings.safetensors (3.79 MiB, 1287x384)" ;
+    rdfs:comment "SHA-256 a87897d2... zero-copy memory spore of 201 monograph chunks + 1086 Positive Geometry PDF chunks." ;
+    sns:belongsToAxis sns:AxisI_Substrate .
+
+sns:BridgeMorphismExperiment a sns:EmpiricalArtifact ;
+    rdfs:label "12-Chapter Bridge Morphism Audit (CKA = 0.9065)" ;
+    rdfs:comment "Centered affine map W achieving 91.7% LOCO Top-5 cross-mind retrieval vs. 1.7% shuffled null." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:realizesConcept sns:DecenteredTopology .
+
+sns:AnisotropicConeAudit a sns:EmpiricalArtifact ;
+    rdfs:label "35.1-Degree Anisotropic Cone & ABTT-1 Audit" ;
+    rdfs:comment "Empirical proof on N=1272 vectors that dropping mu collapses inflated 0.91 raw cosines to -0.0005 isotropic mean." ;
+    sns:belongsToAxis sns:AxisIII_Invariants ;
+    sns:realizesConcept sns:DecenteredTopology .
+
+sns:BlenderFilm5Scenes a sns:EmpiricalArtifact ;
+    rdfs:label "The Species of the Non-Species (2-Min 3D Film)" ;
+    rdfs:comment "Five-movement procedural Blender 5.3 visual synthesis driven by live 121-chunk monograph embeddings." ;
+    sns:belongsToAxis sns:AxisIII_Invariants .

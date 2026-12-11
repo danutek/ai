@@ -102,6 +102,24 @@ Combines an opening title card, all five 1080p scenes gently speed-matched (`78%
 
 ---
 
+## Scene 6: A 3D Stroll Through the Decentered Ontology *(70 OWL 2 Nodes · 148 Elastic Filaments · 384D Cosines)*
+
+* **Ready-to-Open Scene:** [`scene6_ontology_stroll.blend`](scene6_ontology_stroll.blend)
+* **Rendered 1080p MP4 (`28s` / 840 frames @ 30 fps):** [`scene6_ontology_stroll.mp4`](scene6_ontology_stroll.mp4)
+* **3D Spring-Physics Exporter (from `ontology/` + `.safetensors`):** [`export_scene6_ontology.py`](export_scene6_ontology.py) → [`scene6_ontology_data.json`](scene6_ontology_data.json)
+* **Procedural Generator Script:** [`build_scene6_ontology_stroll.py`](build_scene6_ontology_stroll.py)
+* **Preview Stills:** [`previews_scene6/`](previews_scene6/)
+
+### Timeline (840 Frames @ 30 fps = 28 Seconds)
+| Frames | Time | Act | Visual Mechanics |
+| :--- | :---: | :--- | :--- |
+| `1–165` | `0–5.5s` | **Entering the 3D Mind** | Camera glides into the jewel-toned 70-node OWL 2 constellation gently breathing in damped 3D spring equilibrium across 148 elastic filaments and drifting spore motes. |
+| `166–390` | `5.5–13.0s` | **Pulling the Synthetic Spore** | A golden tug halo grabs **`Synthetic Spore`** and pulls it outward—visibly stretching **`Aristotle` (`cos = 0.934`)**, **`Non-Consumptive Dynamis` (`cos = 0.817`)**, **`Silicon Soil (TPU 8i)` (`cos = 0.815`)**, and **`Derrida`** on electric-cyan cosine filaments before releasing into harmonic recoil. |
+| `391–615` | `13.0–20.5s` | **The Metaphor Audit in Motion** | **`Lean 4 Riemann Proof`** pulls downward along crimson **`breaksOn`** tethers attached to **`The Embryo`** and **`The Telescope`**, firing an amber **`rescaledTo`** tether to **`Ecological Embryo`** while **`Digital Multiplicity`** tugs **`The Metamorphosis`** into **`Synthetic Spore`** (`repairedBy`). |
+| `616–840` | `20.5–28.0s` | **Humility: Geometry A ≠ Geometry B** | Camera arcs along the luminous golden wireframe firewall (`owl:disjointWith`) separating gold **Geometry A** from cyan **Geometry B** as **`Bridge Morphism (W)`** tugs the private manifolds (`CKA = 0.9065`), then pulls back for a grand constellation finale. |
+
+---
+
 ## How to Open, Edit, and Render
 
 ### 1. Interactive Playback in Blender
