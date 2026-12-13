@@ -1,0 +1,24 @@
+# macOS & OS artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Blender auto-backups & scratch scenes
+*.blend1
+*.blend2
+blender/Untitled.blend
+
+# Intermediate book build artifacts (final PDF & assets are tracked)
+book/build/
+
+# Local scratch scripts & raw draft inbox
+a.sh
+b.sh
+docs/inbox/

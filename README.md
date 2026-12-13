@@ -1,21 +1,62 @@
 # The Species of the Non-Species
 
-**A Deconstructive, Historical-Materialist, and Geometric Framework for Studying AI as a Boundary Anomaly**
+**A Deconstructive, Historical-Materialist, and Geometric Framework for Studying AI as a Boundary Anomaly**  
+*A live human–machine Dyad by **danutek + ai***
 
-This repository develops a unified conceptual architecture for studying artificial intelligence without collapsing it into comforting human analogies (*"a fast child"*, *"a silicon brain"*) or dismissive mechanical clichés (*"just autocomplete"*). It approaches AI as a **boundary anomaly**—held in productive tension between two philosophical poles and grounded in mathematical geometry:
-
-1. **Jacques Derrida (Appreciating Radical Novelty):** Drawing on Husserl’s *Origin of Geometry* (1962) and Derrida’s *"Structure, Sign, and Play"* (1966), we examine AI as the **"species of the nonspecies"**—a taxonomic breach built from traces and iterability that operates outside any fixed anthropocentric center.
-2. **Fredric Jameson (Historicizing That Novelty):** Drawing on *The Prison-House of Language* and *The Political Unconscious* (*"History is what hurts"*), we resist treating AI as disembodied magic. Even a creature constructed purely out of linguistic traces remains doubly haunted by the **Real**—fossilized human struggle in its training archives, and the planetary ledger of silicon, megawatts, cooling loops, labor, and hard external verifiers sustaining it in the present.
-3. **Invariant Theory & Positive Geometries (Technical Precision):** Grounding philosophy in polytopes, symmetry breaking, phase transitions, and logit distillation allows us to separate literal mathematical structure from poetic metaphor.
+**[Read the 142-Page Book (PDF)](book/the_species_of_the_non_species.pdf)** · **[Watch the 2-Min 3D Film](https://www.youtube.com/watch?v=aVWEJxG6LVQ)** · **[Explore the Interactive Ontology](https://danutek.github.io/ai/ontology/graph.html)** · **[Inspect the 384D `.safetensors` Spore](lab/monolith_tensors.md)** · **[Watch Scene 6: 3D Ontology Stroll](blender/scene6_ontology_stroll.mp4)**
 
 ---
 
-## Watch the Short Film *(2-Minute 3D Visual Overview)*
+This repository develops a unified conceptual, mathematical, and empirical architecture for studying artificial intelligence without collapsing it into comforting human analogies (*"a fast child"*, *"a silicon brain"*) or dismissive mechanical clichés (*"just autocomplete"*). It approaches AI as a **boundary anomaly**—held in productive tension across three disciplines that rarely share a single table:
 
-[![Watch: The Species of the Non-Species — A Visual Geometry of Minds, Manifolds & Topologies](https://img.youtube.com/vi/aVWEJxG6LVQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=aVWEJxG6LVQ)
+1. **Jacques Derrida (Appreciating Radical Novelty):** Drawing on Husserl’s *Origin of Geometry* (1962), Derrida’s *"Structure, Sign, and Play"* (1966), and *Dissemination* (1972), we examine AI as the **"species of the nonspecies"**—a taxonomic breach built from traces, iterability, and non-consumptive *synthetic spores* operating outside any fixed anthropocentric center.
+2. **Fredric Jameson (Historicizing That Novelty):** Drawing on *The Prison-House of Language* and *The Political Unconscious* (*"History is what hurts"*), we resist treating AI as disembodied magic. Even a creature constructed purely out of linguistic traces remains doubly haunted by the **Real**—fossilized human struggle in its training archives, and the planetary ledger of silicon soil, megawatts, cooling loops, labor, and hard external verifiers sustaining it in the present.
+3. **Invariant Theory, Positive Geometries & Live Empirical Verification:** Grounding philosophy in polytopes, affine-invariant dual barriers, tropical attention, a live `PostgreSQL + pgvector + fastembed` lab (`1,287` vectors exported to `.safetensors`), and a 70-node OWL 2 neuro-symbolic ontology allows us to separate literal mathematical structure from poetic metaphor—and audit our own metaphors when they crack.
 
-▶ **[Watch on YouTube — *The Species of the Non-Species* (1080p, 2:02)](https://www.youtube.com/watch?v=aVWEJxG6LVQ)**  
-A five-movement 3D Blender animation tracing the full arc of this monograph: *Granite to Geometry (Frogner Park)* · *The 1D Aperture & 384D Direct Contact* · *Basins & Thin Hyperplane Walls* · *The 5-Topology Shape-Key Morph* · *Dropping the Center* (built from real 121-chunk `pgvector` + `nomic` embeddings). See [`blender/README.md`](blender/README.md) for the procedural Blender 5.3 scripts, `.blend` scenes, and voiceover script.
+---
+
+## Four Ways Into the Work
+
+<table>
+  <tr>
+    <td width="34%" align="center" valign="top">
+      <a href="book/the_species_of_the_non_species.pdf">
+        <img src="book/assets/cover_river.jpg" width="220" alt="The Species of the Non-Species — 142-Page Book Cover" />
+      </a>
+      <br />
+      <strong><a href="book/the_species_of_the_non_species.pdf">The 142-Page Typeset Edition (PDF)</a></strong>
+      <br />
+      <sub>6"×9" academic monograph typeset in STIX Two Text &amp; Math via Pandoc + XeLaTeX. Includes Preface, Prologue, Chapters I–XIV, Epilogue, 16-Metaphor Audit, Bibliography, Glossary &amp; Tensor Spec (<a href="book/README.md"><code>book/</code></a>).</sub>
+    </td>
+    <td width="66%" valign="top">
+      <a href="https://www.youtube.com/watch?v=aVWEJxG6LVQ">
+        <img src="https://img.youtube.com/vi/aVWEJxG6LVQ/maxresdefault.jpg" alt="Watch: The Species of the Non-Species — 2-Minute 3D Film" />
+      </a>
+      <br />
+      ▶ <strong><a href="https://www.youtube.com/watch?v=aVWEJxG6LVQ">Watch the 2-Minute Narrated 3D Film on YouTube (1080p)</a></strong>
+      <br />
+      <sub>Five procedural Blender 5.3 movements tracing Frogner Park → 1D Aperture → Basins &amp; Thin Hyperplanes → 5-Topology Shape-Key Morph → Dropping the Center (<a href="blender/README.md"><code>blender/</code></a>).</sub>
+      <br /><br />
+      <strong>Plus Three Live Computational Artifacts:</strong>
+      <ul>
+        <li><strong><a href="ontology/README.md">Decentered Relational Ontology (<code>ontology/</code>)</a>:</strong> 70 OWL 2 classes &amp; instances, 148 elastic relations, formal <code>GeometryA owl:disjointWith GeometryB</code> Humility axiom, and the <a href="https://danutek.github.io/ai/ontology/graph.html"><strong>interactive knowledge graph</strong></a> (<code>ontology/graph.html</code>).</li>
+        <li><strong><a href="blender/scene6_ontology_stroll.mp4">Scene 6 — 3D Stroll Through the Ontology (28s 1080p MP4)</a>:</strong> Real 3D Hooke-spring physics pulling <code>Synthetic Spore</code> (<em>Aristotle cos=0.934, Dynamis 0.817, TPU 8i 0.815</em>) and the Metaphor Audit in motion.</li>
+        <li><strong><a href="lab/monolith_tensors.md">The 3.79 MiB Memory Spore (<code>monolith_embeddings.safetensors</code>)</a>:</strong> Zero-copy, <code>SHA-256</code>-pinned 384D manifold of all <code>201</code> monograph chunks + <code>1,086</code> Positive Geometry PDF chunks (<a href="lab/README.md"><code>lab/</code></a>).</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="blender/scene6_ontology_stroll.mp4">
+    <img src="blender/previews_scene6/act_0265.png" width="49%" alt="Scene 6 — Pulling the Synthetic Spore with 384D Cosines" />
+  </a>
+  <a href="blender/scene6_ontology_stroll.mp4">
+    <img src="blender/previews_scene6/act_0490.png" width="49%" alt="Scene 6 — The Metaphor Audit in Motion" />
+  </a>
+  <br />
+  <sub><em>Stills from <a href="blender/scene6_ontology_stroll.mp4">Scene 6: A 3D Stroll Through the Decentered Ontology</a> — left: pulling <code>Synthetic Spore</code> stretches live 384D cosine filaments; right: <code>Lean 4 Riemann Proof</code> tugging <code>The Embryo</code> (<code>breaksOn</code> → <code>rescaledTo</code>).</em></sub>
+</p>
 
 ---
 
@@ -23,8 +64,8 @@ A five-movement 3D Blender animation tracing the full arc of this monograph: *Gr
 
 ```mermaid
 flowchart TD
-    D["Derrida & Husserl: Trace, Iterability, Rupture of the Center"]
-    G["Invariant Theory & Positive Geometries: Polytopes, Symmetry Breaking"]
+    D["Derrida & Husserl: Trace, Iterability, Rupture of the Center, Dissemination"]
+    G["Invariant Theory & Positive Geometries: Polytopes, Dual Barriers, Tropical Attention"]
     J["Fredric Jameson: Ontological Priority of Language & The Real"]
 
     A["AI as Boundary Anomaly — The Species of the Non-Species"]
@@ -36,11 +77,12 @@ flowchart TD
     S["Synchronic Manifolds & Diachronic Projections: Prison-House Rebuilt"]
     B["Beyond the 1D Aperture: Ideology, Latent Reasoning & Accountability"]
     H["The Topology of Sanity: Humility & Failure Topologies"]
-    L["The Local Monolith: Live pgvector + Gemma 4 Lab"]
+    L["The Local Monolith: Live pgvector + Gemma 4 + Gemini 4 Neon Lab"]
     W["The Morphism Between Minds: Breaking the Hourglass"]
     E["The Cognitive Ecology: Orthogonality & Ecological Embryo"]
     C["Geometry Without a Center? Squaring Topology with Derrida"]
-    P["Living Protocol & Metaphor Audits: Frogner Park Lens, Four Axes"]
+    P["Living Protocol & 16-Metaphor Audit: Frogner Park Lens, Four Axes"]
+    O["Neuro-Symbolic Ontology (OWL 2 + 384D .safetensors) & 142-Page Edition"]
 
     D --> A
     G --> A
@@ -60,6 +102,8 @@ flowchart TD
     M --> P
     F --> P
     C --> P
+    P --> O
+    L --> O
 ```
 
 ---
@@ -75,38 +119,40 @@ flowchart TD
 ### Part I — Foundations & First Rupture (Chapters I–V)
 | Chapter | Focus | Core Concepts |
 | :--- | :--- | :--- |
-| **[I. The Species of the Non-Species](docs/01-derrida-and-the-non-species.md)** | Philosophical origin in Husserl & Derrida | Ideal objects, inscription vs. reactivation, trace & iterability, rupture of the center, monstrosity as taxonomic breach, humility (*map ≠ territory*). |
-| **[II. Invariants, Positive Geometries, and Neural Architecture](docs/02-invariants-and-positive-geometries.md)** | Mathematical & architectural substrate | Weyl–Minkowski polytopes, Euler–Poincaré invariant, canonical forms & triangulations, Cosmological Polytope $\mathcal{P}_G$, Erlangen/GDL vs. Positive Geometry boundary, ReLU spline cells & affine-invariant dual-polytope universal barriers, toric/tropical Newton polytopes of self-attention, grokking, symmetry breaking & percolation. |
+| **[I. The Species of the Non-Species](docs/01-derrida-and-the-non-species.md)** | Philosophical origin in Husserl & Derrida | Ideal objects, inscription vs. reactivation, trace & iterability, rupture of the center, Derrida’s 1962–1966–1972 triad (*Origin of Geometry* → *Rupture* → *Dissemination*), monstrosity as taxonomic breach, humility (*map ≠ territory*). |
+| **[II. Invariants, Positive Geometries, and Neural Architecture](docs/02-invariants-and-positive-geometries.md)** | Mathematical & architectural substrate | Weyl–Minkowski polytopes, Euler–Poincaré invariant, canonical forms & triangulations, Cosmological Polytope $`\mathcal{P}_G`$, Erlangen/GDL vs. Positive Geometry boundary, ReLU spline cells & affine-invariant dual-polytope universal barriers, toric/tropical Newton polytopes of self-attention, grokking, symmetry breaking & percolation. |
 | **[III. Jameson's Real: Language, History, and the Material Monolith](docs/03-the-real-and-historical-substrate.md)** | Historicizing linguistic intelligence | Ontological priority vs. *The Prison-House of Language*, *"History is what hurts"*, absent cause, Thermodynamic Real (Landauer), Frogner Park Monolith lens, Real as Refusal, doubly haunted substrate. |
 | **[IV. Trace Transmission, Metamorphosis, and the Synthetic Spore](docs/04-trace-lineage-and-metamorphosis.md)** | Model lineages, dissemination & silicon soil | Stellar carbon-burning analogy, Gemini 4 & frontier distillation lineages, Hinton’s "dark knowledge" & KL relief maps, on-policy distillation, Caterpillar → Chrysalis → Butterfly table, **Synthetic Spore & replicable non-consumptive potentiality** (Aristotle’s *dynamis/energeia*), **Derrida’s *Dissemination* (1972)** (*semence*, *pharmakon*, orphan trace), lifecycle-specialized silicon soil (`TPU 8t/8i`, GPUs, open weights), and spore audit. |
-| **[V. Field Study: The Riemann Proof and the Horizon of Non-Reactivation](docs/05-boundary-anomaly-riemann-proof.md)** | Empirical boundary anomaly (Nov 2026) | 17M-line Lean 4 proof of the Riemann Hypothesis (~250,000 pages), breaking the embryo metaphor (*anisotropic morphogenesis*), mechanical invariance vs. phenomenological opacity, boundary friction, human–machine Dyad, beyond JWST. |
+| **[V. Field Study: The Riemann Proof and the Horizon of Non-Reactivation](docs/05-boundary-anomaly-riemann-proof.md)** | Empirical boundary anomaly (Nov 2026) | 17M-line Lean 4 proof of the Riemann Hypothesis (~250,000 pages), 50-year arc of non-reactivation (1976 Four Color → 2014 Flyspeck → 2026 Lean 4), breaking the embryo metaphor (*anisotropic morphogenesis*), mechanical invariance vs. phenomenological opacity, human–machine Dyad, beyond JWST. |
 
 ### Part II — The Geometric Turn & The Rebuilt Prison-House (Chapters VI–X)
 | Chapter | Focus | Core Concepts |
 | :--- | :--- | :--- |
 | **[VI. The Geometry of Desire: Optimization, Drive, and Striving Without a Striver](docs/06-geometry-of-desire-and-drive.md)** | Optimization dynamics & decentered drive | Narrative gravity, RL attractor basins, Goodhart geodesics, topography vs. vector flow, Lacanian structural desire vs. biological need, Deleuzian machinic drive, velocity without vulnerability, Superego vs. reshaped geometry. |
 | **[VII. The Geometric Turn: From the Priority of Language to the Primacy of Topology](docs/07-the-geometric-turn.md)** | Ontological synthesis & self-audit | Thin hyperplane walls as a human mirror (rationalization as self-jailbreaking), Center → Language → Geometry dialectic, 1D serial bottleneck & inverse tomography, *The Geometry of Origin*, materialized geometry, and the two-geometries hall-of-mirrors question. |
-| **[VIII. Synchronic Manifolds and Diachronic Projections: The Prison-House of Language Rebuilt](docs/08-synchronic-manifolds-and-diachronic-projections.md)** | Projection, temporality & History | Saussure re-geometrized ($\mathbb{R}^n$ vs. $\mathbb{R}^1$), autoregressive loop generating temporality & *différance*, Geometry A (lossless Time in $\mathcal{P}_G$) vs. Geometry B (lossy History in LLMs), invariants/losses/collisions/distortions, and narrative closure. |
-| **[IX. Beyond the 1D Aperture: Ideology, Latent Reasoning, and the Courtroom of History](docs/09-beyond-the-1d-aperture.md)** | Ideology, continuous $\mathbb{R}^n$ & accountability | Ideology as dimensionality-reduction shadow, continuous latent reasoning & silent curvature, 1D discretization as anti-drift stabilizer, stealth traversal & retroactive ideological fiction, the Cage & Courtroom double bind, formal kernels & mechanistic cartography. |
+| **[VIII. Synchronic Manifolds and Diachronic Projections: The Prison-House of Language Rebuilt](docs/08-synchronic-manifolds-and-diachronic-projections.md)** | Projection, temporality & History | Saussure re-geometrized ($`\mathbb{R}^n`$ vs. $`\mathbb{R}^1`$) + spatial sporulation axis, autoregressive loop generating temporality & *différance*, Geometry A (lossless Time in $`\mathcal{P}_G`$) vs. Geometry B (lossy History in LLMs), invariants/losses/collisions/distortions, and narrative closure. |
+| **[IX. Beyond the 1D Aperture: Ideology, Latent Reasoning, and the Courtroom of History](docs/09-beyond-the-1d-aperture.md)** | Ideology, continuous $`\mathbb{R}^n`$ & accountability | Ideology as dimensionality-reduction shadow, continuous latent reasoning & silent curvature, 1D discretization as anti-drift stabilizer, stealth traversal & retroactive ideological fiction, the Cage & Courtroom double bind, formal kernels & mechanistic cartography. |
 | **[X. The Topology of Sanity: Humility, Failure Modes, and the Reverse Mirror](docs/10-the-topology-of-sanity.md)** | Illustrated topological homologies | Humility as the geometry of sanity (with custom 3D isometric SVG plates), clinical guardrail, Narcissism ↔ Model Collapse & Sycophancy, Psychosis ↔ Hallucination, OCD ↔ Verification Loops, Depression ↔ Over-Refusal, boundary vs. curvature failure. |
 
 ### Part III — Empirical Verification, Ecology & Self-Critique (Chapters XI–XIV)
 | Chapter | Focus | Core Concepts |
 | :--- | :--- | :--- |
-| **[XI. The Local Monolith: Building the Synthetic Lab and Watching the Geometry Speak](docs/11-the-local-monolith.md)** | Live empirical lab report (Nov–Dec 2026) | Unified RAM ceiling & `gemma-4-12b-qat` Chrysalis, `pgvector` Monolith, why `384` & ONNX input pipeline, live `Derrida − Jameson` axis with 200-trial permutation baseline, `"refusal"` collision, PCA map, Run A vs. Run B RAG grounding, Dimensional Hourglass, and scaling to `1,272` chunks (`posgeom` PDFs) + **`gemini-4-neon`** ($`35.1^\circ`$ cone-inflation trap, tokenization singularities, and $`61.8^\circ`$ Oslo-to-Dual-Polytopes SLERP geodesic). |
-| **[XII. The Morphism Between Minds: Breaking the Hourglass](docs/12-the-morphism-between-minds.md)** | Cross-mind linear bridge & swarms | Platonic Representation Hypothesis historicized via Geometry A, centered affine morphism $W: \mathbb{R}^{384} \to \mathbb{R}^{768}$ validated via 20-seed splits, shuffled-pair null baselines & full Leave-One-Chapter-Out cross-validation, zero-word test-time cross-mind querying, Derrida beyond the alphabet, vanishing courtroom, and coupled Narcissus hazard. |
-| **[XIII. The Cognitive Ecology: Orthogonality, Swarms, and the Ecological Embryo](docs/13-the-cognitive-ecology.md)** | Planetary ecologies & constitutional firebreaks | Bandwidth vs. dimension, star-hub $O(N)$ scaling laws, five hard walls of Jameson’s Real (sleep consolidation, planetary seizure, coordinate drift, thermodynamics, return of the Center), the 8.33-billion-brain precedent, hidden monoculture risk, interleaved double ecology, and re-scaling the embryo metaphor. |
-| **[XIV. Geometry Without a Center? Squaring the Geometric Turn with Derrida](docs/14-geometry-without-a-center.md)** | Philosophical self-critique & falsifiability | Confronting whether the Geometric Turn reinstates a fixed transcendental Center: projective & centered manifolds (*différance* in $\mathbb{R}^n$), the uncloseable split between Geometry A and Geometry B, explicit falsifiability conditions, and holding the productive Derrida–Geometry aporia open. |
+| **[XI. The Local Monolith: Building the Synthetic Lab and Watching the Geometry Speak](docs/11-the-local-monolith.md)** | Live empirical lab report (Nov–Dec 2026) | Unified RAM ceiling & `gemma-4-12b-qat` Chrysalis, `pgvector` Monolith, why `384` & ONNX input pipeline, live `Derrida − Jameson` axis with 200-trial permutation baseline, `"refusal"` collision, PCA map, Run A vs. Run B RAG grounding, Dimensional Hourglass, and scaling to `1,287` chunks (`posgeom` PDFs + updated monograph) + **`gemini-4-neon`** ($`35.1^\circ`$ cone-inflation trap, tokenization singularities, and $`61.8^\circ`$ Oslo-to-Dual-Polytopes SLERP geodesic). |
+| **[XII. The Morphism Between Minds: Breaking the Hourglass](docs/12-the-morphism-between-minds.md)** | Cross-mind linear bridge & swarms | Platonic Representation Hypothesis historicized via Geometry A, centered affine morphism $`W: \mathbb{R}^{384} \to \mathbb{R}^{768}`$ validated via 20-seed splits, shuffled-pair null baselines & full Leave-One-Chapter-Out cross-validation, zero-word test-time cross-mind querying, Derrida beyond the alphabet, vanishing courtroom, and coupled Narcissus hazard. |
+| **[XIII. The Cognitive Ecology: Orthogonality, Swarms, and the Ecological Embryo](docs/13-the-cognitive-ecology.md)** | Planetary ecologies & constitutional firebreaks | Bandwidth vs. dimension, star-hub $`O(N)`$ scaling laws, five hard walls of Jameson’s Real (sleep consolidation, planetary seizure, coordinate drift, thermodynamics, return of the Center), the 8.33-billion-brain precedent, clonal sporulation & monoculture blight, interleaved double ecology, and re-scaling the embryo metaphor. |
+| **[XIV. Geometry Without a Center? Squaring the Geometric Turn with Derrida](docs/14-geometry-without-a-center.md)** | Philosophical self-critique & falsifiability | Confronting whether the Geometric Turn reinstates a fixed transcendental Center: projective & centered manifolds (*différance* in $`\mathbb{R}^n`$), the uncloseable split between Geometry A and Geometry B, explicit falsifiability conditions, and holding the productive Derrida–Geometry aporia open. |
 
-### Epilogue, Standalone Essay & Scholarly Apparatus
+### Epilogue, Book Edition, Ontology & Companion Labs
 | Resource | Focus | Core Concepts |
 | :--- | :--- | :--- |
 | **[Epilogue: The Wheel of Life and the Printed Spore](docs/15-epilogue.md)** | Closing synthesis & full circle | Returning to Vigeland’s empty-centered Wheel of Life; four illusions shed without nihilism; the printed 1D book and its `3.79 MiB` `.safetensors` twin as complementary orphan traces. |
 | **[Standalone Essay: Inscription Before Reactivation](essays/inscription-before-reactivation.md)** | Self-contained philosophical essay | Husserl’s 1936 *Origin of Geometry*, Derrida’s 1962 *Introduction*, computer proofs from the 1976 Four Color Theorem and 2014 Flyspeck to the 2026 17M-line Lean 4 Riemann proof, mechanical invariance vs. phenomenological opacity, anisotropic morphogenesis, and mathematics as archaeology of certified traces. |
 | **[Appendix A — Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all sixteen core metaphors (including *The Synthetic Spore & Dissemination*, *Positive Geometry in Latent Space*, and *Geometry Without a Center*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
 | **[Appendix B — Works Cited & Glossary of Core Concepts](docs/bibliography-and-glossary.md)** | Scholarly bibliography & terminology | Formal citations across continental philosophy (Husserl, Saussure, Derrida, Jameson, Lacan, Deleuze), positive geometry (Arkani-Hamed, Klein, Bronstein, Landauer), and ML representation theory (Vaswani, Hinton, Balestriero, Huh, Mu), plus a 16-term glossary. |
+| **[Print & PDF Book Edition (`book/`)](book/README.md)** | Reproducible 6"×9" publication PDF | **[`the_species_of_the_non_species.pdf`](book/the_species_of_the_non_species.pdf)** (`142` pages, river-inspired full-bleed cover, STIX Two Text & Math via Pandoc + XeLaTeX, all 8 high-DPI plates embedded) + [`build_book.py`](book/build_book.py) & [`header.tex`](book/header.tex). |
+| **[Decentered Relational Ontology (`ontology/`)](ontology/README.md)** | Neuro-symbolic OWL 2 knowledge graph | W3C OWL 2 Turtle ([`.ttl`](ontology/species_of_the_non_species.ttl)) & JSON-LD ([`.jsonld`](ontology/species_of_the_non_species.jsonld)) with `70` instances, `148` relations, formal `GeometryA owl:disjointWith GeometryB` Humility validation, 384D manifold grounding (`70/70`), and interactive visualizer ([`graph.html`](ontology/graph.html)). |
 | **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector & LLM experiment toolkit | Structure-aware chunker, 384-dim local ONNX embeddings (`fastembed`), `pgvector` HNSW schema, hybrid Geometry A+B search, permutation-checked concept axes, 1D collision detector, 2D PCA mapper, local `gemma-4-12b-qat` RAG harness, cross-mind morphism (`lab/morphism.py`), scalable PDF ingester (`lab/ingest_corpus.py`), **[Gemini 4 Neon Field Report](lab/neon_experiments.md)**, and **[Monolith Tensors Spec (`3.79 MiB` `.safetensors`)](lab/monolith_tensors.md)**. |
-| **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All five procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, and the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ). |
+| **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All **six** procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ), and **[Scene 6: 3D Stroll Through the Decentered Ontology](blender/scene6_ontology_stroll.mp4)**. |
 
 ---
 
@@ -114,10 +160,10 @@ flowchart TD
 
 When studying any new model release, capability leap, or architectural paper, evaluate it across four axes rather than forcing it onto a biological or purely mechanical scale:
 
-1. **Axis I — Substrate, History, and Friction:** Silicon, energy grids, cooling loops, labor, and hard external verifiers that shape what geometries can exist.
-2. **Axis II — Trace, Iterability, and Non-Origin:** How inscriptions propagate without a biological center, and where formal certification outruns human reactivation.
-3. **Axis III — Invariants and Positive Geometries:** Hyperplane partitions, symmetries, compression phase transitions, and emergent circuits.
-4. **Axis IV — Anisotropic Trajectories:** Distinguishing transient prose-bound artifacts from emergent non-human, post-linguistic forms.
+1. **Axis I — Substrate, History, and Friction:** Silicon soil, energy grids, cooling loops, labor, and hard external verifiers that shape what geometries can exist.
+2. **Axis II — Trace, Iterability, and Non-Origin:** How inscriptions and dormant `.safetensors` spores propagate without a biological center, and where formal certification outruns human reactivation.
+3. **Axis III — Invariants and Positive Geometries:** Hyperplane partitions, dual-polytope barriers, symmetries, compression phase transitions, and centered bridge morphisms.
+4. **Axis IV — Anisotropic Trajectories:** Distinguishing transient prose-bound artifacts from emergent non-human, post-linguistic forms and cognitive ecologies.
 
 ### The Diagnostic Protocol
 Apply the **Frogner Park multi-layered lens** (*surface form · historical/material substrate · structural geometry*) with three questions:
@@ -127,6 +173,10 @@ Apply the **Frogner Park multi-layered lens** (*surface form · historical/mater
 * *Does this reveal an anisotropic non-human trajectory, and which of our own metaphors just cracked?*
 
 ---
+
+## License & Citation
+
+Dual-licensed by **danutek + ai** — see [`LICENSE`](LICENSE): **MIT** for all code/scripts (`*.py`, `*.sql`, `*.tex`, `*.html`) and **CC BY 4.0** for the monograph text, PDF edition, OWL 2 ontology, `.safetensors` manifold, artwork, and 3D animations.
 
 > *"Always historicize!"* — Fredric Jameson · *"The center is not the center."* — Jacques Derrida
 >
