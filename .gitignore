@@ -18,7 +18,8 @@ blender/Untitled.blend
 # Intermediate book build artifacts (final PDF & assets are tracked)
 book/build/
 
-# Local scratch scripts & raw draft inbox
+# Local scratch scripts, raw draft inbox & private guest lecture materials
 a.sh
 b.sh
 docs/inbox/
+AA/
