@@ -125,7 +125,7 @@ TEX_SOURCE = r"""\documentclass[12pt]{article}
   % Card 1
   \node[anchor=north west, fill=bgcard, draw=cyanacc!60, line width=1pt, rounded corners=8pt, text width=5.3in, inner sep=18pt, align=left]
     at (0.72in, 4.55in) {%
-      \cardbox{2.55in}{%
+      \cardbox{2.32in}{%
         {\fontsize{11.5}{14}\selectfont\bfseries\scshape\color{cyanacc} 1. Stored Judgment Meets Exact Rules}\\[10pt]
         {\fontsize{13.5}{20}\selectfont\color{ivory!92}
         For 70 years, software automated \textbf{exact tasks} (math, billing, ledgers). \textbf{Judgment} always required a human brain in a chair.\par\vspace{10pt}
@@ -136,7 +136,7 @@ TEX_SOURCE = r"""\documentclass[12pt]{article}
   % Card 2
   \node[anchor=north west, fill=bgcard, draw=gold!65, line width=1pt, rounded corners=8pt, text width=5.3in, inner sep=18pt, align=left]
     at (6.72in, 4.55in) {%
-      \cardbox{2.55in}{%
+      \cardbox{2.32in}{%
         {\fontsize{11.5}{14}\selectfont\bfseries\scshape\color{gold} 2. The ``Synthetic Spore''}\\[10pt]
         {\fontsize{13.5}{20}\selectfont\color{ivory!92}
         A trained model sits dormant on disk like a \textbf{spore}---copyable a million times overnight without wearing out the original.\par\vspace{10pt}
@@ -145,10 +145,10 @@ TEX_SOURCE = r"""\documentclass[12pt]{article}
     };
 
   % Bottom callout bar
-  \node[anchor=south west, fill=bgcardhi, draw=bordercol, rounded corners=5pt, text width=11.45in, inner sep=12pt]
-    at (0.72in, 0.78in) {%
-      \fontsize{12.5}{16}\selectfont\color{ivory}
-      \textbf{\color{gold}Class Connection (AI Fundamentals \#1 \& \#3):} Frozen weights + changing context. Programs calculate; AI judges.
+  \node[anchor=south west, fill=bgcardhi, draw=gold!55, rounded corners=5pt, text width=11.45in, inner sep=11pt]
+    at (0.72in, 0.76in) {%
+      \fontsize{12}{16}\selectfont\color{ivory}\raggedright
+      \textbf{\color{gold}Fresh Signal (Anthropic \& Stanford, Dec 10, 2026):} AI capability progress \textbf{more than doubled} since late 2025---and Claude now writes \textbf{$>$90\%} of Anthropic's own new code.
     };
 \end{slide}
 
@@ -239,36 +239,42 @@ TEX_SOURCE = r"""\documentclass[12pt]{article}
   };
 
   % 2x2 Grid of Production Use Cases
-  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=16pt, align=left]
-    at (0.72in, 4.78in) {%
-      \cardbox{1.45in}{%
-        {\fontsize{12.5}{15}\selectfont\bfseries\color{cyanacc} 1. Legacy Modernization \& IT Operations}\\[8pt]
-        {\fontsize{12.5}{18}\selectfont\color{ivory!90} Translating decades-old code, triaging 3:00\,AM production outages, and building AI-assisted control planes over complex infrastructure.}
+  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=14pt, align=left]
+    at (0.72in, 4.92in) {%
+      \cardbox{1.22in}{%
+        {\fontsize{12.5}{15}\selectfont\bfseries\color{cyanacc} 1. Legacy Modernization \& IT Operations}\\[6pt]
+        {\fontsize{12}{17}\selectfont\color{ivory!90} Translating decades-old code, triaging 3:00\,AM production outages, and building AI-assisted control planes over complex infrastructure.}
       }%
     };
 
-  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=16pt, align=left]
-    at (6.72in, 4.78in) {%
-      \cardbox{1.45in}{%
-        {\fontsize{12.5}{15}\selectfont\bfseries\color{gold} 2. High-Volume Document \& Risk Triage}\\[8pt]
-        {\fontsize{12.5}{18}\selectfont\color{ivory!90} Reading 400-page insurance claims, loan underwriting packets, contracts, and regulatory filings in minutes instead of days.}
+  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=14pt, align=left]
+    at (6.72in, 4.92in) {%
+      \cardbox{1.22in}{%
+        {\fontsize{12.5}{15}\selectfont\bfseries\color{gold} 2. High-Volume Document \& Risk Triage}\\[6pt]
+        {\fontsize{12}{17}\selectfont\color{ivory!90} Reading 400-page insurance claims, loan underwriting packets, contracts, and regulatory filings in minutes instead of days.}
       }%
     };
 
-  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=16pt, align=left]
-    at (0.72in, 2.66in) {%
-      \cardbox{1.45in}{%
-        {\fontsize{12.5}{15}\selectfont\bfseries\color{emerald} 3. Customer Ops \& Knowledge Copilots}\\[8pt]
-        {\fontsize{12.5}{18}\selectfont\color{ivory!90} Drafting grounded, policy-accurate responses so a new support rep performs like a 10-year institutional veteran.}
+  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=14pt, align=left]
+    at (0.72in, 3.06in) {%
+      \cardbox{1.22in}{%
+        {\fontsize{12.5}{15}\selectfont\bfseries\color{emerald} 3. Customer Ops \& Knowledge Copilots}\\[6pt]
+        {\fontsize{12}{17}\selectfont\color{ivory!90} Drafting grounded, policy-accurate responses so a new support rep performs like a 10-year institutional veteran.}
       }%
     };
 
-  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=16pt, align=left]
-    at (6.72in, 2.66in) {%
-      \cardbox{1.45in}{%
-        {\fontsize{12.5}{15}\selectfont\bfseries\color{ivory} 4. Software \& Sales Proposal Acceleration}\\[8pt]
-        {\fontsize{12.5}{18}\selectfont\color{ivory!90} Answering 500-question enterprise RFPs and clearing multi-year integration backlogs in weeks instead of quarters.}
+  \node[anchor=north west, fill=bgcard, draw=bordercol, rounded corners=7pt, text width=5.35in, inner sep=14pt, align=left]
+    at (6.72in, 3.06in) {%
+      \cardbox{1.22in}{%
+        {\fontsize{12.5}{15}\selectfont\bfseries\color{ivory} 4. Software \& Sales Proposal Acceleration}\\[6pt]
+        {\fontsize{12}{17}\selectfont\color{ivory!90} Answering 500-question enterprise RFPs and clearing multi-year integration backlogs in weeks instead of quarters.}
       }%
+    };
+
+  \node[anchor=south west, fill=bgcardhi, draw=gold!55, rounded corners=5pt, text width=11.45in, inner sep=10pt]
+    at (0.72in, 0.74in) {%
+      \fontsize{12}{15.5}\selectfont\color{ivory}\raggedright
+      \textbf{\color{gold}The Weak-Link Law (Anthropic \& Stanford, Dec 2026):} Even if AI speeds up \textbf{98\%} of a pipeline, the slowest \textbf{2\%} still controls the business.
     };
 \end{slide}
 
@@ -445,17 +451,17 @@ TEX_SOURCE = r"""\documentclass[12pt]{article}
     at (6.72in, 4.48in) {%
       \cardbox{2.45in}{%
         {\fontsize{12}{14}\selectfont\bfseries\scshape\color{cyanacc} Enterprise Firebreaks}\\[10pt]
-        {\fontsize{13.5}{20}\selectfont\color{ivory!90}
-        \textbullet\ \textbf{Shadow Mode First:} Drafts invisibly beside humans.\par\vspace{8pt}
-        \textbullet\ \textbf{Staged Rollout:} 5\% traffic $\rightarrow$ audit $\rightarrow$ scale.\par\vspace{8pt}
+        {\fontsize{13}{19.5}\selectfont\color{ivory!90}
+        \textbullet\ \textbf{Shadow Mode First:} Drafts invisibly beside humans.\par\vspace{7pt}
+        \textbullet\ \textbf{Deliberate Waiting Periods:} Time-lags beat hardware freezes (even Anthropic pauses 2--6 weeks internally).\par\vspace{7pt}
         \textbullet\ \textbf{Circuit Breakers:} Auto-pause if error or cost spikes.}
       }%
     };
 
-  \node[anchor=south west, fill=bgcardhi, draw=bordercol, rounded corners=5pt, text width=11.45in, inner sep=11pt]
-    at (0.72in, 0.78in) {%
-      \fontsize{12.5}{16}\selectfont\color{ivory}
-      \textbf{\color{gold}Architect's Rule:} Never go from 0\% to 100\% autonomy on Day 1. Build firebreaks before you turn up speed.
+  \node[anchor=south west, fill=bgcardhi, draw=gold!55, rounded corners=5pt, text width=11.45in, inner sep=11pt]
+    at (0.72in, 0.76in) {%
+      \fontsize{12}{16}\selectfont\color{ivory}\raggedright
+      \textbf{\color{gold}Architect's Rule:} Never jump 0\% $\rightarrow$ 100\% on Day 1. Pitching a 2-week Shadow Mode isn't timid---it's frontier-grade engineering.
     };
 \end{slide}
 
@@ -547,33 +553,39 @@ TEX_SOURCE = r"""\documentclass[12pt]{article}
 % SLIDE 13 — STEAL THIS PLAYBOOK (BRIDGE TO SALES FUNDAMENTALS!)
 % =============================================================================
 \begin{slide}{Act IV \textbullet\ Your SMB Superpower}{Steal This Playbook for Sales Fundamentals}{13}
-  \node[anchor=north west, text width=11.6in] at (0.72in, 5.56in) {%
-    \fontsize{13.5}{19}\selectfont\color{ivory!92}\raggedright
+  \node[anchor=north west, text width=11.6in] at (0.72in, 5.58in) {%
+    \fontsize{13}{18}\selectfont\color{ivory!92}\raggedright
     \textbf{\color{emerald}Your SMB clients have an advantage Fortune 500s envy:} cleaner context, one decision-maker, and weeks (not years) to ROI. Bring these four enterprise habits to every pitch:
   };
 
-  \node[anchor=north west, fill=bgcard, draw=gold!65, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=11pt]
-    at (0.72in, 4.68in) {%
-      \fontsize{13}{17.5}\selectfont\color{ivory}\raggedright
+  \node[anchor=north west, fill=bgcard, draw=gold!65, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=9pt]
+    at (0.72in, 4.82in) {%
+      \fontsize{12.5}{16.5}\selectfont\color{ivory}\raggedright
       \textbf{\color{gold}1. Sell the bottleneck, never ``AI'':} Ask \textit{``Where does your team lose the most hours waiting on reading, sorting, or drafting?''}
     };
 
-  \node[anchor=north west, fill=bgcard, draw=cyanacc!65, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=11pt]
-    at (0.72in, 3.74in) {%
-      \fontsize{13}{17.5}\selectfont\color{ivory}\raggedright
+  \node[anchor=north west, fill=bgcard, draw=cyanacc!65, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=9pt]
+    at (0.72in, 4.02in) {%
+      \fontsize{12.5}{16.5}\selectfont\color{ivory}\raggedright
       \textbf{\color{cyanacc}2. Bring up mistakes BEFORE the owner does:} Showing the harness, permission limits, and human approval click closes more deals than hype.
     };
 
-  \node[anchor=north west, fill=bgcard, draw=emerald!65, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=11pt]
-    at (0.72in, 2.66in) {%
-      \fontsize{13}{17.5}\selectfont\color{ivory}\raggedright
+  \node[anchor=north west, fill=bgcard, draw=emerald!65, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=9pt]
+    at (0.72in, 3.22in) {%
+      \fontsize{12.5}{16.5}\selectfont\color{ivory}\raggedright
       \textbf{\color{emerald}3. Propose Shadow Mode first:} \textit{``Let it draft beside your team for two weeks while humans still click Send.''}
     };
 
-  \node[anchor=north west, fill=bgcardhi, draw=bordercol, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=11pt]
-    at (0.72in, 1.72in) {%
-      \fontsize{13}{17.5}\selectfont\color{ivory}\raggedright
+  \node[anchor=north west, fill=bgcard, draw=bordercol, line width=1pt, rounded corners=6pt, text width=11.45in, inner sep=9pt]
+    at (0.72in, 2.42in) {%
+      \fontsize{12.5}{16.5}\selectfont\color{ivory}\raggedright
       \textbf{\color{ivory}4. Win all three chairs:} ROI for the Owner \textbullet\ Visibility for the Manager \textbullet\ Relief from drudgery for the Staff.
+    };
+
+  \node[anchor=south west, fill=bgcardhi, draw=gold!80, line width=1.1pt, rounded corners=6pt, text width=11.45in, inner sep=10pt]
+    at (0.72in, 0.72in) {%
+      \fontsize{12}{16}\selectfont\color{ivory}\raggedright
+      \textbf{\color{gold}``Intelligence is not GDP'' (Anthropic \& Stanford, Dec 2026):} Faster datacenter models \textbf{widen} the deployment gap---making workflow, harness \& trust builders \textit{\color{emerald}more} valuable, not obsolete.
     };
 \end{slide}
 
