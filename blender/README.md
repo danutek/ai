@@ -120,6 +120,23 @@ Combines an opening title card, all five 1080p scenes gently speed-matched (`78%
 
 ---
 
+## Scene 7: Parvati in the River Light & The Rising Sun of Polytopes *(Book Cover Alive in 3D)*
+
+* **Ready-to-Open Scene:** [`scene7_river_polytopes.blend`](scene7_river_polytopes.blend)
+* **Rendered 1080p MP4 (`24s` / 720 frames @ 30 fps):** [`scene7_river_polytopes.mp4`](scene7_river_polytopes.mp4)
+* **Procedural Generator Script:** [`build_scene7_river_polytopes.py`](build_scene7_river_polytopes.py)
+* **Preview Stills:** [`previews_scene7/`](previews_scene7/)
+
+### Timeline (720 Frames @ 30 fps = 24 Seconds)
+| Frames | Time | Act | Visual Mechanics |
+| :--- | :---: | :--- | :--- |
+| `1–200` | `0–6.7s` | **Descending Toward the River** | Camera opens high above the pre-dawn northern river and glides gracefully down toward the shimmering light path dancing across multi-octave flowing ripples. |
+| `170–330` | `5.7–11.0s` | **Parvati in the Shimmering Light** | Woven directly inside the shimmering light trail on the water, a faint, barely perceptible glimpse of Parvati flickers across the bright wave crests before dissolving back into pure light on water. |
+| `310–510` | `10.3–17.0s` | **The Rising Sun & First Polytope** | As the camera pans up, a warm golden Sun rises on the horizon right behind the silhouetted stone arch bridge, pouring liquid gold straight through the arch as the first translucent polytope breaches slowly, then accelerates upward. |
+| `475–720` | `15.8–24.0s` | **The Dawn Cascade** | The northern horizon warms from Prussian blue into golden dawn as twelve more golden and cyan-cored polytopes and luminous spores soar out of the sunlit river. |
+
+---
+
 ## How to Open, Edit, and Render
 
 ### 1. Interactive Playback in Blender
