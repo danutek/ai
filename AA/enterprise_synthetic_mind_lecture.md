@@ -45,12 +45,14 @@
 * Two ideas to hold onto:
   1. **Programs Calculate · AI Judges** *(and enterprises need both locked together)*
   2. **The "Synthetic Spore"** — One frozen model file can copy across the planet overnight and wake up in a million places at once.
-* *The disruption:* For the first time in history, **judgment itself** can be stored on disk, copied at near-zero cost, and deployed anywhere compute exists.
+* **Fresh Dec 2026 Proof:** Economists at Anthropic & Stanford (Dec 10, 2026) just reported that the pace of AI capability progress **more than doubled** since late 2025—and Claude now writes **>90%** of Anthropic's own new code.
 
 **Speaker Notes:**
-> "Before we talk enterprise architecture, pause for 60 seconds and appreciate the sheer strangeness of what you are about to sell.
+> "Before we talk enterprise architecture, pause for 60 seconds and appreciate the sheer strangeness—and real momentum—of what you are about to sell.
 >
 > People love to collapse AI into two lazy stories: either *'it's just autocomplete, nothing new'* or *'it's a human brain in a box.'* Both miss the real disruption. In my own writing, I call AI a **species of the non-species**—something genuinely new that breaks our old categories.
+>
+> Just six days ago—December 10—a team of economists from Anthropic and Stanford published a major working paper showing that the pace of AI capability progress **more than doubled** starting in late 2025, and that Claude is already writing **over 90% of Anthropic's own new code**. We are watching the first technology in history that actively helps accelerate the building of its own next generation.
 >
 > In AI Fundamentals, you learned Rule 1: **programs do exact tasks; AI does judgment tasks.** Think about what that means historically. For 70 years, computers could only automate *exact rules*—accounting math, payroll formulas, database lookups. Judgment always required a living human brain sitting in a chair.
 >
@@ -106,9 +108,12 @@
 * **2. High-Volume Document & Compliance Triage:** Reading 400-page insurance claims, loan packets, RFP responses, and regulatory updates in minutes instead of days.
 * **3. Customer Operations & Knowledge Synthesis:** Drafting grounded replies for agents so Tier-1 staff perform like 10-year veterans.
 * **4. Software & Workflow Acceleration:** Turning multi-month integration backlogs into multi-week sprints.
+* **The Weak-Link Law (Anthropic & Stanford, Dec 2026):** Even if AI makes **98%** of a pipeline blazingly fast, the slowest **2%** still controls the speed of the whole business.
 
 **Speaker Notes:**
 > "Remember Business Fundamentals Lesson 3: a business is one chain—*creating the product, winning customers, keeping customers*—and **it is limited by its slowest step.**
+>
+> That exact same December 10 Anthropic–Stanford paper proves this mathematically as the **weak-link effect**: even inside frontier AI labs, if you make 98% of a workflow 10× faster, the remaining 2%—the messy, unformalized bottleneck—still dictates the speed of the whole operation. Great enterprise architects and great SMB sales reps both hunt the weak link!
 >
 > Where are large enterprises actually getting real ROI right now—not science-fair demos, real money? Almost always where **unstructured human text is blocking a high-value pipeline**:
 > * A bank's underwriting team waiting four days for analysts to read 300 pages of tax returns and property appraisals.
@@ -195,8 +200,9 @@
 * **Human Mistakes vs. Synthetic Mistakes:**
   * A tired human makes **1 mistake** in an hour.
   * 500 identical AI agents sharing one bad prompt or model blind spot can make **5,000 identical mistakes in 10 seconds**.
-* **Enterprise Defense — Topological Firebreaks:**
+* **Enterprise Defense — Firebreaks & Deliberate Waiting Periods:**
   * Staged rollouts (shadow mode → 5% traffic → human review → full scale).
+  * **Waiting Periods:** Even Anthropic (Dec 2026) tests 2–6 week pauses before unleashing new models on its own R&D—time-lag firebreaks keep feedback loops governable.
   * Circuit breakers, confidence thresholds, and multi-model cross-checks.
 
 **Speaker Notes:**
@@ -206,7 +212,9 @@
 >
 > With AI, remember our **synthetic spore** metaphor: all 1,000 agents are **clones of the exact same frozen weights and system prompt**. If an adversarial customer discovers a clever prompt trick—or if a subtle policy ambiguity trips up the model—it's like a **crop blight hitting a monoculture**: every single agent fails the exact same way in milliseconds.
 >
-> That's why enterprises never flip a switch from 0% to 100%. They run new agents in **shadow mode** first—drafting answers invisibly beside real humans—and build automatic **circuit breakers** that pause automation the second error rates spike."
+> Here is a great credibility fact for your sales calls: in that December 10 Anthropic–Stanford paper, the authors proved that simply freezing hardware doesn't stop runaway feedback loops—what actually keeps rapid AI governable is **deliberate waiting periods** before rolling new models into live work. Anthropic is literally putting 2-to-6-week pauses on its own internal models!
+>
+> That's why enterprises never flip a switch from 0% to 100%. They run new agents in **shadow mode** first—drafting answers invisibly beside real humans—and build automatic **circuit breakers** that pause automation the second error rates spike. When you pitch a 2-week Shadow Mode to a 35-person business owner, you aren't being timid—you're giving them the exact discipline the frontier labs use on themselves."
 
 ---
 
@@ -259,11 +267,14 @@
   2. **Lead with the harness & the human:** Explaining *how you prevent mistakes* builds more trust than bragging about how smart the model is.
   3. **Start with shadow mode (low-risk proof):** *"Let it draft for 2 weeks while your team still clicks Send."*
   4. **Speak to all three chairs:** ROI for the Owner · Visibility for the Manager · Relief from drudgery for the Staff.
+* **Career Anchor (*"Intelligence is not GDP"*, Anthropic & Stanford, Dec 2026):** Faster datacenter models **widen** the deployment gap—making workflow, harness, and trust builders *more* valuable, not obsolete.
 
 **Speaker Notes:**
 > "Here is my parting gift as you head into **Sales Fundamentals** next week.
 >
-> After hearing about all the hurdles a 50,000-person enterprise faces, realize this: **your 20-to-40-person SMB clients have a massive hidden superpower.** They don't have 14 conflicting CRMs or six security committees! If you do this right, an SMB can go from conversation to real measurable profit in **weeks**, while a giant bank takes a year.
+> My favorite sentence in that entire 45-page Anthropic–Stanford paper is four words long on page 32: **'Intelligence is not GDP.'** Even if tomorrow morning someone puts a 'country of geniuses in a datacenter,' a 35-person plumbing company—or a Fortune 500 bank—does not magically transform overnight. The gap between raw datacenter intelligence and real-world profit is **clean context, workflows, harnesses, and human trust**. As models get faster, that gap gets *wider*—which means the exact work you are training to do right now becomes **more valuable** every six months.
+>
+> And after hearing about all the hurdles a 50,000-person enterprise faces, realize this: **your 20-to-40-person SMB clients have a massive hidden superpower.** They don't have 14 conflicting CRMs or six security committees! If you do this right, an SMB can go from conversation to real measurable profit in **weeks**, while a giant bank takes a year.
 >
 > Steal these four enterprise habits for your sales conversations:
 > 1. Never pitch *"we sell AI agents."* Ask: ***"Where does your team lose the most hours waiting on reading, sorting, or drafting?"*** Sell the bottleneck!
@@ -315,3 +326,6 @@
 
 **Speaker Notes:**
 > "The floor is yours! Ask me anything—about what's actually happening inside Fortune 500 companies right now, about weird AI failures I've seen, or about how to answer tough objections when you start Sales Fundamentals next week."
+>
+> **Pocket Q&A Shield — If a student asks: *"Wait, if AI is doubling its own progress and might beat top experts by 2028, why will SMBs still need AI sales reps?"***
+> > *"Because **intelligence is not GDP**, and **a seed is not a garden**. Smarter models make the raw seed cheaper and more abundant every quarter—which makes the **soil** (diagnosing a stressed owner's real bottleneck, winning over a skeptical office manager, wiring AI safely into QuickBooks and a CRM, and placing a human approval click in the right spot) the scarce, high-value resource. Owners don't buy intelligence from a datacenter; they buy accountability from a person they trust."*
