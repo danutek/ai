@@ -176,7 +176,7 @@ Apply the **Frogner Park multi-layered lens** (*surface form · historical/mater
 
 ## License & Citation
 
-Dual-licensed by **danutek + ai** — see [`LICENSE`](LICENSE): **MIT** for all code/scripts (`*.py`, `*.sql`, `*.tex`, `*.html`) and **CC BY 4.0** for the monograph text, PDF edition, OWL 2 ontology, `.safetensors` manifold, artwork, and 3D animations.
+Dual-licensed by **Daniel E Cogswell** — see [`LICENSE`](LICENSE): **MIT** for all code/scripts (`*.py`, `*.sql`, `*.tex`, `*.html`) and **CC BY 4.0** for the monograph text, PDF edition, OWL 2 ontology, `.safetensors` manifold, artwork, and 3D animations.
 
 > *"Always historicize!"* — Fredric Jameson · *"The center is not the center."* — Jacques Derrida
 >
