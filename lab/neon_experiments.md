@@ -3,7 +3,7 @@
 This page documents a live series of experiments connecting a **local 384-dimensional neural manifold** (`fastembed` ONNX + PostgreSQL `pgvector`) to Google DeepMind's **`gemini-4-neon`** reasoning model—and then scaling the database from **186 monograph chunks** up to **1,272 chunks** by ingesting external Positive Geometry and Geometric Deep Learning arXiv PDFs.
 
 * **Lab Scripts:** [`lab/neon_lab.py`](neon_lab.py) · [`lab/ingest_corpus.py`](ingest_corpus.py) · [`lab/embeddings.py`](embeddings.py)
-* **Raw Recorded Logs:** [`Output_1.md`](Output_1.md) · [`compare_polytopes.md`](compare_polytopes.md) · [`topology_out.md`](topology_out.md) · [`frogner_walk.md`](frogner_walk.md) · [`abtt_audit.md`](abtt_audit.md)
+* **Reproducible Run Commands:** `rag` · `compare` · `topology --interpret` · `walk --narrate` · `abtt` (all measured outputs preserved below)
 
 ---
 
@@ -28,14 +28,14 @@ flowchart LR
 
 ---
 
-## 2. Experiment 1 — Grounded 384D RAG Smoke Test (`Output_1.md`)
+## 2. Experiment 1 — Grounded 384D RAG Smoke Test
 
 **Command:**
 ```bash
 python3 lab/neon_lab.py --thinking low rag "What is the dual polytope universal barrier in Chapter II?"
 ```
 
-### Observed Output (Excerpt from [`Output_1.md`](Output_1.md))
+### Observed Output
 ```text
 ┌─ LOCAL 384D FASTEMBED + PGVECTOR RETRIEVAL ──────────────────────────────────
 │ 1. [02] Dual Polytopes and the Cosmological Polytope (cos=0.7219, id=14)
@@ -61,7 +61,7 @@ along with all three geometric consequences (*Metric from Boundaries*, *Coordina
 
 ---
 
-## 3. Experiment 2 — Three-Way Benchmark: Ungrounded vs. 384D RAG vs. Full Context (`compare_polytopes.md`)
+## 3. Experiment 2 — Three-Way Benchmark: Ungrounded vs. 384D RAG vs. Full Context
 
 **Command:**
 ```bash
@@ -70,7 +70,7 @@ python3 lab/neon_lab.py compare "How do dual polytope barriers connect positive 
 
 All three modes ran cleanly to completion on **`gemini-4-neon` at `thinking_level=high`** (`max_output_tokens=16384`) over the expanded `1,272`-chunk database.
 
-### Measured Results ([`compare_polytopes.md`](compare_polytopes.md))
+### Measured Results
 
 | Mode | Prompt Tokens | Internal Thought Tokens | Visible Output Tokens | Wall-Clock Time | Outcome & Unique Value |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -88,7 +88,7 @@ All three modes ran cleanly to completion on **`gemini-4-neon` at `thinking_leve
 
 ---
 
-## 4. Experiment 3 — Scaling the Manifold with Real arXiv PDFs (`N = 186 → 1,272`, `topology_out.md`)
+## 4. Experiment 3 — Scaling the Manifold with Real arXiv PDFs (`N = 186 → 1,272`)
 
 After ingesting **1,086 chunks** of primary Positive Geometry & Geometric Deep Learning arXiv PDFs into `pgvector` under corpus tag `posgeom` (`lab/ingest_corpus.py`), we re-ran the 384D topology analyzer:
 
@@ -96,7 +96,7 @@ After ingesting **1,086 chunks** of primary Positive Geometry & Geometric Deep L
 python3 lab/neon_lab.py topology --interpret
 ```
 
-### Before vs. After Scaling Comparison ([`topology_out.md`](topology_out.md))
+### Before vs. After Scaling Comparison
 
 | 384D Geometric Metric | Monograph Only (`N = 186`) | Monograph + `posgeom` PDFs (`N = 1,272`) | Geometric Meaning |
 | :--- | :---: | :---: | :--- |
@@ -106,7 +106,7 @@ python3 lab/neon_lab.py topology --interpret
 | **Effective Rank (Participation Ratio $`d_{\text{eff}}`$)** | `28.00` dims | **`39.26` dims** | Intrinsic dimensionality expanded by **+40%** as rigorous mathematical literature entered the manifold. |
 | **Dimensions for 50% / 80% / 90% / 95% Variance** | `10 / 39 / 66 / 93` | **`23 / 100 / 165 / 225`** | Variance distributed far deeper into higher principal components (no longer dominated by a few themes). |
 
-### Four Structural Discoveries & Gemini 4 Neon's Full Diagnosis ([`topology_out.md`](topology_out.md))
+### Four Structural Discoveries & Gemini 4 Neon's Full Diagnosis
 
 Running `gemini-4-neon` (`thinking=high`, `max_output_tokens=16384`: `98.74s | prompt=1,530 | thoughts=6,383 | output=2,845`) over the 1,272-chunk topology report produced a deep mathematical and forensic diagnosis:
 
@@ -133,14 +133,14 @@ Running `gemini-4-neon` (`thinking=high`, `max_output_tokens=16384`: `98.74s | p
 
 ---
 
-## 5. Experiment 4 — Geodesic SLERP Walk Across Corpora (`frogner_walk.md`)
+## 5. Experiment 4 — Geodesic SLERP Walk Across Corpora
 
 **Command:**
 ```bash
 python3 lab/neon_lab.py walk "Frogner Park granite stone" "dual polytope universal barrier" --steps 6 --narrate
 ```
 
-### Observed Spherical Geodesic on $S^{383}$ ([`frogner_walk.md`](frogner_walk.md#L1-L17))
+### Observed Spherical Geodesic on $S^{383}$
 ```text
 GEODESIC SLERP WALK ON S^383 (6 steps)
   Start : Frogner Park granite stone
@@ -155,7 +155,7 @@ GEODESIC SLERP WALK ON S^383 (6 steps)
   t=1.00  [posgeom] Page 32  — signed triangulation of polytope A   (cos=0.7262, id=362)
 ```
 
-### Gemini 4 Neon's Full Geodesic Analysis ([`frogner_walk.md`](frogner_walk.md#L20-L87), `50.97s | thoughts=3,205 | output=2,315`)
+### Gemini 4 Neon's Full Geodesic Analysis (`50.97s | thoughts=3,205 | output=2,315`)
 
 Neon's full narration revealed three remarkable structural signatures along the $61.8^\circ$ great-circle arc:
 
@@ -178,9 +178,9 @@ Neon's full narration revealed three remarkable structural signatures along the 
 
 ---
 
-## 6. Experiment 5 — Centered & All-But-The-Top (`ABTT-1`) Bridge, PC1/PC2 & Hubness Audit (`abtt_audit.md`)
+## 6. Experiment 5 — Centered & All-But-The-Top (`ABTT-1`) Bridge, PC1/PC2 & Hubness Audit
 
-Acting directly on Gemini 4 Neon's two follow-up proposals in Section 4, we built `python3 lab/neon_lab.py abtt` and ran it live across all `1,272` chunks ([`abtt_audit.md`](abtt_audit.md)). Every single prediction Neon made was put to the test—and the numbers were decisive:
+Acting directly on Gemini 4 Neon's two follow-up proposals in Section 4, we built `python3 lab/neon_lab.py abtt` and ran it live across all `1,272` chunks. Every single prediction Neon made was put to the test—and the numbers were decisive:
 
 ### A. Decoding the Top Two Principal Axes (`PC1` & `PC2`)
 * **`PC1` (`11.66%` variance) = Pure Algebraic Positive Geometry (`+`) vs. Neural / AI Architecture (`-`):**

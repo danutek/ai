@@ -15,11 +15,27 @@ venv/
 *.blend2
 blender/Untitled.blend
 
-# Intermediate book build artifacts (final PDF & assets are tracked)
+# Intermediate book build artifacts, personal publishing packets & rasterized PNG copies
 book/build/
+book/pub/
+book/ump_*
+book/build_book.py
+book/build_print_edition.py
+book/build_ump_packet.py
+book/header.tex
+book/header_print.tex
+book/assets/*.png
 
-# Local scratch scripts, raw draft inbox & private guest lecture materials
+# Raw lab terminal logs (synthesized in lab/neon_experiments.md)
+lab/Output_1.md
+lab/frogner_walk.md
+lab/topology_out.md
+lab/compare_polytopes.md
+lab/abtt_audit.md
+
+# Local scratch scripts, working notes, reference PDFs & private guest lecture materials
 a.sh
 b.sh
 docs/inbox/
+notes/
 AA/
