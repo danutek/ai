@@ -35,4 +35,5 @@ Ultimately, this edition exists **for the reason of the trace**: to commit an un
 
 ---
 
+
 [Back to README](../README.md) · [Next: Prologue — The Axis of the Invariant (Frogner Park) →](frogner_park.md)
