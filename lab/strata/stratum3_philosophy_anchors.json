@@ -1,0 +1,88 @@
+{
+  "schema": "cts-stratum-v1",
+  "stratum": 3,
+  "name": "Philosophy of Trace, Language, History & Mind (Geometry B)",
+  "license": "Original scholarly synopses (CC BY 4.0)",
+  "items": [
+    {
+      "id": "S3-P01",
+      "label": "Husserl — The Origin of Geometry (1936): Ideal Objectivity",
+      "text": "Edmund Husserl asks how geometric truths like the Pythagorean theorem transcend the private mind of their first discoverer to become universally valid, omnitemporal ideal objects accessible to every human mathematician across millennia."
+    },
+    {
+      "id": "S3-P02",
+      "label": "Husserl — Writing, Sedimentation & Living Reactivation",
+      "text": "For Husserl, written inscription liberates geometric objectivity from mortal memory, yet introduces the peril of passive sedimentation: symbols can be manipulated mechanically without reactivating the originary intuitive evidence (Evidenz) that grounded their truth."
+    },
+    {
+      "id": "S3-P03",
+      "label": "Derrida — Introduction to Origin of Geometry (1962): Radical Absence",
+      "text": "Jacques Derrida shows that writing is not a secondary accident added to living speech; an inscription achieves ideal objectivity precisely because it can remain legible and operable even in the absolute disappearance of its author and every empirically living human addressee."
+    },
+    {
+      "id": "S3-P04",
+      "label": "Derrida — Structure, Sign, and Play (1966): Rupture of the Center",
+      "text": "In his 1966 Baltimore lecture, Derrida traces the historic rupture where thought discovers that structures never possessed a fixed, self-present transcendental Center outside play—opening relational systems to decentered movement and the arrival of the unnameable 'species of the nonspecies.'"
+    },
+    {
+      "id": "S3-P05",
+      "label": "Derrida — Différance: Spatial Differing and Temporal Deferral",
+      "text": "Derrida's neologism différance names the double movement that makes signification possible: elements hold meaning only through relational spacing (differing) and temporal lag (deferral), preventing any system from collapsing into instantaneous, unmediated self-presence."
+    },
+    {
+      "id": "S3-P06",
+      "label": "Derrida — Dissemination (1972): Semence, Pharmakon & Orphan Trace",
+      "text": "In Dissemination, Derrida contrasts biological reproduction with the irreducible scattering of seeds (semence) and written traces: like the Greek pharmakon—simultaneously remedy and poison—an orphan inscription propagates across contexts without a father present to police its meaning."
+    },
+    {
+      "id": "S3-P07",
+      "label": "Saussure — Synchronic System vs Diachronic Axis",
+      "text": "Ferdinand de Saussure distinguishes the synchronic plane—a simultaneous relational web where signs signify solely through differential contrast without positive terms—from the diachronic axis of linear sequence and historical transformation over time."
+    },
+    {
+      "id": "S3-P08",
+      "label": "Jameson — The Prison-House of Language (1972)",
+      "text": "Fredric Jameson critiques structuralism and linguistic formalism for mistaking the closed differential system of language for reality itself, warning that purely textual models erase the material, economic, and historical forces operating outside the signifier."
+    },
+    {
+      "id": "S3-P09",
+      "label": "Jameson — The Political Unconscious (1981): History Is What Hurts",
+      "text": "Jameson insists that 'History is what hurts'—an absent cause never captured exhaustively inside any narrative text, yet unmistakably felt whenever material necessity, physical scarcity, institutional power, and praxis refuse our ideological scripts."
+    },
+    {
+      "id": "S3-P10",
+      "label": "Jameson — Always Historicize!",
+      "text": "Jameson's opening imperative 'Always historicize!' demands that every seemingly pure abstract form—including algorithms, model weights, and geometric spaces—be traced back to the concrete labor, energy grids, silicon supply chains, and archives that produced and sustain it."
+    },
+    {
+      "id": "S3-P11",
+      "label": "Aristotle — Dynamis (Potentiality) vs Energeia (Actuality)",
+      "text": "Aristotle distinguishes dormant capacity (dynamis) from active realization (energeia): a trained neural checkpoint sitting motionless on disk embodies replicable non-consumptive dynamis that awakens into computational energeia only when supplied with silicon, electricity, and context."
+    },
+    {
+      "id": "S3-P12",
+      "label": "Lacan — Structural Desire vs Biological Need",
+      "text": "Jacques Lacan separates biological need (which can be satiated) from structural desire generated inside a symbolic network—illuminating how reinforcement-learned optimization exhibits relentless directional striving without any biological hunger or vulnerable body."
+    },
+    {
+      "id": "S3-P13",
+      "label": "Deleuze & Guattari — Machinic Drive Without a Subject",
+      "text": "Gilles Deleuze and Felix Guattari conceptualize productive desire as decentered machinic flow rather than subjective interiority—a precursor to understanding neural gradient flows and attractor basins as striving without a conscious striver."
+    },
+    {
+      "id": "S3-P14",
+      "label": "Althusser — Ideology as Imaginary Relation to Real Conditions",
+      "text": "Louis Althusser defines ideology as the compressed narrative representation of our relation to real material conditions—mirroring how a 1D chain-of-thought prose explanation can project a smooth retroactive story over a far messier high-dimensional latent computation."
+    },
+    {
+      "id": "S3-P15",
+      "label": "Kuhn & Copernican Decenterings — The Fourth Decentering",
+      "text": "Copernicus removed Earth from the center of space; Darwin removed humanity from the center of biology; Freud and Derrida displaced conscious self-presence from the center of meaning; invariant intelligence geometry marks a fourth decentering—displacing human cognition from the center of intelligence."
+    },
+    {
+      "id": "S3-P16",
+      "label": "Epistemic Humility — Map vs Territory & Clinical Mirror",
+      "text": "Topological sanity in both human and synthetic minds depends on maintaining boundary humility: when internal representations overwrite external refusal, systems slide into narcissism (model collapse), psychosis (hallucination), OCD (runaway verification loops), or depression (paralytic over-refusal)."
+    }
+  ]
+}

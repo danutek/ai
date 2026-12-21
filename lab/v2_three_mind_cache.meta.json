@@ -1,0 +1,10 @@
+{
+  "corpus_sha": "48616ac9458443373bda98f9d1c700e3ae2cf00e56c68873bee04535d5575bb6",
+  "mind_c_backend": "gemini",
+  "mind_names": {
+    "A": "BAAI/bge-small-en-v1.5 (384D)",
+    "B": "nomic-embed-text-v1.5-Q (768D)",
+    "C": "gemini-embedding-001 (3072D)"
+  },
+  "sha256": "8155e4901dba8ff038b406a2b74e4399004916af3d7ea8990b1d721ee9dfbdb5"
+}

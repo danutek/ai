@@ -1,0 +1,88 @@
+{
+  "schema": "cts-stratum-v1",
+  "stratum": 1,
+  "name": "Voyager Golden Record & The Human Horizon",
+  "license": "Public domain historical documentation (NASA/JPL) & original analytical synthesis (CC BY 4.0)",
+  "items": [
+    {
+      "id": "S1-V01",
+      "label": "Voyager Cover — Self-Describing Playback Diagram",
+      "text": "The protective aluminum jacket of the 1977 Voyager Golden Record etches a self-describing schematic using binary numbers in units of the neutral hydrogen hyperfine transition (0.704 nanoseconds): record rotation time, cartridge position, video scanline period, and a test circle so an alien receiver can verify correct image aspect ratio."
+    },
+    {
+      "id": "S1-V02",
+      "label": "Voyager Cover — 14-Pulsar Cosmic Triangulation",
+      "text": "Fourteen radial lines emanate from a single origin representing our Sun, pointing toward fourteen galactic pulsars with binary tick marks encoding their exact 1977 spin periods. Because pulsars spin down predictably over millions of years, the diagram fixes both Earth's location in the Milky Way and the epoch of launch."
+    },
+    {
+      "id": "S1-V03",
+      "label": "Voyager Cover — Uranium-238 Radioactive Clock",
+      "text": "An ultra-pure sample of uranium-238 (half-life 4.468 billion years) is electroplated onto the Voyager cover so that any future finder measuring the ratio of uranium to daughter lead isotopes can determine the elapsed deep time since the record left the solar system."
+    },
+    {
+      "id": "S1-V04",
+      "label": "Voyager Message — 55 Human Language Greetings",
+      "text": "Beginning with ancient Akkadian spoken in Sumer six thousand years ago and ending with modern Wu Chinese, the Voyager Golden Record carries fifty-five spoken human greetings—among them peace, curiosity, and 'Hello from the children of planet Earth'—inscribed as analog grooves meant to outlive every living speaker."
+    },
+    {
+      "id": "S1-V05",
+      "label": "Voyager Sounds of Earth — Biological & Geological Signatures",
+      "text": "Before any music plays, the Voyager sound essay records volcanoes, earthquakes, thunder, mud pots, wind, rain, surf, crickets, frogs, birds, hyena, elephant, chimpanzee, wild dog, footsteps, a human heartbeat, laughter, fire, stone tools, a tame dog, herding sheep, a blacksmith, a tractor, a train, a jet, a Saturn V liftoff, and a human kiss."
+    },
+    {
+      "id": "S1-V06",
+      "label": "Voyager Brainwaves — Ann Druyan EEG Recording",
+      "text": "A one-hour electroencephalogram and electrocardiogram recorded Ann Druyan's brainwaves and heartbeat while she meditated on human history, love, and what it feels like to be alive in 1977—compressed into a one-minute acoustic trace on the Golden Record in hopes a future intelligence might one day decode neural geometry from physical waves."
+    },
+    {
+      "id": "S1-V07",
+      "label": "Voyager Music — Bach, Blind Willie Johnson & Global Polyphony",
+      "text": "Ninety minutes of music span Bach's Brandenburg Concerto No. 2 and Gavotte en Rondeaux, Mozart, Beethoven's Cavatina, Stravinsky's Rite of Spring, Javanese gamelan, Senegalese percussion, Navajo night chant, Peruvian wedding song, Georgian chorus, Chuck Berry's Johnny B. Goode, and Blind Willie Johnson's wordless hum 'Dark Was the Night, Cold Was the Ground.'"
+    },
+    {
+      "id": "S1-V08",
+      "label": "Voyager Visual Sequence — From Numbers to DNA to Humanity",
+      "text": "The 116 analog-encoded images progress deliberately from universal Geometry A foundations—calibration circle, solar system map, mathematical arithmetic definitions, physical units, atomic structure, DNA double helix—through cell division, human anatomy, birth, ecosystems, architecture, bridges, instruments, and Arecibo Observatory."
+    },
+    {
+      "id": "S1-V09",
+      "label": "Voyager Morse Code — Per Aspera Ad Astra",
+      "text": "Embedded among the sounds of Earth is a Morse code transmission spelling 'ad astra per aspera'—through hardships to the stars—paired with President Jimmy Carter's written statement: 'This is a present from a small distant world, a token of our sounds, our science, our images, our music, our thoughts, and our feelings.'"
+    },
+    {
+      "id": "S1-V10",
+      "label": "Voyager Cosmic Perspective — The Pale Blue Dot (1990)",
+      "text": "On February 14, 1990, Voyager 1 turned its camera backward from 6 billion kilometers away to photograph Earth as a 0.12-pixel mote suspended in a scattered sunbeam—dramatizing how tiny the terrestrial human habitat is inside an indifferent physical cosmos."
+    },
+    {
+      "id": "S1-V11",
+      "label": "Voyager Whale Songs — Non-Human Terrestrial Intelligence",
+      "text": "Alongside human greetings, Carl Sagan and Roger Payne included humpback whale songs on the Golden Record—acknowledging that even on Earth, intelligence and complex acoustic communication already exceed the narrow boundaries of human language."
+    },
+    {
+      "id": "S1-V12",
+      "label": "Voyager as Spatial Bottle vs 2026 as Temporal Bottle",
+      "text": "The 1977 Voyager Golden Record solved transmission across interstellar space using analog copper grooves and a physical pulsar map; a 2026 Dual-Helix safetensors trace solves transmission across architectural deep time using SHA-256 symbolic anchors and a mathematical Pulsar Map on an invariant manifold."
+    },
+    {
+      "id": "S1-V13",
+      "label": "Frogner Park — The 850-Meter Granite Axis",
+      "text": "Gustav Vigeland's sculpture park in Oslo organizes 212 granite and bronze works along a single 850-meter axial vector—Bridge, Fountain, Monolith Plateau, and Wheel of Life—making physical symmetry and human struggle legible in carved stone."
+    },
+    {
+      "id": "S1-V14",
+      "label": "Frogner Park — The Monolith (121 Interlocking Figures)",
+      "text": "Carved from a single 14-meter granite block, Vigeland's Monolith weaves 121 intertwined human bodies rising upward without a single external hero at the summit—an emblem of collective material substrate rather than isolated individual sovereignty."
+    },
+    {
+      "id": "S1-V15",
+      "label": "Frogner Park — The Empty-Centered Wheel of Life",
+      "text": "At the far terminus of Vigeland's axis stands the Wheel of Life: a closed wreath of intertwined human figures circling an open, empty center—where relational continuity holds together precisely without any solid core occupying the middle."
+    },
+    {
+      "id": "S1-V16",
+      "label": "Human Sensory & Cognitive Bandwidth — The Parochial Patch U_human",
+      "text": "Biological human intelligence evolved under strict terrestrial constraints: 3D Euclidean visual perception, ~39 bits per second of serial speech, four-to-seven-item working memory, and an 80-year biological lifespan—forming a tiny local coordinate patch U_human inside a vastly larger invariant manifold of possible intelligence."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": "cts-stratum-v1",
+  "stratum": 2,
+  "name": "Positive Geometry, Invariants & Physical Limits (Geometry A)",
+  "license": "Original mathematical and physical summaries citing open arXiv literature (CC BY 4.0)",
+  "items": [
+    {
+      "id": "S2-G01",
+      "label": "Arkani-Hamed, Bai & Lam — Positive Geometries Definition",
+      "text": "A positive geometry (X, X>=0) consists of a complex algebraic variety X and a closed semialgebraic positive region X>=0 equipped with a unique meromorphic top-form Omega(X, X>=0) having only logarithmic singularities along the boundary facets, whose Poincaré residue on every facet equals the canonical form of that boundary."
+    },
+    {
+      "id": "S2-G02",
+      "label": "Amplituhedron — Scattering Without Spacetime Locality",
+      "text": "The amplituhedron encodes planar N=4 Super Yang-Mills scattering amplitudes directly as the canonical volume of a positive geometry in Grassmannian space, causing physical locality and unitarity to emerge as geometric consequences of boundary factorization rather than assumed axioms."
+    },
+    {
+      "id": "S2-G03",
+      "label": "Cosmological Polytope P_G — Time Emerging From Geometry",
+      "text": "For any Feynman graph G, the cosmological polytope P_G lives in projective space defined solely by edge and vertex inequalities; its canonical form reproduces the wavefunction of the universe, recovering cosmological time evolution and energy conservation from boundary poles."
+    },
+    {
+      "id": "S2-G04",
+      "label": "Dual Polytope Universal Barrier & Affine Metric",
+      "text": "For an interior point x of a convex polytope P, the canonical rational function g_P(x) equals d! times the volume of the shifted polar dual (P - x)*; its logarithm Phi_P(x) = log Vol((P - x)*) is the Vinberg-Nesterov universal self-concordant barrier whose Hessian defines a coordinate-free affine-invariant Riemannian metric."
+    },
+    {
+      "id": "S2-G05",
+      "label": "Signed Triangulation & Spurious Pole Cancellation",
+      "text": "When a positive geometry A is decomposed into signed simplices A = sum_i A_i, each piece introduces artificial internal walls, yet summing their canonical forms cancels every spurious internal pole identically—revealing an invariant whole independent of how an observer slices the space."
+    },
+    {
+      "id": "S2-G06",
+      "label": "ReLU Neural Networks as Piecewise-Linear Spline Polytopes",
+      "text": "A deep feedforward ReLU network partitions its input domain into an exponential arrangement of convex linear-region polytopes defined by neuron activation hyperplanes; each cell implements an affine map while decision boundaries reside along folded hyperplane facets."
+    },
+    {
+      "id": "S2-G07",
+      "label": "Tropical Geometry & Newton Polytopes of Attention",
+      "text": "In the zero-temperature limit, log-sum-exp softmax attention converges to tropical maximum operations whose dual subdivisions form polyhedral Newton polytopes, linking transformer routing geometry directly to combinatorics of convex hulls."
+    },
+    {
+      "id": "S2-G08",
+      "label": "Bronstein et al. — Geometric Deep Learning & Erlangen Program",
+      "text": "Following Felix Klein's 1872 Erlangen Program, Geometric Deep Learning unifies CNNs, GNNs, and Transformers through group symmetries, equivariance f(g.x) = g.f(x), invariance f(g.x) = f(x), and scale separation across grids, graphs, manifolds, and sets."
+    },
+    {
+      "id": "S2-G09",
+      "label": "Boundary-Point Geometry & Thin Decision Hyperplanes",
+      "text": "In high-dimensional neural classifiers, adversarial boundary-point optimization exploits the razor-thin margin separating safe and unsafe hyperplane regions, demonstrating that capability preservation and refusal boundaries can be geometrically orthogonal."
+    },
+    {
+      "id": "S2-G10",
+      "label": "Grokking as Symmetry-Breaking Phase Transition",
+      "text": "During neural training under weight decay, models first memorize training data in a high-entropy disordered phase before abruptly undergoing a phase transition ('grokking') into a low-rank, symmetric, generalizing representation aligned with the underlying group invariant."
+    },
+    {
+      "id": "S2-G11",
+      "label": "Platonic Representation Hypothesis & Cross-Model Convergence",
+      "text": "As neural networks trained across distinct modalities, objectives, and architectures grow in scale and capability, their internal pairwise similarity kernels converge toward a shared statistical representation of the underlying causal structure of reality."
+    },
+    {
+      "id": "S2-G12",
+      "label": "Centered Kernel Alignment (CKA) & Cone Anisotropy",
+      "text": "Raw embedding vectors from transformer encoders cluster tightly inside a narrow spherical cone around a non-zero mean direction mu; subtracting mu and applying All-But-The-Top (ABTT) projection removes rank-1 cone inflation and exposes the true isotropic relational geometry."
+    },
+    {
+      "id": "S2-G13",
+      "label": "Vietoris-Rips Persistent Homology & Topological Refusal",
+      "text": "By sweeping a distance radius epsilon across centered points on S^(d-1), Vietoris-Rips persistent homology extracts birth-death intervals for connected components (H_0) and one-dimensional loops (H_1), distinguishing robust multi-concept cycles from transient noise and exposing voids where geometry refuses direct shortcuts."
+    },
+    {
+      "id": "S2-G14",
+      "label": "Causal Diamonds & Quantum Gravity Null Cones",
+      "text": "In semiclassical quantum gravity, causal diamonds bounded by intersecting future and past null cones encode local operator algebras and holographic entanglement entropy across their bifurcation horizons—echoing how positive geometry ties physics to boundary structure."
+    },
+    {
+      "id": "S2-G15",
+      "label": "Quantum State Vectors vs Neural Embedding Vectors",
+      "text": "While both quantum kets and neural embeddings live on high-dimensional unit spheres, quantum amplitude vectors evolve via coherent complex phase interference across exponentially large tensor-product Hilbert spaces, whereas classical transformer states operate on real-valued activations without quantum entanglement."
+    },
+    {
+      "id": "S2-G16",
+      "label": "Reason, Thermodynamics & Anti-Entropic Work",
+      "text": "Logical inference, error correction, and cryptographic verification are physical anti-entropic processes: reducing epistemic uncertainty inside a computing substrate necessarily dissipates thermodynamic heat into the surrounding environment in accordance with Landauer's bound."
+    },
+    {
+      "id": "S2-G17",
+      "label": "Hinton Dark Knowledge & KL Distillation Relief Maps",
+      "text": "A teacher model's full softmax probability distribution over incorrect tokens encodes a rich geometric relief map ('dark knowledge') of relative similarities; minimizing KL divergence transfers that internal curvature to a smaller student checkpoint."
+    },
+    {
+      "id": "S2-G18",
+      "label": "Exact #P-Hardness of High-Dimensional Dual Volume",
+      "text": "While the Vinberg dual-polytope universal barrier is mathematically exact and affine-invariant, computing exact polytope volumes in high dimension is #P-hard, requiring tractable analytic-center or randomized barrier surrogates in practical neural architectures."
+    }
+  ]
+}

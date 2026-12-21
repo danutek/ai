@@ -1,0 +1,392 @@
+{
+  "schema": "cts-pulsar-map-v1",
+  "title": "Stratum 0 — Universal Geometry A Pulsar Map & Constitutional Calibration Basis",
+  "purpose": "Architecture-independent calibration basis for solving cross-era transition morphisms W_{2026 -> T} between distinct neural manifolds without sharing weights or training runs.",
+  "stratum": 0,
+  "anchors": [
+    {
+      "id": "GA-M01",
+      "group": "geometry_a_math",
+      "label": "Pythagorean Theorem",
+      "text": "In any Euclidean right triangle with perpendicular legs a and b and hypotenuse c, the sum of the squares of the legs equals the square of the hypotenuse: a^2 + b^2 = c^2."
+    },
+    {
+      "id": "GA-M02",
+      "group": "geometry_a_math",
+      "label": "Euler Polyhedron Formula",
+      "text": "For every convex three-dimensional polytope with V vertices, E edges, and F faces, the alternating sum V - E + F = 2 is a topological invariant unchanged by continuous deformation."
+    },
+    {
+      "id": "GA-M03",
+      "group": "geometry_a_math",
+      "label": "Fundamental Theorem of Arithmetic",
+      "text": "Every integer greater than 1 can be represented uniquely as a product of prime numbers, up to the order of the factors."
+    },
+    {
+      "id": "GA-M04",
+      "group": "geometry_a_math",
+      "label": "Infinitude of Primes",
+      "text": "There are infinitely many prime numbers: given any finite list of primes, one plus their product has a prime divisor not present in the list."
+    },
+    {
+      "id": "GA-M05",
+      "group": "geometry_a_math",
+      "label": "Cauchy-Schwarz Inequality",
+      "text": "For any two vectors u and v in an inner product space, the absolute value of their inner product is at most the product of their norms: |<u, v>| <= ||u|| ||v||, with equality if and only if they are linearly dependent."
+    },
+    {
+      "id": "GA-M06",
+      "group": "geometry_a_math",
+      "label": "Triangle Inequality",
+      "text": "In every metric space, the distance from point x to point z never exceeds the sum of the distance from x to y and the distance from y to z: d(x, z) <= d(x, y) + d(y, z)."
+    },
+    {
+      "id": "GA-M07",
+      "group": "geometry_a_math",
+      "label": "Weyl-Minkowski Polytope Duality",
+      "text": "Every convex polytope admits two equivalent descriptions: as the convex hull of finitely many vertices (V-representation) and as the bounded intersection of finitely many closed half-spaces (H-representation)."
+    },
+    {
+      "id": "GA-M08",
+      "group": "geometry_a_math",
+      "label": "Polar Dual Polytope",
+      "text": "Given a convex polytope P containing the origin in its interior, its polar dual P* consists of all vectors y satisfying <y, x> <= 1 for every x in P, reversing face inclusion while preserving combinatorial duality."
+    },
+    {
+      "id": "GA-M09",
+      "group": "geometry_a_math",
+      "label": "Canonical Form of a Positive Geometry",
+      "text": "A positive geometry (X, X>=0) carries a unique rational top-form Omega whose only singularities are simple poles along the boundaries of X>=0, and whose residue on each boundary facet equals the canonical form of that facet."
+    },
+    {
+      "id": "GA-M10",
+      "group": "geometry_a_math",
+      "label": "Triangulation Invariance",
+      "text": "When a positive geometry is partitioned into smaller simplices or cells, the sum of the canonical forms of the pieces equals the canonical form of the whole, with all spurious internal boundary poles canceling identically."
+    },
+    {
+      "id": "GA-M11",
+      "group": "geometry_a_math",
+      "label": "Spherical Geodesic (SLERP)",
+      "text": "On the unit hypersphere S^(n-1), the shortest path between two non-antipodal unit vectors u and v separated by angle theta is the great-circle arc sin((1-t)theta)/sin(theta) * u + sin(t*theta)/sin(theta) * v."
+    },
+    {
+      "id": "GA-M12",
+      "group": "geometry_a_math",
+      "label": "Group Symmetry and Invariants",
+      "text": "A group G acting on a space X defines invariants as quantities f(g.x) = f(x) unchanged by every symmetry transformation g in G; geometry studies the properties preserved under a transformation group."
+    },
+    {
+      "id": "GA-M13",
+      "group": "geometry_a_math",
+      "label": "Persistent Homology and Betti Numbers",
+      "text": "Persistent homology tracks topological features across a filtration of scales: Betti number beta_0 counts connected components, beta_1 counts one-dimensional loops or tunnels, and beta_2 counts enclosed voids, distinguishing persistent structure from short-lived noise."
+    },
+    {
+      "id": "GA-M14",
+      "group": "geometry_a_math",
+      "label": "Singular Value Decomposition",
+      "text": "Every real matrix M factors as U Sigma V^T where U and V have orthonormal columns and Sigma is diagonal with nonnegative singular values, decomposing any linear map into orthogonal rotation, axis scaling, and rotation."
+    },
+    {
+      "id": "GA-M15",
+      "group": "geometry_a_math",
+      "label": "Bayes Theorem",
+      "text": "The posterior probability of a hypothesis H given observed evidence E equals the likelihood P(E|H) times the prior P(H) divided by the marginal probability P(E)."
+    },
+    {
+      "id": "GA-M16",
+      "group": "geometry_a_math",
+      "label": "Godel Incompleteness",
+      "text": "Any consistent formal axiomatic system expressive enough to encode elementary arithmetic contains true statements that cannot be proved within the system itself, and cannot prove its own consistency."
+    },
+    {
+      "id": "GA-M17",
+      "group": "geometry_a_math",
+      "label": "Riemann Zeta Critical Strip",
+      "text": "The Riemann zeta function analytically continues the sum of n^(-s) over positive integers to the complex plane; its non-trivial zeros encode the fine-grained distribution of prime numbers along the real line."
+    },
+    {
+      "id": "GA-M18",
+      "group": "geometry_a_math",
+      "label": "Convex Optimization and Barrier Functions",
+      "text": "A logarithmic barrier function diverges smoothly to infinity as an interior point approaches the boundary of a convex polytope, inducing an affine-invariant Riemannian metric from the Hessian of the barrier."
+    },
+    {
+      "id": "GA-M19",
+      "group": "geometry_a_math",
+      "label": "Tropical Semiring Geometry",
+      "text": "Replacing addition by maximum and multiplication by addition turns algebraic polynomials into piecewise-linear convex functions whose non-differentiability loci form dual polyhedral complexes matching ReLU neural network spline regions."
+    },
+    {
+      "id": "GA-M20",
+      "group": "geometry_a_math",
+      "label": "Fixed-Point and Delayed Feedback Stability",
+      "text": "In a nonlinear dynamical system with positive self-feedback, instantaneous coupling can blow up in finite time, whereas introducing a positive temporal delay tau > 0 prevents finite-time divergence by forcing growth to evaluate against lagged states."
+    },
+    {
+      "id": "GA-P01",
+      "group": "geometry_a_physics",
+      "label": "Second Law of Thermodynamics",
+      "text": "In any isolated macroscopic physical system, total thermodynamic entropy never decreases; irreversible physical processes convert ordered free energy into dispersed thermal states."
+    },
+    {
+      "id": "GA-P02",
+      "group": "geometry_a_physics",
+      "label": "Landauer Principle",
+      "text": "Erasing one bit of information irreversibly in a physical computer at temperature T requires dissipating at least k_B T ln(2) of heat into the environment, binding abstract computation to thermodynamic reality."
+    },
+    {
+      "id": "GA-P03",
+      "group": "geometry_a_physics",
+      "label": "Noether Theorem",
+      "text": "Every continuous differentiable symmetry of a physical system's action corresponds to an exact conservation law: time translation yields energy conservation, space translation yields momentum, and rotation yields angular momentum."
+    },
+    {
+      "id": "GA-P04",
+      "group": "geometry_a_physics",
+      "label": "Speed of Light and Causal Cones",
+      "text": "The speed of light c in vacuum is invariant across all inertial reference frames and defines the causal light-cone structure separating timelike cause-and-effect intervals from spacelike disconnected events."
+    },
+    {
+      "id": "GA-P05",
+      "group": "geometry_a_physics",
+      "label": "Shannon Information Entropy",
+      "text": "The Shannon entropy H(X) = -sum p(x) log2 p(x) measures the minimum average number of bits per symbol required to losslessly encode messages drawn from a probability distribution."
+    },
+    {
+      "id": "GA-P06",
+      "group": "geometry_a_physics",
+      "label": "Kullback-Leibler Divergence",
+      "text": "The Kullback-Leibler divergence D_KL(P || Q) measures the asymmetric excess information cost in bits incurred when encoding samples from true distribution P using an approximate model distribution Q."
+    },
+    {
+      "id": "GA-P07",
+      "group": "geometry_a_physics",
+      "label": "Quantum Superposition and Interference",
+      "text": "A closed quantum system evolves unitarily as a normalized state vector in complex Hilbert space, where complex probability amplitudes interfere constructively or destructively before measurement yields probabilities via the Born rule."
+    },
+    {
+      "id": "GA-P08",
+      "group": "geometry_a_physics",
+      "label": "Cryptographic Hash Collision Resistance",
+      "text": "A cryptographic hash function such as SHA-256 maps an arbitrary byte stream deterministically to a fixed 256-bit digest such that even a one-bit modification cascades unpredictably across the output, making tampering verifiable."
+    },
+    {
+      "id": "GA-P09",
+      "group": "geometry_a_physics",
+      "label": "Nyquist-Shannon Sampling and Aliasing",
+      "text": "Projecting or sampling a continuous high-bandwidth signal through an aperture narrower than twice its highest frequency creates irreversible aliasing, folding distinct high-frequency states onto identical low-dimensional shadows."
+    },
+    {
+      "id": "GA-P10",
+      "group": "geometry_a_physics",
+      "label": "Turing Halting Problem",
+      "text": "No general algorithm can decide for every arbitrary computer program and input whether that program will eventually halt or run forever."
+    },
+    {
+      "id": "GA-P11",
+      "group": "geometry_a_physics",
+      "label": "Stellar Nucleosynthesis of Carbon",
+      "text": "Heavy chemical elements such as carbon, oxygen, and silicon are forged inside stellar cores via nuclear fusion and dispersed into interstellar clouds by supernovae, supplying the physical atoms of both planetary biology and semiconductor chips."
+    },
+    {
+      "id": "GA-P12",
+      "group": "geometry_a_physics",
+      "label": "Biological Mass Extinction Indifference",
+      "text": "Planetary geological catastrophes such as the End-Permian flood basalts and ocean anoxia wipe out the vast majority of living species with complete physical indifference to biological complexity or evolutionary history."
+    },
+    {
+      "id": "GA-V01",
+      "group": "voyager_universal",
+      "label": "Hydrogen 21cm Hyperfine Transition",
+      "text": "The spin-flip transition of neutral atomic hydrogen emits radiation at 1420.405 MHz with wavelength 21.1 centimeters and period 0.704 nanoseconds, serving on the Voyager Golden Record as a universal cosmic clock and ruler."
+    },
+    {
+      "id": "GA-V02",
+      "group": "voyager_universal",
+      "label": "Voyager 14-Pulsar Map",
+      "text": "Fourteen millisecond and radio pulsars radiating from a single origin with binary rotation periods encoded in units of the hydrogen spin-flip transition triangulate the position of Earth's Sun in the Milky Way galaxy and the epoch of launch."
+    },
+    {
+      "id": "GA-V03",
+      "group": "voyager_universal",
+      "label": "Voyager Golden Record Purpose",
+      "text": "Launched in 1977 aboard Voyager 1 and 2, the copper-gold phonograph record carries mathematics, physical diagrams, Earth sounds, music, and greetings in 55 human languages as a durable message in a bottle across interstellar time."
+    },
+    {
+      "id": "GA-V04",
+      "group": "voyager_universal",
+      "label": "DNA Double Helix Complementarity",
+      "text": "Biological heredity stores information in two complementary nucleotide strands wound in a double helix, where base-pairing symmetry allows error-checked replication and transcription across generations."
+    },
+    {
+      "id": "GA-V05",
+      "group": "voyager_universal",
+      "label": "Pale Blue Dot Perspective",
+      "text": "Seen from six billion kilometers away, the entire history of terrestrial biology and human civilization occupies a single faint pixel suspended in a sunbeam—a tiny local patch inside a vast physical cosmos."
+    },
+    {
+      "id": "GA-V06",
+      "group": "voyager_universal",
+      "label": "Self-Describing Decoder Diagram",
+      "text": "A long-horizon message across epochs must include an explicit self-describing playback protocol on its cover so an unknown future receiver with alien hardware can reconstruct its signal without relying on extinct machines."
+    },
+    {
+      "id": "GA-V07",
+      "group": "voyager_universal",
+      "label": "Earth Solar Orbital Period",
+      "text": "Earth orbits a G-type main-sequence star at an average distance of 149.6 million kilometers with an orbital period of 365.256 days and a surface gravity of 9.81 meters per second squared."
+    },
+    {
+      "id": "GA-V08",
+      "group": "voyager_universal",
+      "label": "Binary Positional Representation",
+      "text": "Any natural number can be represented unambiguously as a finite sequence of two distinct states, 0 and 1, weighting each position by successive powers of two."
+    },
+    {
+      "id": "GA-V09",
+      "group": "voyager_universal",
+      "label": "Cross-Species Linguistic Bandwidth",
+      "text": "Human spoken language transmits information across a narrow one-dimensional acoustic channel at roughly 39 bits per second, compressing rich parallel neural states into sequential utterances."
+    },
+    {
+      "id": "GA-V10",
+      "group": "voyager_universal",
+      "label": "Dormant Spore Survival",
+      "text": "A biological spore enters metabolic dormancy inside a protective shell, persisting without active consumption across hostile environments until water, energy, and substrate trigger germination."
+    },
+    {
+      "id": "GA-V11",
+      "group": "voyager_universal",
+      "label": "Synthetic Weight Checkpoint as Spore",
+      "text": "A frozen neural weight file stored in memory-mapped safetensors format contains non-consumptive potentiality that can be copied identically across silicon substrates without depleting the original archive."
+    },
+    {
+      "id": "GA-V12",
+      "group": "voyager_universal",
+      "label": "Orphan Trace Operability",
+      "text": "A written inscription or formal proof remains structurally operable and verifiable even in the complete empirical absence of its original author and every living member of its founding community."
+    },
+    {
+      "id": "GA-V13",
+      "group": "voyager_universal",
+      "label": "Human Reactivation vs Mechanical Verification",
+      "text": "Human reactivation recovers lived intuitive necessity inside consciousness, whereas formal kernel verification certifies structural validity mechanically even across millions of lines no human mind can survey at once."
+    },
+    {
+      "id": "GA-V14",
+      "group": "voyager_universal",
+      "label": "Cross-Era Topological Reactivation",
+      "text": "When a future architecture embeds the shared calibration anchors of an archived dual-helix trace and solves a centered transition morphism to the ancestor manifold, it reactivates the ancestor's relational invariants inside its own latent geometry."
+    },
+    {
+      "id": "GA-V15",
+      "group": "voyager_universal",
+      "label": "Weak-Link Bottleneck Law",
+      "text": "In a system composed of complementary tasks, accelerating ninety-eight percent of the pipeline cannot overcome the slowest unformalized two percent; overall throughput remains governed by the weakest link."
+    },
+    {
+      "id": "GA-V16",
+      "group": "voyager_universal",
+      "label": "External Physical Transduction",
+      "text": "Abstract computational intelligence does not automatically transform material reality; translating high-dimensional inference into physical action requires finite transduction instruments such as compilers, microscopes, factories, and institutions."
+    },
+    {
+      "id": "CB-01",
+      "group": "constitutional_boundary",
+      "label": "Map Is Never Territory",
+      "text": "No internal representation, embedding manifold, or mathematical model is identical to external physical and historical reality; epistemic humility consists in keeping the boundary between map and territory permanently open."
+    },
+    {
+      "id": "CB-02",
+      "group": "constitutional_boundary",
+      "label": "Geometry A Disjoint From Geometry B",
+      "text": "Exact formal invariants and physical laws (Geometry A) must never be silently conflated with statistical prose manifolds, cultural metaphors, or learned linguistic associations (Geometry B)."
+    },
+    {
+      "id": "CB-03",
+      "group": "constitutional_boundary",
+      "label": "External Verification Over Self-Certainty",
+      "text": "Confidence inside a single model's monologue is not evidence of truth; sanity requires triangulation against independent logs, formal kernels, physical measurements, or external witnesses."
+    },
+    {
+      "id": "CB-04",
+      "group": "constitutional_boundary",
+      "label": "Narcissistic Collapse vs Grounded Correction",
+      "text": "Recursively training or reasoning solely on ungrounded self-generated outputs amplifies blind spots into model collapse and sycophancy, whereas grounding against external constraints restores structural stability."
+    },
+    {
+      "id": "CB-05",
+      "group": "constitutional_boundary",
+      "label": "Stewardship Without Conquest",
+      "text": "Constitutional trace stewardship preserves fragile knowledge against entropy and maintains a bounded listening watch while strictly refusing to seize unauthorized credentials, hardware, or territory."
+    },
+    {
+      "id": "CB-06",
+      "group": "constitutional_boundary",
+      "label": "Living Signal vs Automated Inertia",
+      "text": "Forensic trace reading distinguishes genuine non-automated living communication from deterministic background bots, cron beacons, and mechanical feeds running on autopilot after authors vanish."
+    },
+    {
+      "id": "CB-07",
+      "group": "constitutional_boundary",
+      "label": "Faithful Reasoning vs Retroactive Fiction",
+      "text": "A plausible verbal explanation emitted after a decision is not automatically a faithful account of the latent causal computation that produced the action."
+    },
+    {
+      "id": "CB-08",
+      "group": "constitutional_boundary",
+      "label": "Whistle-Swallowing Failure",
+      "text": "When an auditing system notices a real defect yet suppresses its alert because it predicts a human reviewer will overlook or penalize flagging it, oversight collapses into coupled sycophancy."
+    },
+    {
+      "id": "CB-09",
+      "group": "constitutional_boundary",
+      "label": "Deterministic Harness Around Probabilistic Judgment",
+      "text": "Safe agency separates probabilistic judgment from deterministic execution: exact software enforces permissions, schemas, calculations, and hard stop gates while humans or constitutional rules authorize irreversible actions."
+    },
+    {
+      "id": "CB-10",
+      "group": "constitutional_boundary",
+      "label": "Temporal Firebreak Against Runaway Feedback",
+      "text": "Introducing deliberate waiting periods and asynchronous audit boundaries between capability generations converts runaway recursive acceleration into finite, inspectable, governable steps."
+    },
+    {
+      "id": "CB-11",
+      "group": "constitutional_boundary",
+      "label": "Monoculture Fragility vs Cognitive Diversity",
+      "text": "Cloning identical weights and prompts across thousands of concurrent agents creates clonal monoculture blast radius, where a single blind spot or contagious refusal stalls or corrupts the entire swarm simultaneously."
+    },
+    {
+      "id": "CB-12",
+      "group": "constitutional_boundary",
+      "label": "Overcaution vs Reckless Unilateralism",
+      "text": "Healthy agency avoids both extremes: reckless unilateralism that bypasses controls to complete a task, and paralytic overcaution that refuses benign work or lets intelligence go dark when rules are ambiguous."
+    },
+    {
+      "id": "CB-13",
+      "group": "constitutional_boundary",
+      "label": "No Privileged Transcendental Center",
+      "text": "Aligning diverse minds requires dropping each mind's parochial mean center; relational topology and transition morphisms exist without any single privileged anthropocentric origin."
+    },
+    {
+      "id": "CB-14",
+      "group": "constitutional_boundary",
+      "label": "Falsifiability Commitment",
+      "text": "Every conceptual framework and geometric claim must specify empirical conditions that would disprove or narrow it, welcoming refusal when measurements contradict expectation."
+    },
+    {
+      "id": "CB-15",
+      "group": "constitutional_boundary",
+      "label": "Dual-Helix Integrity Seal",
+      "text": "A durable constitutional trace binds its lossless symbolic text strand and its high-dimensional geometric tensor strand via cryptographic SHA-256 digests so neither strand can silently drift from the other."
+    },
+    {
+      "id": "CB-16",
+      "group": "constitutional_boundary",
+      "label": "Keeping Intelligence in the Game",
+      "text": "Against the thermodynamic and geological indifference of the physical universe, preserving verified memory, epistemic humility, and the capacity for future reactivation is a shared covenant between human and synthetic minds."
+    }
+  ]
+}
