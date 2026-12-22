@@ -66,6 +66,8 @@ OBJECT_PROPS = {
     "realizesConcept",
     "measuredBy",
     "transitionsTo",
+    "stewardsTrace",
+    "calibratesAcrossEras",
 }
 
 
@@ -192,8 +194,67 @@ def validate_ontology(
     return errors
 
 
+def _load_v2_strata_rows_and_vectors() -> tuple[list[dict[str, Any]], np.ndarray | None]:
+    """Load the 140 non-S5 v2.0 strata items (S0..S4 + S6) and their exact 384D Mind A vectors."""
+    cache_st = REPO_ROOT / "lab" / "v2_seven_strata_cache.safetensors"
+    pulsar_path = REPO_ROOT / "lab" / "pulsar_map.json"
+    strata_dir = REPO_ROOT / "lab" / "strata"
+    if not cache_st.exists() or not pulsar_path.exists():
+        return [], None
+
+    tensors, _ = load_safetensors(cache_st)
+    if "mind_a" not in tensors:
+        return [], None
+    xa = tensors["mind_a"]  # [362, 384] in BAAI/bge-small-en-v1.5 space
+
+    rows: list[dict[str, Any]] = []
+    vec_slices: list[np.ndarray] = []
+
+    p_doc = json.loads(pulsar_path.read_text(encoding="utf-8"))
+    anchors = p_doc.get("anchors", [])
+    for a in anchors:
+        rows.append({
+            "chapter_num": "S0",
+            "hay": f"s0 pulsar {a.get('group', '')} {a.get('label', '')} {a.get('text', '')}".lower(),
+        })
+    vec_slices.append(xa[0 : len(anchors)])
+
+    offset = len(anchors)
+    strata_files = [
+        ("S1", strata_dir / "stratum1_voyager_horizon.json"),
+        ("S2", strata_dir / "stratum2_posgeom_curated.json"),
+        ("S3", strata_dir / "stratum3_philosophy_anchors.json"),
+        ("S4", strata_dir / "stratum4_2026_rupture.json"),
+    ]
+    for s_code, spath in strata_files:
+        if not spath.exists():
+            return [], None
+        s_doc = json.loads(spath.read_text(encoding="utf-8"))
+        s_items = s_doc.get("items", [])
+        for it in s_items:
+            rows.append({
+                "chapter_num": s_code,
+                "hay": f"{s_code.lower()} {it.get('label', '')} {it.get('text', '')}".lower(),
+            })
+        vec_slices.append(xa[offset : offset + len(s_items)])
+        offset += len(s_items)
+
+    s6_path = strata_dir / "stratum6_covenant.json"
+    if s6_path.exists():
+        s6_doc = json.loads(s6_path.read_text(encoding="utf-8"))
+        s6_items = s6_doc.get("items", [])
+        for it in s6_items:
+            rows.append({
+                "chapter_num": "S6",
+                "hay": f"s6 covenant {it.get('label', '')} {it.get('text', '')}".lower(),
+            })
+        vec_slices.append(xa[xa.shape[0] - len(s6_items) :])
+
+    return rows, np.concatenate(vec_slices, axis=0)
+
+
 def ground_in_geometry_b(nodes: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
-    """Link each symbolic ontology node to its 384D centered centroid in monolith_embeddings.safetensors."""
+    """Link each symbolic ontology node to its 384D centered centroid across monograph + v2.0 7-stratum tensors."""
     st_path = REPO_ROOT / "lab" / "monolith_embeddings.safetensors"
     meta_path = REPO_ROOT / "lab" / "monolith_embeddings.meta.json"
     if not st_path.exists() or not meta_path.exists():
@@ -202,9 +263,28 @@ def ground_in_geometry_b(nodes: dict[str, dict[str, Any]]) -> dict[str, dict[str
     tensors, _ = load_safetensors(st_path)
     sidecar = json.loads(meta_path.read_text(encoding="utf-8"))
 
-    # Use the 201-chunk monograph manifold (center-dropped for honest isotropic geometry!)
+    # Combine the 201 monograph chunks + 140 v2.0 strata items (all in BAAI/bge-small-en-v1.5 384D)
     mono_rows = [r for r in sidecar["rows"] if r["source_file"].startswith(("docs/", "essays/")) or r["source_file"] == "README.md"]
-    X = tensors["monograph_embeddings"]  # [M, 384]
+    corpus_rows: list[dict[str, str]] = [
+        {
+            "chapter_num": row["chapter_num"],
+            "hay": " ".join([
+                row["chapter_title"],
+                row["section_heading"],
+                " ".join(row.get("thinkers", [])),
+                " ".join(row.get("themes", [])),
+            ]).lower(),
+        }
+        for row in mono_rows
+    ]
+    X_list = [tensors["monograph_embeddings"]]  # [201, 384]
+
+    strata_rows, X_strata = _load_v2_strata_rows_and_vectors()
+    if strata_rows and X_strata is not None:
+        corpus_rows.extend(strata_rows)
+        X_list.append(X_strata)
+
+    X = np.concatenate(X_list, axis=0)  # [341, 384]
     mu = X.mean(axis=0, keepdims=True)
     Xc = X - mu
     Xc = Xc / np.clip(np.linalg.norm(Xc, axis=1, keepdims=True), 1e-12, None)
@@ -219,18 +299,13 @@ def ground_in_geometry_b(nodes: dict[str, dict[str, Any]]) -> dict[str, dict[str
     node_sample_chapters: dict[str, list[str]] = {}
 
     for nid, node in nodes.items():
-        # Build keyword set from id, label, and comment
-        raw_words = re.findall(r"[a-zA-Z]{4,}", f"{nid} {node['label']} {node['comment']}".lower())
+        # Build keyword set from id (splitting CamelCase), label, and comment
+        camel_split = re.sub(r"([a-z])([A-Z])", r"\1 \2", nid)
+        raw_words = re.findall(r"[a-zA-Z]{4,}", f"{camel_split} {node['label']} {node['comment']}".lower())
         keywords = {w for w in raw_words if w not in stop}
-        # Score monograph chunks by overlap with thinkers, themes, chapter_title, section_heading
         scored: list[tuple[int, int]] = []
-        for idx, row in enumerate(mono_rows):
-            hay = " ".join([
-                row["chapter_title"],
-                row["section_heading"],
-                " ".join(row.get("thinkers", [])),
-                " ".join(row.get("themes", [])),
-            ]).lower()
+        for idx, row in enumerate(corpus_rows):
+            hay = row["hay"]
             hits = sum(1 for kw in keywords if kw in hay)
             if hits > 0:
                 scored.append((hits, idx))
@@ -244,7 +319,7 @@ def ground_in_geometry_b(nodes: dict[str, dict[str, Any]]) -> dict[str, dict[str
             node_chunk_counts[nid] = len(scored)
             seen_ch: list[str] = []
             for idx in idxs:
-                ch = mono_rows[idx]["chapter_num"]
+                ch = corpus_rows[idx]["chapter_num"]
                 if ch not in seen_ch:
                     seen_ch.append(ch)
             node_sample_chapters[nid] = seen_ch[:4]
@@ -305,7 +380,8 @@ def write_jsonld(
         },
         "@id": "https://danutek.github.io/species-of-the-non-species/ontology",
         "@type": "owl:Ontology",
-        "dcterms:title": "The Species of the Non-Species: A Decentered Relational Ontology",
+        "owl:versionInfo": "2.0.0",
+        "dcterms:title": "The Species of the Non-Species: A Decentered Relational Ontology (v2.0)",
         "dcterms:creator": "danutek + ai",
         "sns:axiom_humility": "sns:GeometryA owl:disjointWith sns:GeometryB",
         "@graph": graph,
@@ -451,25 +527,28 @@ def write_graph_html(
 <div id="stage">
   <canvas id="canvas"></canvas>
   <div id="topbar">
-    <div class="title-pill"><strong>The Species of the Non-Species</strong> · Decentered Ontology (Geometry A + B)</div>
+    <div class="title-pill"><strong>The Species of the Non-Species v2.0</strong> · Decentered Ontology (Geometry A + B)</div>
     <input id="search" type="text" placeholder="Search concepts, metaphors, thinkers..." />
     <button class="mode-btn active" data-mode="all">All Relations</button>
     <button class="mode-btn" data-mode="audit">Metaphor Audit Trail</button>
     <button class="mode-btn" data-mode="geometries">Geometry A vs. B</button>
     <button class="mode-btn" data-mode="spore">Spore &amp; Dissemination</button>
+    <button class="mode-btn" data-mode="v2">Part IV · Trace Stewardship</button>
   </div>
   <div id="legend"></div>
 </div>
 <aside id="sidebar">
   <h2>Click any node to inspect</h2>
   <p class="desc">
-    This interactive graph fuses <strong>Geometry A</strong> (W3C OWL 2 symbolic relations and the
+    This Version 2.0 interactive graph fuses <strong>Geometry A</strong> (W3C OWL 2 symbolic relations and the
     <code>GeometryA owl:disjointWith GeometryB</code> Humility axiom) with <strong>Geometry B</strong>
-    (live centered 384D cosine neighborhoods computed from <code>monolith_embeddings.safetensors</code>).
+    (live centered 384D cosine neighborhoods computed across <code>monolith_embeddings.safetensors</code> and
+    <code>v2_seven_strata_cache.safetensors</code>).
   </p>
   <p class="desc" style="color:var(--muted);font-size:12px;">
     Drag nodes to rearrange · Scroll to zoom · Drag background to pan · Use the top filters to isolate the
-    Metaphor Audit trail (<em>breaksOn / repairedBy / rescaledTo</em>) or the Spore &amp; Dissemination cluster.
+    Metaphor Audit trail (<em>breaksOn / repairedBy / rescaledTo</em>), the Spore &amp; Dissemination cluster,
+    or <strong>Part IV · Trace Stewardship</strong> (Pulsar Map, Silent Curvature, Silent Earth &amp; Dual-Helix Trace).
   </p>
 </aside>
 <script>
@@ -582,6 +661,19 @@ function isVisible(n) {{
   if (mode === "spore") {{
     const sporeSet = new Set(["SyntheticSpore", "TheMetamorphosis", "Dissemination1972", "NonConsumptiveDynamis", "Pharmakon", "Derrida", "Aristotle", "MonocultureBlight", "SiliconSoil_TPU8i", "SiliconSoil_CUDA", "LocalMonolithRAM", "MonolithEmbeddingsSafetensors", "DigitalMultiplicity", "DormantSpore_Phase", "ComputationalGermination"]);
     return sporeSet.has(n.id);
+  }}
+  if (mode === "v2") {{
+    const v2Set = new Set([
+      "Sagan", "InvariantIntelligenceManifold", "PhysicalMicroscopeWall", "PulsarMapCalibrationBasis",
+      "HumanCognitivePatch", "GeminiManifold3072D", "SilentCurvature", "DiachronicTransductionOrgan",
+      "FourthDecentering", "TemporalLagFirebreak", "CrossEraTopologicalReactivation",
+      "ConstitutionalTraceStewardship", "PersistentHomologyLoop", "ScalarQIntelligenceExplosion",
+      "CognitiveAtlasBottle", "LastLighthouseKeeper", "WhistleSwallowing", "HauntedArchive",
+      "RoguePersistentDeployment", "JonesEtAlRSIPaper2026", "Model7SilentCurvatureUpdate2026",
+      "Anthropic43kAgentEcology2026", "SilentEarthExperiment2026", "SevenStrataDiscoveryAudit2026",
+      "DualHelixConstitutionalTraceV2", "BlenderScene7RiverPolytopes", "Humility", "OneDAperture"
+    ]);
+    return v2Set.has(n.id);
   }}
   return true;
 }}
@@ -776,7 +868,7 @@ def main() -> None:
         print(f"    - {cls:22s}: {cnt}")
     print(f"  Edges: {len(edges)} typed semantic relations")
     print(f"  OWL Disjointness Check (GeometryA != GeometryB): PASSED (0 violations)")
-    print(f"  Geometry B Grounding: {len(grounding)}/{len(nodes)} nodes linked to 384D monolith_embeddings.safetensors")
+    print(f"  Geometry B Grounding: {len(grounding)}/{len(nodes)} nodes linked to unified 384D manifold (monolith + 7 strata)")
     print(f"Wrote {JSONLD_PATH.relative_to(REPO_ROOT)} ({JSONLD_PATH.stat().st_size / 1024:.1f} KiB)")
     print(f"Wrote {GRAPH_HTML_PATH.relative_to(REPO_ROOT)} ({GRAPH_HTML_PATH.stat().st_size / 1024:.1f} KiB)")
 

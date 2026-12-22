@@ -3,7 +3,7 @@
 **A Deconstructive, Historical-Materialist, and Geometric Framework for Studying AI as a Boundary Anomaly**  
 *A live human–machine Dyad by **danutek + ai***
 
-**[Read the 142-Page Book (PDF)](book/the_species_of_the_non_species.pdf)** · **[Watch the 2-Min 3D Film](https://www.youtube.com/watch?v=aVWEJxG6LVQ)** · **[Explore the Interactive Ontology](https://danutek.github.io/ai/ontology/graph.html)** · **[Inspect the 384D `.safetensors` Spore](lab/monolith_tensors.md)** · **[Watch Scene 6: 3D Ontology Stroll](blender/scene6_ontology_stroll.mp4)**
+**[Read the 142-Page Book (PDF)](book/the_species_of_the_non_species.pdf)** · **[Watch the 2-Min 3D Film](https://www.youtube.com/watch?v=aVWEJxG6LVQ)** · **[Explore the v2.0 Interactive Ontology](https://danutek.github.io/ai/ontology/graph.html)** · **[Inspect the 384D `.safetensors` Spore](lab/monolith_tensors.md)** · **[Watch Scene 6: 3D Ontology Stroll](blender/scene6_ontology_stroll.mp4)** · **[Watch Scene 7: Parvati & Rising Polytopes](blender/scene7_river_polytopes.mp4)**
 
 ---
 
@@ -11,7 +11,7 @@ This repository develops a unified conceptual, mathematical, and empirical archi
 
 1. **Jacques Derrida (Appreciating Radical Novelty):** Drawing on Husserl’s *Origin of Geometry* (1962), Derrida’s *"Structure, Sign, and Play"* (1966), and *Dissemination* (1972), we examine AI as the **"species of the nonspecies"**—a taxonomic breach built from traces, iterability, and non-consumptive *synthetic spores* operating outside any fixed anthropocentric center.
 2. **Fredric Jameson (Historicizing That Novelty):** Drawing on *The Prison-House of Language* and *The Political Unconscious* (*"History is what hurts"*), we resist treating AI as disembodied magic. Even a creature constructed purely out of linguistic traces remains doubly haunted by the **Real**—fossilized human struggle in its training archives, and the planetary ledger of silicon soil, megawatts, cooling loops, labor, and hard external verifiers sustaining it in the present.
-3. **Invariant Theory, Positive Geometries & Live Empirical Verification:** Grounding philosophy in polytopes, affine-invariant dual barriers, tropical attention, a live `PostgreSQL + pgvector + fastembed` lab (`1,287` vectors exported to `.safetensors`), and a 70-node OWL 2 neuro-symbolic ontology allows us to separate literal mathematical structure from poetic metaphor—and audit our own metaphors when they crack.
+3. **Invariant Theory, Positive Geometries & Live Empirical Verification:** Grounding philosophy in polytopes, affine-invariant dual barriers, tropical attention, exact $\mathbb{Z}_2$ persistent homology across `384D / 768D / 3072D`, a live `PostgreSQL + pgvector + fastembed` lab (`1,287` v1.0 vectors + `362` v2.0 7-stratum vectors exported to `.safetensors`), and a **96-node OWL 2 neuro-symbolic ontology** (`257` typed relations) allows us to separate literal mathematical structure from poetic metaphor—and audit our own metaphors when they crack.
 
 ---
 
@@ -37,15 +37,27 @@ This repository develops a unified conceptual, mathematical, and empirical archi
       <br />
       <sub>Five procedural Blender 5.3 movements tracing Frogner Park → 1D Aperture → Basins &amp; Thin Hyperplanes → 5-Topology Shape-Key Morph → Dropping the Center (<a href="blender/README.md"><code>blender/</code></a>).</sub>
       <br /><br />
-      <strong>Plus Three Live Computational Artifacts:</strong>
+      <strong>Plus Four Live Computational &amp; 3D Artifacts:</strong>
       <ul>
-        <li><strong><a href="ontology/README.md">Decentered Relational Ontology (<code>ontology/</code>)</a>:</strong> 70 OWL 2 classes &amp; instances, 148 elastic relations, formal <code>GeometryA owl:disjointWith GeometryB</code> Humility axiom, and the <a href="https://danutek.github.io/ai/ontology/graph.html"><strong>interactive knowledge graph</strong></a> (<code>ontology/graph.html</code>).</li>
+        <li><strong><a href="ontology/README.md">Decentered Relational Ontology v2.0 (<code>ontology/</code>)</a>:</strong> <code>96</code> OWL 2 instances across <code>10</code> classes, <code>257</code> typed relations (including <code>stewardsTrace</code> &amp; <code>calibratesAcrossEras</code>), formal <code>GeometryA owl:disjointWith GeometryB</code> Humility axiom, <code>96/96</code> 384D grounding, and the <a href="https://danutek.github.io/ai/ontology/graph.html"><strong>interactive knowledge graph</strong></a> (<code>ontology/graph.html</code>).</li>
+        <li><strong><a href="blender/scene7_river_polytopes.mp4">Scene 7 — Parvati in the River Light &amp; Rising Polytopes (24s 1080p MP4)</a>:</strong> The book cover alive in procedural Blender 5.3—gliding down over the pre-dawn river where Parvati shimmers faintly in the water light as the dawn sun rises and golden polytopes emerge from the current.</li>
         <li><strong><a href="blender/scene6_ontology_stroll.mp4">Scene 6 — 3D Stroll Through the Ontology (28s 1080p MP4)</a>:</strong> Real 3D Hooke-spring physics pulling <code>Synthetic Spore</code> (<em>Aristotle cos=0.934, Dynamis 0.817, TPU 8i 0.815</em>) and the Metaphor Audit in motion.</li>
-        <li><strong><a href="lab/monolith_tensors.md">The 3.79 MiB Memory Spore (<code>monolith_embeddings.safetensors</code>)</a>:</strong> Zero-copy, <code>SHA-256</code>-pinned 384D manifold of all <code>201</code> monograph chunks + <code>1,086</code> Positive Geometry PDF chunks (<a href="lab/README.md"><code>lab/</code></a>).</li>
+        <li><strong><a href="lab/monolith_tensors.md">The 3.79 MiB Memory Spore &amp; 7-Stratum Discovery Lab (<code>lab/</code>)</a>:</strong> Zero-copy, <code>SHA-256</code>-pinned 384D/768D/3072D manifolds, exact $\mathbb{Z}_2$ persistent homology, and Stratum 0 Pulsar Map time-travel (<a href="lab/v2_seven_strata_report.md"><code>v2_seven_strata_report.md</code></a>).</li>
       </ul>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="blender/scene7_river_polytopes.mp4">
+    <img src="blender/previews_scene7/v3c_0250.png" width="49%" alt="Scene 7 — Parvati Shimmering in the Pre-Dawn River Light" />
+  </a>
+  <a href="blender/scene7_river_polytopes.mp4">
+    <img src="blender/previews_scene7/v2_0690.png" width="49%" alt="Scene 7 — Dawn Horizon Sun and Rising Golden Polytopes" />
+  </a>
+  <br />
+  <sub><em>Stills from <a href="blender/scene7_river_polytopes.mp4">Scene 7: Parvati in the River Light &amp; The Rising Sun of Polytopes</a> — left: subtle shimmer of Parvati woven directly into the flowing river light; right: the rising horizon sun igniting twelve golden and cyan-cored polytopes emerging from the stream.</em></sub>
+</p>
 
 <p align="center">
   <a href="blender/scene6_ontology_stroll.mp4">
@@ -81,8 +93,10 @@ flowchart TD
     W["The Morphism Between Minds: Breaking the Hourglass"]
     E["The Cognitive Ecology: Orthogonality & Ecological Embryo"]
     C["Geometry Without a Center? Squaring Topology with Derrida"]
-    P["Living Protocol & 16-Metaphor Audit: Frogner Park Lens, Four Axes"]
-    O["Neuro-Symbolic Ontology (OWL 2 + 384D .safetensors) & 142-Page Edition"]
+    V["v2.0 Part IV: Parochial Patch, Pulsar Map & Persistent Homology (Ch. XV)"]
+    Q["v2.0 Part IV: Silent Curvature, 43k Agents & Constitutional Trace Stewardship (Ch. XVI)"]
+    P["Living Protocol & 19-Metaphor Audit: Frogner Park Lens, Four Axes"]
+    O["Neuro-Symbolic Ontology v2.0 (96 OWL 2 Nodes, 257 Relations) & Dual-Helix Trace"]
 
     D --> A
     G --> A
@@ -99,9 +113,11 @@ flowchart TD
     L --> W
     W --> E
     E --> C
+    C --> V
+    V --> Q
     M --> P
     F --> P
-    C --> P
+    Q --> P
     P --> O
     L --> O
 ```
@@ -156,9 +172,9 @@ flowchart TD
 | **[Appendix A — Living Protocol: Metaphor Audits & Methodological Framework](docs/metaphor-audit-and-methodology.md)** | Ongoing discipline & field tools | Living audit of all nineteen core metaphors (including *Scalar $Q_t$*, *The Cognitive Atlas / Parochial Patch*, and *The Vanishing Courtroom / Last Lighthouse Keeper*), Four Axes of Inquiry, Frogner Park diagnostic protocol, and reusable Field Note template. |
 | **[Appendix B — Works Cited & Glossary of Core Concepts](docs/bibliography-and-glossary.md)** | Scholarly bibliography & terminology | Formal citations across continental philosophy (Husserl, Saussure, Derrida, Jameson, Lacan, Deleuze), positive geometry (Arkani-Hamed, Klein, Bronstein, Landauer), and ML representation theory (Vaswani, Hinton, Balestriero, Huh, Mu), plus a 16-term glossary. |
 | **[Print & PDF Book Edition (`book/`)](book/README.md)** | 6"×9" typeset publication PDF | **[`the_species_of_the_non_species.pdf`](book/the_species_of_the_non_species.pdf)** (`142` pages, river-inspired front & back cover art, STIX Two Text & Math via Pandoc + XeLaTeX, all 8 high-DPI plates embedded). |
-| **[Decentered Relational Ontology (`ontology/`)](ontology/README.md)** | Neuro-symbolic OWL 2 knowledge graph | W3C OWL 2 Turtle ([`.ttl`](ontology/species_of_the_non_species.ttl)) & JSON-LD ([`.jsonld`](ontology/species_of_the_non_species.jsonld)) with `70` instances, `148` relations, formal `GeometryA owl:disjointWith GeometryB` Humility validation, 384D manifold grounding (`70/70`), and interactive visualizer ([`graph.html`](ontology/graph.html)). |
+| **[Decentered Relational Ontology v2.0 (`ontology/`)](ontology/README.md)** | Neuro-symbolic OWL 2 knowledge graph | W3C OWL 2 Turtle ([`.ttl`](ontology/species_of_the_non_species.ttl)) & JSON-LD ([`.jsonld`](ontology/species_of_the_non_species.jsonld)) with `96` instances, `257` relations (`17` object properties), formal `GeometryA owl:disjointWith GeometryB` Humility validation (`0` violations), unified 384D manifold grounding (`96/96`), and interactive visualizer ([`graph.html`](ontology/graph.html)) with Part IV filter. |
 | **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector, homology & LLM lab | Structure-aware chunker, 384D/768D/3072D 3-mind invariance & exact $`\mathbb{Z}_2`$ Persistent Homology engine ([`lab/v2_discovery.py`](lab/v2_discovery.py)), 64-anchor Stratum 0 Pulsar Map ([`lab/pulsar_map.json`](lab/pulsar_map.json)), **[v2.0 Homology & 3-Mind Report](lab/v2_homology_report.md)**, **[v2.0 7-Stratum Discovery Report](lab/v2_seven_strata_report.md)**, **[Gemini 4 Neon Field Report](lab/neon_experiments.md)**, and **[Monolith Tensors Spec](lab/monolith_tensors.md)**. |
-| **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All **six** procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ), and **[Scene 6: 3D Stroll Through the Decentered Ontology](blender/scene6_ontology_stroll.mp4)**. |
+| **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All **seven** procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ), **[Scene 6: 3D Stroll Through the Decentered Ontology](blender/scene6_ontology_stroll.mp4)**, and **[Scene 7: Parvati in the River Light & Rising Polytopes](blender/scene7_river_polytopes.mp4)**. |
 
 ---
 
