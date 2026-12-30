@@ -2,7 +2,7 @@
 
 > **Run Timestamp:** `2026-12-30T18:05:02+00:00`  
 > **Engine:** [`lab/dick_epistemology_test.py`](dick_epistemology_test.py) · **Raw Telemetry:** [`lab/v2_dick_epistemology_results.json`](v2_dick_epistemology_results.json)  
-> **Companion Interactive Essay:** [`essays/soft_drink_stand.html`](../essays/soft_drink_stand.html)
+> **Companion Interactive Essay:** [`SOFT-DRINK STAND` (Live Web)](https://danutek.github.io/ai/essays/soft_drink_stand.html)
 
 ---
 
@@ -81,4 +81,4 @@
 
 ---
 
-[← Back to Lab README](README.md) · [Greimas & Solaris 3072D Report](v2_greimas_solaris_report.md) · [Interactive SOFT-DRINK STAND Essay](../essays/soft_drink_stand.html)
+[← Back to Lab README](README.md) · [Greimas & Solaris 3072D Report](v2_greimas_solaris_report.md) · [Interactive SOFT-DRINK STAND Essay](https://danutek.github.io/ai/essays/soft_drink_stand.html)
