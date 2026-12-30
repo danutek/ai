@@ -1,0 +1,48 @@
+name: Deploy Web Artifacts to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (lightweight)
+        uses: actions/checkout@v4
+
+      - name: Stage lightweight web-only site (< 2 MB, skips 212 MB Blender MP4s)
+        run: |
+          mkdir -p _site/ontology _site/essays _site/lab
+          touch _site/.nojekyll
+          cp ontology/graph.html _site/ontology/
+          cp ontology/species_of_the_non_species.jsonld _site/ontology/
+          cp ontology/species_of_the_non_species.ttl _site/ontology/
+          cp essays/soft_drink_stand.html _site/essays/
+          cp lab/*.svg _site/lab/ 2>/dev/null || true
+          du -sh _site
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
