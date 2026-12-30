@@ -47,11 +47,12 @@ OUT_META = LAB_DIR / "species_v2_trace.meta.json"
 sys.path.insert(0, str(LAB_DIR))
 from v2_discovery import (  # noqa: E402
     center_and_normalize,
+    chordal_distance_matrix,
+    compute_vr_h0_h1,
     embed_fastembed,
     embed_gemini,
     load_seven_strata,
     read_safetensors,
-    vr_persistent_homology_h0_h1,
     write_safetensors,
 )
 
@@ -153,7 +154,7 @@ def evaluate_pulsar_decode(
 def extract_h1_diagram_array(ph: dict[str, Any]) -> np.ndarray:
     """Convert exact Z2 H1 finite pairs into an [K, 3] float32 matrix: (birth, death, lifetime)."""
     rows: list[list[float]] = []
-    for pair in ph.get("h1_finite", []):
+    for pair in ph.get("h1_top_finite", []):
         rows.append([float(pair["birth"]), float(pair["death"]), float(pair["lifetime"])])
     if not rows:
         return np.zeros((0, 3), dtype=np.float32)
@@ -241,15 +242,14 @@ def compile_bottle(mind_c_backend: str = "auto", gemini_dim: int = 3072, force_r
 
     # Layer 1 & 2: Compute archived centers (mu_*) and centered isotropic charts
     print("Computing centered charts, distance matrices, and exact Z2 H1 persistent homology...", flush=True)
-    mu_a = XA.mean(axis=0)
-    mu_b = XB.mean(axis=0)
-    mu_c = XC.mean(axis=0)
+    XAc, mu_a = center_and_normalize(XA)
+    XBc, mu_b = center_and_normalize(XB)
+    XCc, mu_c = center_and_normalize(XC)
+    mu_a = mu_a.reshape(-1)
+    mu_b = mu_b.reshape(-1)
+    mu_c = mu_c.reshape(-1)
 
-    XAc = center_and_normalize(XA)
-    XBc = center_and_normalize(XB)
-    XCc = center_and_normalize(XC)
-
-    # Layer 3: Coordinate-free centered cosine distance matrices + exact Z2 H1 diagrams
+    # Layer 3: Coordinate-free centered cosine distance matrices + exact Z2 H1 diagrams (chordal VR)
     dist_a = np.clip(1.0 - (XAc @ XAc.T), 0.0, 2.0)
     dist_b = np.clip(1.0 - (XBc @ XBc.T), 0.0, 2.0)
     dist_c = np.clip(1.0 - (XCc @ XCc.T), 0.0, 2.0)
@@ -257,16 +257,16 @@ def compile_bottle(mind_c_backend: str = "auto", gemini_dim: int = 3072, force_r
     np.fill_diagonal(dist_b, 0.0)
     np.fill_diagonal(dist_c, 0.0)
 
-    ph_a = vr_persistent_homology_h0_h1(dist_a, k_nn=14)
-    ph_b = vr_persistent_homology_h0_h1(dist_b, k_nn=14)
-    ph_c = vr_persistent_homology_h0_h1(dist_c, k_nn=14)
+    ph_a = compute_vr_h0_h1(chordal_distance_matrix(XAc), max_edge_quantile=0.22, max_triangles=120000)
+    ph_b = compute_vr_h0_h1(chordal_distance_matrix(XBc), max_edge_quantile=0.22, max_triangles=120000)
+    ph_c = compute_vr_h0_h1(chordal_distance_matrix(XCc), max_edge_quantile=0.22, max_triangles=120000)
     h1_a = extract_h1_diagram_array(ph_a)
     h1_b = extract_h1_diagram_array(ph_b)
     h1_c = extract_h1_diagram_array(ph_c)
 
     print(
-        f"  Exact Z2 H1 finite loops (404 items, k=14): "
-        f"Mind A={len(h1_a)} | Mind B={len(h1_b)} | Mind C={len(h1_c)}",
+        f"  Exact Z2 H1 finite loops (404 items, chordal VR): "
+        f"Mind A={ph_a['h1_finite_count']} | Mind B={ph_b['h1_finite_count']} | Mind C={ph_c['h1_finite_count']}",
         flush=True,
     )
 
@@ -299,7 +299,11 @@ def compile_bottle(mind_c_backend: str = "auto", gemini_dim: int = 3072, force_r
             "S4_rupture": evaluate_pulsar_decode(XBc, XCc, s0_idx, s4_idx, lam=1.0),
             "S5_monograph_v2": evaluate_pulsar_decode(XBc, XCc, s0_idx, s5_idx, lam=1.0),
         },
-        "h1_counts": {"A": int(len(h1_a)), "B": int(len(h1_b)), "C": int(len(h1_c))},
+        "h1_counts": {
+            "A": int(ph_a["h1_finite_count"]),
+            "B": int(ph_b["h1_finite_count"]),
+            "C": int(ph_c["h1_finite_count"]),
+        },
     }
 
     # Layer 5: Cryptographic Dual-Helix binding (1D Symbolic Strand SHA-256)
@@ -369,7 +373,7 @@ def compile_bottle(mind_c_backend: str = "auto", gemini_dim: int = 3072, force_r
                 "ratio": round(float(lp["ratio"]), 3),
                 "cycle_indices": cyc,
                 "cycle_labels": [items[v]["label"] for v in cyc],
-                "killer_labels": [items[v]["label"] for v in (lp.get("killer") or [])],
+                "killer_labels": [items[v]["label"] for v in (lp.get("killer_triangle") or [])],
             })
         return out
 

@@ -1,6 +1,6 @@
 # Topological & RAG Lab (`PostgreSQL + pgvector`)
 
-This lab turns *The Species of the Non-Species* (Prologue, Chapters I–XIV, and Living Protocol) into an **explicit, queryable 384-dimensional synchronic manifold** inside PostgreSQL + `pgvector`.
+This lab turns *The Species of the Non-Species* (Prologue, Chapters I–XVII, Living Protocol, and the 7-Stratum Discovery Corpus) into an **explicit, queryable multi-mind synchronic manifold** across `384D`, `768D`, and `3072D`—backed by PostgreSQL + `pgvector`, exact $\mathbb{Z}_2$ persistent homology, and a `SHA-256`-sealed 5-layer `.safetensors` Dual-Helix Bottle.
 
 In the vocabulary of the monograph, this is **Microscope 1 (Macro-Topology of Traces)**: it lets you pair **Geometry A** (exact SQL symbolic predicates on chapters, thinkers, and themes) with **Geometry B** (continuous cosine proximity in $\mathbb{R}^{384}$), inspect 1D signifier collisions, measure concept axes via vector arithmetic, and visualize the monograph’s actual latent geometry.
 
@@ -165,7 +165,34 @@ python3 lab/neon_lab.py walk "Frogner Park granite" "dropping the center" --step
 
 ---
 
-## 6. Raw `pgvector` SQL Queries to Try in `psql`
+## 6. Version 2.0 Discovery Lab & Dual-Helix Constitutional Trace (`lab/v2_discovery.py`, `lab/compile_v2_bottle.py`, `lab/reactivate.py`)
+
+* **Flagship 5-Layer Dual-Helix Bottle:** [`species_v2_trace.safetensors`](species_v2_trace.safetensors) (`12.15 MiB` · `20` tensors · `404` items across `S0–S6` in `384D / 768D / 3072D` · `SHA-256: f78bddf50dc8a6cf...`) — see full engineering spec in [`monolith_tensors.md`](monolith_tensors.md)
+* **Empirical Reports:** [`v2_homology_report.md`](v2_homology_report.md) (3-Mind Invariance Triangle, matched-$N$ Geometry A > B at `z = +4.21`, shared 5-chapter $H_1$ ring) · [`v2_seven_strata_report.md`](v2_seven_strata_report.md) (7-Stratum Voyager Pulsar Map, wormholes & Great Geometric Refusal) · **[`v2_greimas_solaris_report.md`](v2_greimas_solaris_report.md)** (Empirical Greimasian Semiotic Square in `3072D` + Stratum 7: *Archaeologies of the Future*, Lem & Philip K. Dick + [`greimas_semiotic_square_3072d.svg`](greimas_semiotic_square_3072d.svg)) · **[Interactive `SOFT-DRINK STAND` Essay](../essays/soft_drink_stand.html)** · **[Live Dick Epistemology Benchmark](dick_epistemology_test.py)**
+* **Stratum 0 Geometry A Pulsar Map:** [`pulsar_map.json`](pulsar_map.json) (`64` anchors) + concentric open strata [`strata/`](strata/)
+
+```bash
+# 1. Verify cryptographic integrity of the sealed 1D <-> N-D Dual Helix (zero extra dependencies)
+python3 lab/reactivate.py verify
+
+# 2. Inspect 5-layer tensor anatomy, SHA-256 digests, benchmarks & top Z2 H1 loops
+python3 lab/reactivate.py inspect
+
+# 3. Live zero-word Pulsar-only decoding (384D -> 3072D Gemini: 100.0% R@1 on S6 Covenant!)
+python3 lab/reactivate.py decode --from A --to C
+
+# 4. Query the sealed 404-item 7-stratum manifold
+python3 lab/reactivate.py query "Constitutional Trace Stewardship"
+
+# 5. Re-run exact Z2 persistent homology & 3-mind invariance experiments
+python3 lab/v2_discovery.py homology
+python3 lab/v2_discovery.py triangle --mind-c gemini --gemini-dim 3072
+python3 lab/v2_discovery.py strata --mind-c gemini --gemini-dim 3072
+```
+
+---
+
+## 7. Raw `pgvector` SQL Queries to Try in `psql`
 
 You can also query the manifold directly in SQL:
 

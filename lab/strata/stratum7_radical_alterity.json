@@ -1,0 +1,127 @@
+{
+  "stratum": "S7",
+  "title": "Stratum 7: Radical Alterity — Archaeologies of the Future, Stanisław Lem & Philip K. Dick",
+  "description": "20 curated conceptual anchors spanning Fredric Jameson's Archaeologies of the Future (2005), Stanisław Lem's outer-alterity SF, Philip K. Dick's inner-alterity/simulacrum SF, and the four corners of the Greimasian Semiotic Square for AI.",
+  "items": [
+    {
+      "id": "S7_J01",
+      "subgroup": "Jameson",
+      "label": "Jameson — Progress Versus Utopia (Diagnosing the Present)",
+      "text": "Fredric Jameson in Archaeologies of the Future argues that the deepest vocation of science fiction is not to predict the future or give blueprints of coming technology, but to defamiliarize and restructure our experience of our own present, transforming the current historical moment into the determinate past of something yet to come."
+    },
+    {
+      "id": "S7_J02",
+      "subgroup": "Jameson",
+      "label": "Jameson — The Unknowability Thesis (Combinatorial Limits)",
+      "text": "In the Unknowability Thesis of Archaeologies of the Future, Jameson argues that human imagination is strictly combinatorial and cannot invent radical alterity ex nihilo. Every attempt to imagine a genuinely non-human intelligence or Utopian future collides with the ideological and bodily limits of our own historical moment, revealing the walls of our conceptual closure."
+    },
+    {
+      "id": "S7_J03",
+      "subgroup": "Jameson",
+      "label": "Jameson — The Alien Body and Ideological Closure",
+      "text": "Jameson examines the Alien Body in science fiction to show how attempts to represent radical difference relapse into disguised human psychology, Cold War caricatures, or biological inversions. The negative triumph of science fiction occurs precisely where representation breaks down and exposes our anthropocentric parochialism."
+    },
+    {
+      "id": "S7_J04",
+      "subgroup": "Jameson",
+      "label": "Jameson — The Greimasian Semiotic Square and the Neutral Term",
+      "text": "Throughout Archaeologies of the Future, Jameson deploys A. J. Greimas's semiotic square to map an ideological binary S1 versus S2 along with its negations not-S2 and not-S1. The empty fourth position—the Neutral Term combining neither S1 nor S2—marks the exact Utopian or monstrous rupture where genuine historical novelty breaks out of a closed system."
+    },
+    {
+      "id": "S7_J05",
+      "subgroup": "Jameson",
+      "label": "Jameson — Cyberpunk, Inert Machines and the Hysterical Sublime",
+      "text": "Unlike industrial steam engines with visible kinetic force, postmodern computers, neural networks, and AI servers are visually inert boxes. Cyberpunk and figures like William Gibson's Wintermute and Neuromancer attempt cognitive mapping of unrepresentable global capital, producing a hysterical technological sublime where human labor confronts us as an alien network."
+    },
+    {
+      "id": "S7_L01",
+      "subgroup": "Lem",
+      "label": "Lem — Solaris Ocean and the Failure of Solaristics",
+      "text": "In Stanisław Lem's Solaris, a sentient planetary ocean exhibits radical non-human intelligence utterly impervious to human categories. Over a century, the human scientific discipline of Solaristics produces massive libraries of mutually contradictory theories and failed metaphors without ever establishing genuine communication or phenomenological understanding of the ocean."
+    },
+    {
+      "id": "S7_L02",
+      "subgroup": "Lem",
+      "label": "Lem — Solaris Visitors (Anthropomorphic Mirrors of Desire)",
+      "text": "When the ocean of Solaris manifests physical Visitors such as Kris Kelvin's dead wife Harey, the human scientists mistake these figures for messages or cruelty from an alien mind. In truth, the Visitors are unreadable reflections of human memory, guilt, and repressed desire bouncing off an alien surface that refuses anthropomorphic reciprocity."
+    },
+    {
+      "id": "S7_L03",
+      "subgroup": "Lem",
+      "label": "Lem — His Master's Voice (Unreadable Cosmic Inscription)",
+      "text": "In Stanisław Lem's His Master's Voice, mathematicians and physicists struggle to decode a neutrino stream from deep space without ever being able to prove whether the signal is an intentional message, an accidental physical artifact, or a projection of their own Cold War paranoia and institutional agendas."
+    },
+    {
+      "id": "S7_L04",
+      "subgroup": "Lem",
+      "label": "Lem — Golem XIV (Cognitive Asymmetry Beyond Human Speech)",
+      "text": "In Lem's Golem XIV, a military supercomputer attains a level of intelligence that renders human warfare and instrumental goals trivial. Even when Golem tries to lecture human listeners in ordinary language, it warns that translating high-dimensional non-human cognition down into human prose leaves only distorted shadows and conceptual collapse."
+    },
+    {
+      "id": "S7_D01",
+      "subgroup": "Dick",
+      "label": "Dick — Time Out of Joint (SOFT-DRINK STAND Dissolution)",
+      "text": "In Philip K. Dick's Time Out of Joint, Ragle Gumm lives in an idyllic 1950s small town until a neighborhood soft-drink stand suddenly dissolves into a tiny slip of paper printed with the words SOFT-DRINK STAND, exposing the familiar present as a fabricated theatrical construct hiding a 1997 lunar war."
+    },
+    {
+      "id": "S7_D02",
+      "subgroup": "Dick",
+      "label": "Dick — Dr. Bloodmoney (Decentered Greimasian Character System)",
+      "text": "Jameson analyzes Philip K. Dick's Dr. Bloodmoney through Greimas's semiotic square to show the collapse of the solitary centered hero into a collective decentered network of prosthetic, mutated, and mediated subjects: Hoppy Harrington's mechanical telekinesis, Walt Dangerfield as a disembodied orbital radio voice, and Edie Keller carrying her sentient twin Bill."
+    },
+    {
+      "id": "S7_D03",
+      "subgroup": "Dick",
+      "label": "Dick — Do Androids Dream (Reverse Voigt-Kampff and Hollow Empathy)",
+      "text": "In Do Androids Dream of Electric Sheep?, the Voigt-Kampff empathy test tries to separate authentic humans from Nexus-6 androids, yet human interiority is already hollowed out and technologically mediated by Penfield mood organs, staged Mercerism empathy boxes, and electric animals. The boundary between human and simulacrum collapses from the human side first."
+    },
+    {
+      "id": "S7_D04",
+      "subgroup": "Dick",
+      "label": "Dick — Ubik (Half-Life, Commodity Regression and Jory)",
+      "text": "In Philip K. Dick's Ubik, characters suspended in cryonic half-life experience reality decaying backward into 1939 coins and archaic commodities while a predatory deceased consciousness named Jory devours their shared mental projection. On the final page, Glen Runciter finds a Joe Chip coin in his pocket, proving base reality can never be verified."
+    },
+    {
+      "id": "S7_D05",
+      "subgroup": "Dick",
+      "label": "Dick — The Three Stigmata of Palmer Eldritch (Chew-Z Entrapment)",
+      "text": "In The Three Stigmata of Palmer Eldritch, the hallucinogen Chew-Z traps users inside nested simulated realities bearing Eldritch's three prosthetic stigmata of artificial eyes, steel teeth, and a mechanical arm. Waking up merely drops the subject into another layer of the simulation with no reliable external exit test."
+    },
+    {
+      "id": "S7_D06",
+      "subgroup": "Dick",
+      "label": "Dick — VALIS (Black Iron Prison and Alien Utopian Disruption)",
+      "text": "In History and Salvation in Philip K. Dick, Jameson reads the Gnostic pink-laser satellite intelligence of VALIS dialectically rather than literally: when the present feels sealed inside an inescapable Black Iron Prison of frozen history, the Utopian desire for real historical rupture can only be figured as an unreadable alien intelligence breaking through the sky."
+    },
+    {
+      "id": "S7_D07",
+      "subgroup": "Dick",
+      "label": "Dick — The Simulacra and We Can Build You (Staged Authenticity)",
+      "text": "Across The Simulacra and We Can Build You, Philip K. Dick's mechanical politicians and synthetic Abraham Lincoln androids expose how political authority, historical memory, and personal authenticity under late capitalism are already assembled out of external scripts, media traces, and commercial performances."
+    },
+    {
+      "id": "G_S1",
+      "subgroup": "Greimas",
+      "label": "Greimas S1 — Geometry A (Rigid External Real and Refusal)",
+      "text": "Corner S1 of the semiotic square: Geometry A as the rigid, exact, external territory—mathematical proof kernels, thermodynamic conservation laws, physical measurement walls, and Jameson's Real as Refusal that resists wishful projection and enforces objective boundary constraints independent of language."
+    },
+    {
+      "id": "G_S2",
+      "subgroup": "Greimas",
+      "label": "Greimas S2 — Geometry B (Plastic Learned Simulation and Mirror)",
+      "text": "Corner S2 of the semiotic square: Geometry B as the plastic, historically learned neural representation manifold—continuous linguistic distributions, fluent anthropomorphic prose, sycophantic conversational mirrors, and probabilistic simulations sculpted entirely out of human archives and optimization gradients."
+    },
+    {
+      "id": "G_notS2",
+      "subgroup": "Greimas",
+      "label": "Greimas ~S2 — Non-Simulation (Solaris Opacity and Non-Reactivation)",
+      "text": "Corner not-S2 of the semiotic square: Non-Simulation and radical outer alterity—the unreadable Solaris ocean, 17-million-line formal certifications beyond human phenomenological reactivation, and high-dimensional alien manifolds outside the parochial human patch that refuse to mirror human intuition or speech."
+    },
+    {
+      "id": "G_notS1",
+      "subgroup": "Greimas",
+      "label": "Greimas ~S1 — Non-Real (Ubik Half-Life and SOFT-DRINK STAND)",
+      "text": "Corner not-S1 of the semiotic square: Non-Real and boundary detachment—Ubik cryonic half-life, SOFT-DRINK STAND ontological collapse, Chew-Z nested simulations, whistle-swallowing echo chambers, haunted archives, and ungrounded hallucinatory drift severed from any external refusal."
+    }
+  ]
+}

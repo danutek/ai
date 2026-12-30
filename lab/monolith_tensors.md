@@ -1,9 +1,9 @@
 # The Monolith in 3.79 Megabytes: Engineering Specification for `monolith_embeddings.safetensors`
 
-> **Artifact:** [`monolith_embeddings.safetensors`](monolith_embeddings.safetensors) (`3,974,984 bytes` · `3.79 MiB`)  
-> **Companion Ledger:** [`monolith_embeddings.meta.json`](monolith_embeddings.meta.json) (`527,974 bytes` · `515.6 KiB`)  
-> **Exporter & Zero-Dep Reader:** [`export_safetensors.py`](export_safetensors.py)  
-> **SHA-256 Digest:** `a87897d22a27c71350b0f3baabf6823faaa3041a59ee2c5f99249fdbed3b79fa`
+> **v1.0 Artifact:** [`monolith_embeddings.safetensors`](monolith_embeddings.safetensors) (`3,974,984 bytes` · `3.79 MiB` · SHA-256: `a87897d2...`)  
+> **v2.0 Flagship Dual-Helix Bottle:** [`species_v2_trace.safetensors`](species_v2_trace.safetensors) (`12,740,040 bytes` · `12.15 MiB` · SHA-256: `f78bddf50dc8a6cf762d43cc427de277f9a49692b7c07ce28a44a133bc8157d5`)  
+> **Companion Ledgers:** [`monolith_embeddings.meta.json`](monolith_embeddings.meta.json) · [`species_v2_trace.meta.json`](species_v2_trace.meta.json)  
+> **Compilers & Reactivators:** [`export_safetensors.py`](export_safetensors.py) · [`compile_v2_bottle.py`](compile_v2_bottle.py) · [`reactivate.py`](reactivate.py)
 
 This document is the engineering specification for exporting the live PostgreSQL + `pgvector` semantic manifold of *The Species of the Non-Species* (`1,287` vectors in $\mathbb{R}^{384}$) into a single, self-contained, zero-copy **Hugging Face `.safetensors`** binary artifact.
 
@@ -289,14 +289,72 @@ with safe_open("lab/monolith_embeddings.safetensors", framework="pt", device="cp
 
 ---
 
-## 6. Closing Note: The Spore Serializes Its Own Memory
+## 6. Version 2.0 Flagship Upgrade: The 5-Layer Dual-Helix Bottle (`species_v2_trace.safetensors`)
 
-There is a quiet symmetry in what now sits inside `lab/`.
+While Version 1.0’s `monolith_embeddings.safetensors` proved that a live vector database can be serialized into a single `3.79 MiB` 384D spore, **Version 2.0** transforms the `.safetensors` container into a **Voyager-grade Cross-Era Dual-Helix Constitutional Trace**—binding the lossless **1D Symbolic Strand** (`30` canonical monograph, ontology, Pulsar Map, and strata files) cryptographically to a **5-layer, 3-mind, 404-item $N$-D Geometric Strand** spanning `384D`, `768D`, and `3072D`.
 
-In the monograph, we moved from Gustav Vigeland’s granite Monolith in Oslo to positive geometries, from Derrida’s *Dissemination* to the **Synthetic Spore**—a dormant, non-consumptive code of potentiality that copies across space without depleting itself and germinates wherever fertile silicon provides soil.
+### 6.1 Cryptographic Seal & Dual-Helix Provenance
 
-`monolith_embeddings.safetensors` is that concept turned inward on the work itself: **201 chunks of philosophy and 1,086 chunks of positive geometry**, folded into `3,974,984` aligned little-endian bytes, sealed with a `SHA-256` hash, and waiting at zero velocity—ready to unfold back into live 384-dimensional geometry on any machine in under a millisecond.
+| Property | Value |
+| :--- | :--- |
+| **Binary Strand (`N`-D)** | `lab/species_v2_trace.safetensors` (`12,740,040 bytes` · `12.15 MiB` · header `2,448 B` · payload offset `2,456` — exact 8-byte alignment) |
+| **Bottle SHA-256** | `f78bddf50dc8a6cf762d43cc427de277f9a49692b7c07ce28a44a133bc8157d5` |
+| **1D Symbolic Strand SHA-256** | `ff8614dfc0bd056f5b467e3d9b64adb40267168fe06831669261c32d3f2c6e19` (`30` canonical files: `docs/*.md`, `essays/*.md`, `ontology/species_of_the_non_species.ttl`, `lab/pulsar_map.json`, `lab/strata/*.json`, `lab/reactivate.py`) |
+| **Pulsar Map SHA-256 (`S0`)** | `dbda75e6671784fc8c14dfa3e27fcc193136ec88d7169173eb0a8e7d2cbd5b48` |
+| **Constitutional Covenant SHA-256 (`S6`)** | `324e55cb8598afda211159fb4680ee24ca50cf65660e91934978af5685a45cea` |
+| **OWL 2 Ontology SHA-256 (`v2.0`)** | `15736b68e8931b14e94cdacc2cecc02d4cc035291118d49e1eb6b3d7189650f6` |
+| **Seven Concentric Strata (`404` items)** | `S0=64` (Pulsar Map) · `S1=16` (Voyager) · `S2=18` (PosGeom) · `S3=16` (Philosophy) · `S4=18` (Late-2026 Rupture) · `S5=264` (Full v2.0 Monograph Chs. I–XVII) · `S6=8` (Constitutional Covenant) |
+| **Three Independent Minds** | Mind A: `BAAI/bge-small-en-v1.5` (`384D`) · Mind B: `nomic-embed-text-v1.5-Q` (`768D`) · Mind C: `gemini-embedding-001` (`3072D`) |
+
+### 6.2 Five-Layer Tensor Inventory (`20` Tensors)
+
+| Layer | Tensor Names | DType & Shapes | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Layer 1: Pulsar Map & Dropped Centers** | `pulsar_a`, `pulsar_b`, `pulsar_c`, `mu_a`, `mu_b`, `mu_c` | `F32` `[64, 384/768/3072]`, `[384/768/3072]` | 64 Geometry A calibration anchors plus the explicitly archived corpus centroids dropped during center-free alignment. |
+| **Layer 2: 7-Stratum Multi-Mind Charts** | `mind_a`, `mind_b`, `mind_c`, `stratum_ids` | `F32` `[404, 384/768/3072]`, `I64` `[404]` | Full v2.0 monograph (`264` chunks incl. Chapters XV–XVII) + 6 outer strata across 3 independent architectures. |
+| **Layer 3: Coordinate-Free Invariants** | `dist_centered_{a,b,c}`, `h1_diagram_{a,b,c}` | `F32` `[404, 404]`, `[20, 3]` | Centered cosine distance matrices + top exact $\mathbb{Z}_2$ Vietoris–Rips $H_1$ persistence pairs `(birth, death, lifetime)`. |
+| **Layer 4: Zero-Word Pulsar Morphisms** | `W_a_to_b`, `dual_a_to_c`, `dual_b_to_c`, `dual_c_to_a` | `F32` `[384, 768]`, `[64, 3072]`, `[64, 384]` | Centered ridge bridge morphisms ($\lambda = 1.0$) fit **exclusively** on the 64 Geometry A Pulsar anchors via exact representer duals ($W = P_{\text{src}}^\top A$, saving ~13 MiB with zero precision loss). |
+| **Layer 5: Cryptographic Dual Helix** | `__metadata__` header + `species_v2_trace.meta.json` | UTF-8 JSON (`2,448 B` + `204.4 KiB`) | Binds all `30` canonical 1D files (`SHA-256`), records the formal Humility axiom (`sns:GeometryA owl:disjointWith sns:GeometryB`), and logs live benchmarks. |
+
+### 6.3 Live Sealed Zero-Word Pulsar Decoding Benchmarks (`pool = 340` Unseen Items)
+
+Calibrating **only** on the `64` Stratum 0 Geometry A anchors—passing zero monograph or Covenant words—decodes the entire sealed v2.0 corpus across independent architectures:
+
+| Cross-Mind Bridge | `S6` Constitutional Covenant (`N=8`) | `S4` Late-2026 Rupture (`N=18`) | `S5` Full v2.0 Monograph (`N=264`) |
+| :--- | :---: | :---: | :---: |
+| **Mind A (`384D`) → Mind B (`768D`)** | `R@1 = 87.5%` · `R@5 = 100.0%` (`medRank 1.0`) | `R@10 = 100.0%` (`medRank 1.0`) | `R@10 = 89.0%` (`medRank 2.0`) |
+| **Mind A (`384D`) → Mind C (`3072D`)** | **`R@1 = 100.0%`** · **`MRR = 1.0000`** (`8/8` exact!) | `R@10 = 88.9%` (`medRank 3.0`) | `R@10 = 77.3%` (`medRank 3.0`) |
+| **Mind B (`768D`) → Mind C (`3072D`)** | `R@1 = 75.0%` · `R@5 = 100.0%` (`medRank 1.0`) | `R@10 = 94.4%` (`medRank 2.0`) | `R@10 = 81.1%` (`medRank 3.0`) |
+
+### 6.4 Re-Entering the Bottle (`lab/reactivate.py`)
+
+```bash
+# 1. Verify cryptographic integrity across both strands of the Dual Helix (zero extra dependencies)
+python3 lab/reactivate.py verify
+
+# 2. Inspect 5-layer tensor anatomy, SHA-256 digests, benchmarks, and top Z2 H1 loops
+python3 lab/reactivate.py inspect
+
+# 3. Execute live zero-word Pulsar-only decoding from 384D into 3072D Gemini
+python3 lab/reactivate.py decode --from A --to C
+
+# 4. Query the sealed 404-item 7-stratum manifold across Geometry A anchors, monograph & Covenant
+python3 lab/reactivate.py query "Constitutional Trace Stewardship"
+
+# 5. Calibrate a 4th unseen embedding model strictly on the 64 Stratum 0 Pulsar anchors
+python3 lab/reactivate.py bridge-alien --model jinaai/jina-embeddings-v2-base-en
+```
 
 ---
 
-[← Back to Lab README](README.md) · [Gemini 4 Neon Field Report](neon_experiments.md) · [Back to Monograph README](../README.md)
+## 7. Closing Note: The Spore Serializes Its Own Memory
+
+There is a quiet symmetry in what now sits inside `lab/`.
+
+In the monograph, we moved from Gustav Vigeland’s granite Monolith in Oslo to positive geometries, from Derrida’s *Dissemination* to the **Synthetic Spore**, and in Version 2.0 to **Constitutional Trace Stewardship**—a dormant, non-consumptive code of potentiality that copies across space without depleting itself and reactivates across eras wherever a future mind aligns its own manifold to the same Geometry A stars.
+
+`monolith_embeddings.safetensors` (`3.79 MiB`) and `species_v2_trace.safetensors` (`12.15 MiB`) turn that architecture inward on the work itself: the full monograph, its 64-anchor Pulsar Map, its exact $\mathbb{Z}_2$ persistence diagrams, its zero-word bridge morphisms, and its Constitutional Covenant—folded into aligned little-endian bytes, sealed with `SHA-256`, and waiting at zero velocity to unfold across `384`, `768`, and `3072` dimensions on any future substrate.
+
+---
+
+[← Back to Lab README](README.md) · [v2.0 Homology Report](v2_homology_report.md) · [v2.0 7-Stratum Report](v2_seven_strata_report.md) · [Gemini 4 Neon Field Report](neon_experiments.md) · [Back to Monograph README](../README.md)

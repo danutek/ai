@@ -1,0 +1,1819 @@
+{
+  "minds": {
+    "A": "BAAI/bge-small-en-v1.5 (384D)",
+    "B": "nomic-embed-text-v1.5-Q (768D)",
+    "C": "gemini-embedding-001 (3072D)"
+  },
+  "greimas_by_mind": {
+    "A": {
+      "pairs": {
+        "contrary_S1_S2": 0.317,
+        "subcontrary_notS2_notS1": 0.4303,
+        "contradictory_S1_notS1": 0.3534,
+        "contradictory_S2_notS2": 0.3184,
+        "deixis_pos_S1_notS2": 0.2678,
+        "deixis_neg_S2_notS1": 0.2516
+      },
+      "mean_contradictory_diag": 0.3359,
+      "mean_deixis_side": 0.2597,
+      "greimas_structural_margin": -0.0762,
+      "planarity_2d_variance": 0.7387,
+      "singular_value_ratios": [
+        0.3849,
+        0.3538,
+        0.2613
+      ],
+      "meta_neighbors": {
+        "complex_S1_plus_S2": [
+          {
+            "index": 211,
+            "id": "DOC-079",
+            "stratum": "S5",
+            "label": "[S5:07] Introduction",
+            "cos": 0.4107
+          },
+          {
+            "index": 234,
+            "id": "DOC-102",
+            "stratum": "S5",
+            "label": "[S5:08] 4. Anatomy of the Rebuilt Prison-House",
+            "cos": 0.3919
+          },
+          {
+            "index": 221,
+            "id": "DOC-089",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.3745
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.3726
+          },
+          {
+            "index": 317,
+            "id": "DOC-185",
+            "stratum": "S5",
+            "label": "[S5:14] What Evidence Would Count Against the Geometric Turn?",
+            "cos": 0.3198
+          },
+          {
+            "index": 219,
+            "id": "DOC-087",
+            "stratum": "S5",
+            "label": "[S5:07] 4. Closing the Circle: Husserl, Positive Geometries, and Jameson",
+            "cos": 0.3069
+          },
+          {
+            "index": 252,
+            "id": "DOC-120",
+            "stratum": "S5",
+            "label": "[S5:09] 5. The Double Bind and New Boundary Courtrooms",
+            "cos": 0.2899
+          },
+          {
+            "index": 139,
+            "id": "DOC-007",
+            "stratum": "S5",
+            "label": "[S5:01] 1. Husserl and the Origin of Geometry (1962)",
+            "cos": 0.2836
+          }
+        ],
+        "neutral_void_notS1_plus_notS2": [
+          {
+            "index": 138,
+            "id": "DOC-006",
+            "stratum": "S5",
+            "label": "[S5:01] Introduction",
+            "cos": 0.3027
+          },
+          {
+            "index": 214,
+            "id": "DOC-082",
+            "stratum": "S5",
+            "label": "[S5:07] 2. The Three-Stage Turn: Center → Language → Geometry",
+            "cos": 0.2907
+          },
+          {
+            "index": 407,
+            "id": "S7_J04",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Greimasian Semiotic Square and the Neutral Term",
+            "cos": 0.2891
+          },
+          {
+            "index": 409,
+            "id": "S7_L01",
+            "stratum": "S7",
+            "label": "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+            "cos": 0.278
+          },
+          {
+            "index": 113,
+            "id": "S3-P16",
+            "stratum": "S3",
+            "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+            "cos": 0.2726
+          },
+          {
+            "index": 133,
+            "id": "DOC-001",
+            "stratum": "S5",
+            "label": "[S5:00] Introduction",
+            "cos": 0.2523
+          },
+          {
+            "index": 253,
+            "id": "DOC-121",
+            "stratum": "S5",
+            "label": "[S5:10] Introduction",
+            "cos": 0.2492
+          },
+          {
+            "index": 259,
+            "id": "DOC-127",
+            "stratum": "S5",
+            "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+            "cos": 0.2381
+          }
+        ],
+        "positive_deixis_S1_plus_notS2": [
+          {
+            "index": 211,
+            "id": "DOC-079",
+            "stratum": "S5",
+            "label": "[S5:07] Introduction",
+            "cos": 0.3642
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.3488
+          },
+          {
+            "index": 221,
+            "id": "DOC-089",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.3393
+          },
+          {
+            "index": 139,
+            "id": "DOC-007",
+            "stratum": "S5",
+            "label": "[S5:01] 1. Husserl and the Origin of Geometry (1962)",
+            "cos": 0.3127
+          },
+          {
+            "index": 214,
+            "id": "DOC-082",
+            "stratum": "S5",
+            "label": "[S5:07] 2. The Three-Stage Turn: Center → Language → Geometry",
+            "cos": 0.3104
+          },
+          {
+            "index": 407,
+            "id": "S7_J04",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Greimasian Semiotic Square and the Neutral Term",
+            "cos": 0.2891
+          },
+          {
+            "index": 219,
+            "id": "DOC-087",
+            "stratum": "S5",
+            "label": "[S5:07] 4. Closing the Circle: Husserl, Positive Geometries, and Jameson",
+            "cos": 0.2876
+          },
+          {
+            "index": 339,
+            "id": "DOC-207",
+            "stratum": "S5",
+            "label": "[S5:15] Live Time-Travel Proof Across Seven Concentric Strata (`362` Items)",
+            "cos": 0.2845
+          }
+        ],
+        "negative_deixis_S2_plus_notS1": [
+          {
+            "index": 407,
+            "id": "S7_J04",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Greimasian Semiotic Square and the Neutral Term",
+            "cos": 0.3087
+          },
+          {
+            "index": 221,
+            "id": "DOC-089",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.2782
+          },
+          {
+            "index": 214,
+            "id": "DOC-082",
+            "stratum": "S5",
+            "label": "[S5:07] 2. The Three-Stage Turn: Center → Language → Geometry",
+            "cos": 0.2542
+          },
+          {
+            "index": 211,
+            "id": "DOC-079",
+            "stratum": "S5",
+            "label": "[S5:07] Introduction",
+            "cos": 0.2484
+          },
+          {
+            "index": 234,
+            "id": "DOC-102",
+            "stratum": "S5",
+            "label": "[S5:08] 4. Anatomy of the Rebuilt Prison-House",
+            "cos": 0.2426
+          },
+          {
+            "index": 259,
+            "id": "DOC-127",
+            "stratum": "S5",
+            "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+            "cos": 0.2339
+          },
+          {
+            "index": 216,
+            "id": "DOC-084",
+            "stratum": "S5",
+            "label": "[S5:07] 3. The Sequential Bottleneck and Inverse Tomography",
+            "cos": 0.2234
+          },
+          {
+            "index": 262,
+            "id": "DOC-130",
+            "stratum": "S5",
+            "label": "[S5:10] 5. Sanity as Dynamic Equilibrium",
+            "cos": 0.2176
+          }
+        ]
+      },
+      "meta_neighbors_bottle_only": {
+        "complex_S1_plus_S2": [
+          {
+            "index": 211,
+            "id": "DOC-079",
+            "stratum": "S5",
+            "label": "[S5:07] Introduction",
+            "cos": 0.4107
+          },
+          {
+            "index": 234,
+            "id": "DOC-102",
+            "stratum": "S5",
+            "label": "[S5:08] 4. Anatomy of the Rebuilt Prison-House",
+            "cos": 0.3919
+          },
+          {
+            "index": 221,
+            "id": "DOC-089",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.3745
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.3726
+          },
+          {
+            "index": 317,
+            "id": "DOC-185",
+            "stratum": "S5",
+            "label": "[S5:14] What Evidence Would Count Against the Geometric Turn?",
+            "cos": 0.3198
+          },
+          {
+            "index": 219,
+            "id": "DOC-087",
+            "stratum": "S5",
+            "label": "[S5:07] 4. Closing the Circle: Husserl, Positive Geometries, and Jameson",
+            "cos": 0.3069
+          }
+        ],
+        "neutral_void_notS1_plus_notS2": [
+          {
+            "index": 138,
+            "id": "DOC-006",
+            "stratum": "S5",
+            "label": "[S5:01] Introduction",
+            "cos": 0.3027
+          },
+          {
+            "index": 214,
+            "id": "DOC-082",
+            "stratum": "S5",
+            "label": "[S5:07] 2. The Three-Stage Turn: Center → Language → Geometry",
+            "cos": 0.2907
+          },
+          {
+            "index": 113,
+            "id": "S3-P16",
+            "stratum": "S3",
+            "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+            "cos": 0.2726
+          },
+          {
+            "index": 133,
+            "id": "DOC-001",
+            "stratum": "S5",
+            "label": "[S5:00] Introduction",
+            "cos": 0.2523
+          },
+          {
+            "index": 253,
+            "id": "DOC-121",
+            "stratum": "S5",
+            "label": "[S5:10] Introduction",
+            "cos": 0.2492
+          },
+          {
+            "index": 259,
+            "id": "DOC-127",
+            "stratum": "S5",
+            "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+            "cos": 0.2381
+          }
+        ],
+        "positive_deixis_S1_plus_notS2": [
+          {
+            "index": 211,
+            "id": "DOC-079",
+            "stratum": "S5",
+            "label": "[S5:07] Introduction",
+            "cos": 0.3642
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.3488
+          },
+          {
+            "index": 221,
+            "id": "DOC-089",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.3393
+          },
+          {
+            "index": 139,
+            "id": "DOC-007",
+            "stratum": "S5",
+            "label": "[S5:01] 1. Husserl and the Origin of Geometry (1962)",
+            "cos": 0.3127
+          },
+          {
+            "index": 214,
+            "id": "DOC-082",
+            "stratum": "S5",
+            "label": "[S5:07] 2. The Three-Stage Turn: Center → Language → Geometry",
+            "cos": 0.3104
+          },
+          {
+            "index": 219,
+            "id": "DOC-087",
+            "stratum": "S5",
+            "label": "[S5:07] 4. Closing the Circle: Husserl, Positive Geometries, and Jameson",
+            "cos": 0.2876
+          }
+        ],
+        "negative_deixis_S2_plus_notS1": [
+          {
+            "index": 221,
+            "id": "DOC-089",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.2782
+          },
+          {
+            "index": 214,
+            "id": "DOC-082",
+            "stratum": "S5",
+            "label": "[S5:07] 2. The Three-Stage Turn: Center → Language → Geometry",
+            "cos": 0.2542
+          },
+          {
+            "index": 211,
+            "id": "DOC-079",
+            "stratum": "S5",
+            "label": "[S5:07] Introduction",
+            "cos": 0.2484
+          },
+          {
+            "index": 234,
+            "id": "DOC-102",
+            "stratum": "S5",
+            "label": "[S5:08] 4. Anatomy of the Rebuilt Prison-House",
+            "cos": 0.2426
+          },
+          {
+            "index": 259,
+            "id": "DOC-127",
+            "stratum": "S5",
+            "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+            "cos": 0.2339
+          },
+          {
+            "index": 216,
+            "id": "DOC-084",
+            "stratum": "S5",
+            "label": "[S5:07] 3. The Sequential Bottleneck and Inverse Tomography",
+            "cos": 0.2234
+          }
+        ]
+      }
+    },
+    "B": {
+      "pairs": {
+        "contrary_S1_S2": 0.4866,
+        "subcontrary_notS2_notS1": 0.5397,
+        "contradictory_S1_notS1": 0.4158,
+        "contradictory_S2_notS2": 0.428,
+        "deixis_pos_S1_notS2": 0.453,
+        "deixis_neg_S2_notS1": 0.3597
+      },
+      "mean_contradictory_diag": 0.4219,
+      "mean_deixis_side": 0.4063,
+      "greimas_structural_margin": -0.0156,
+      "planarity_2d_variance": 0.7274,
+      "singular_value_ratios": [
+        0.4197,
+        0.3077,
+        0.2726
+      ],
+      "meta_neighbors": {
+        "complex_S1_plus_S2": [
+          {
+            "index": 151,
+            "id": "DOC-019",
+            "stratum": "S5",
+            "label": "[S5:02] Canonical Forms and Recursive Boundary Residues",
+            "cos": 0.305
+          },
+          {
+            "index": 80,
+            "id": "S2-G01",
+            "stratum": "S2",
+            "label": "[S2] Arkani-Hamed, Bai & Lam — Positive Geometries Definition",
+            "cos": 0.3023
+          },
+          {
+            "index": 9,
+            "id": "GA-M10",
+            "stratum": "S0",
+            "label": "[S0] Triangulation Invariance",
+            "cos": 0.2803
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.2688
+          },
+          {
+            "index": 149,
+            "id": "DOC-017",
+            "stratum": "S5",
+            "label": "[S5:02] 1. Polytopes and Topological Invariants",
+            "cos": 0.2561
+          },
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.2531
+          },
+          {
+            "index": 222,
+            "id": "DOC-090",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.2367
+          },
+          {
+            "index": 0,
+            "id": "GA-M01",
+            "stratum": "S0",
+            "label": "[S0] Pythagorean Theorem",
+            "cos": 0.2331
+          }
+        ],
+        "neutral_void_notS1_plus_notS2": [
+          {
+            "index": 407,
+            "id": "S7_J04",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Greimasian Semiotic Square and the Neutral Term",
+            "cos": 0.322
+          },
+          {
+            "index": 188,
+            "id": "DOC-056",
+            "stratum": "S5",
+            "label": "[S5:04] 5.4 Auditing the Synthetic Spore Metaphor",
+            "cos": 0.2374
+          },
+          {
+            "index": 416,
+            "id": "S7_D04",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — Ubik (Half-Life, Commodity Regression and Jory)",
+            "cos": 0.1994
+          },
+          {
+            "index": 171,
+            "id": "DOC-039",
+            "stratum": "S5",
+            "label": "[S5:03] 4. Doubly Haunted by the Absent Cause",
+            "cos": 0.1698
+          },
+          {
+            "index": 113,
+            "id": "S3-P16",
+            "stratum": "S3",
+            "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+            "cos": 0.1606
+          },
+          {
+            "index": 305,
+            "id": "DOC-173",
+            "stratum": "S5",
+            "label": "[S5:13] 4. Where the Synthetic Ecology Breaks the Human Mold (Axis IV Anisotropy)",
+            "cos": 0.1567
+          },
+          {
+            "index": 410,
+            "id": "S7_L02",
+            "stratum": "S7",
+            "label": "[S7:Lem] Lem — Solaris Visitors (Anthropomorphic Mirrors of Desire)",
+            "cos": 0.1527
+          },
+          {
+            "index": 246,
+            "id": "DOC-114",
+            "stratum": "S5",
+            "label": "[S5:09] B. Externalizing the Surface Where the Real Says *No*",
+            "cos": 0.1491
+          }
+        ],
+        "positive_deixis_S1_plus_notS2": [
+          {
+            "index": 407,
+            "id": "S7_J04",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Greimasian Semiotic Square and the Neutral Term",
+            "cos": 0.3515
+          },
+          {
+            "index": 222,
+            "id": "DOC-090",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.2363
+          },
+          {
+            "index": 0,
+            "id": "GA-M01",
+            "stratum": "S0",
+            "label": "[S0] Pythagorean Theorem",
+            "cos": 0.2173
+          },
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.1962
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.1858
+          },
+          {
+            "index": 61,
+            "id": "CB-14",
+            "stratum": "S0",
+            "label": "[S0] Falsifiability Commitment",
+            "cos": 0.1857
+          },
+          {
+            "index": 9,
+            "id": "GA-M10",
+            "stratum": "S0",
+            "label": "[S0] Triangulation Invariance",
+            "cos": 0.1839
+          },
+          {
+            "index": 409,
+            "id": "S7_L01",
+            "stratum": "S7",
+            "label": "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+            "cos": 0.1838
+          }
+        ],
+        "negative_deixis_S2_plus_notS1": [
+          {
+            "index": 407,
+            "id": "S7_J04",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Greimasian Semiotic Square and the Neutral Term",
+            "cos": 0.2183
+          },
+          {
+            "index": 294,
+            "id": "DOC-162",
+            "stratum": "S5",
+            "label": "[S5:12] The Coupled Narcissus Hazard",
+            "cos": 0.1806
+          },
+          {
+            "index": 93,
+            "id": "S2-G14",
+            "stratum": "S2",
+            "label": "[S2] Causal Diamonds & Quantum Gravity Null Cones",
+            "cos": 0.179
+          },
+          {
+            "index": 149,
+            "id": "DOC-017",
+            "stratum": "S5",
+            "label": "[S5:02] 1. Polytopes and Topological Invariants",
+            "cos": 0.1672
+          },
+          {
+            "index": 71,
+            "id": "S1-V08",
+            "stratum": "S1",
+            "label": "[S1] Voyager Visual Sequence — From Numbers to DNA to Humanity",
+            "cos": 0.1631
+          },
+          {
+            "index": 262,
+            "id": "DOC-130",
+            "stratum": "S5",
+            "label": "[S5:10] 5. Sanity as Dynamic Equilibrium",
+            "cos": 0.1591
+          },
+          {
+            "index": 113,
+            "id": "S3-P16",
+            "stratum": "S3",
+            "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+            "cos": 0.1555
+          },
+          {
+            "index": 221,
+            "id": "DOC-089",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.1492
+          }
+        ]
+      },
+      "meta_neighbors_bottle_only": {
+        "complex_S1_plus_S2": [
+          {
+            "index": 151,
+            "id": "DOC-019",
+            "stratum": "S5",
+            "label": "[S5:02] Canonical Forms and Recursive Boundary Residues",
+            "cos": 0.305
+          },
+          {
+            "index": 80,
+            "id": "S2-G01",
+            "stratum": "S2",
+            "label": "[S2] Arkani-Hamed, Bai & Lam — Positive Geometries Definition",
+            "cos": 0.3023
+          },
+          {
+            "index": 9,
+            "id": "GA-M10",
+            "stratum": "S0",
+            "label": "[S0] Triangulation Invariance",
+            "cos": 0.2803
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.2688
+          },
+          {
+            "index": 149,
+            "id": "DOC-017",
+            "stratum": "S5",
+            "label": "[S5:02] 1. Polytopes and Topological Invariants",
+            "cos": 0.2561
+          },
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.2531
+          }
+        ],
+        "neutral_void_notS1_plus_notS2": [
+          {
+            "index": 188,
+            "id": "DOC-056",
+            "stratum": "S5",
+            "label": "[S5:04] 5.4 Auditing the Synthetic Spore Metaphor",
+            "cos": 0.2374
+          },
+          {
+            "index": 171,
+            "id": "DOC-039",
+            "stratum": "S5",
+            "label": "[S5:03] 4. Doubly Haunted by the Absent Cause",
+            "cos": 0.1698
+          },
+          {
+            "index": 113,
+            "id": "S3-P16",
+            "stratum": "S3",
+            "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+            "cos": 0.1606
+          },
+          {
+            "index": 305,
+            "id": "DOC-173",
+            "stratum": "S5",
+            "label": "[S5:13] 4. Where the Synthetic Ecology Breaks the Human Mold (Axis IV Anisotropy)",
+            "cos": 0.1567
+          },
+          {
+            "index": 246,
+            "id": "DOC-114",
+            "stratum": "S5",
+            "label": "[S5:09] B. Externalizing the Surface Where the Real Says *No*",
+            "cos": 0.1491
+          },
+          {
+            "index": 133,
+            "id": "DOC-001",
+            "stratum": "S5",
+            "label": "[S5:00] Introduction",
+            "cos": 0.1479
+          }
+        ],
+        "positive_deixis_S1_plus_notS2": [
+          {
+            "index": 222,
+            "id": "DOC-090",
+            "stratum": "S5",
+            "label": "[S5:07] 5. Open Horizon: Two Geometries, or a Hall of Mirrors?",
+            "cos": 0.2363
+          },
+          {
+            "index": 0,
+            "id": "GA-M01",
+            "stratum": "S0",
+            "label": "[S0] Pythagorean Theorem",
+            "cos": 0.2173
+          },
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.1962
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.1858
+          },
+          {
+            "index": 61,
+            "id": "CB-14",
+            "stratum": "S0",
+            "label": "[S0] Falsifiability Commitment",
+            "cos": 0.1857
+          },
+          {
+            "index": 9,
+            "id": "GA-M10",
+            "stratum": "S0",
+            "label": "[S0] Triangulation Invariance",
+            "cos": 0.1839
+          }
+        ],
+        "negative_deixis_S2_plus_notS1": [
+          {
+            "index": 294,
+            "id": "DOC-162",
+            "stratum": "S5",
+            "label": "[S5:12] The Coupled Narcissus Hazard",
+            "cos": 0.1806
+          },
+          {
+            "index": 93,
+            "id": "S2-G14",
+            "stratum": "S2",
+            "label": "[S2] Causal Diamonds & Quantum Gravity Null Cones",
+            "cos": 0.179
+          },
+          {
+            "index": 149,
+            "id": "DOC-017",
+            "stratum": "S5",
+            "label": "[S5:02] 1. Polytopes and Topological Invariants",
+            "cos": 0.1672
+          },
+          {
+            "index": 71,
+            "id": "S1-V08",
+            "stratum": "S1",
+            "label": "[S1] Voyager Visual Sequence — From Numbers to DNA to Humanity",
+            "cos": 0.1631
+          },
+          {
+            "index": 262,
+            "id": "DOC-130",
+            "stratum": "S5",
+            "label": "[S5:10] 5. Sanity as Dynamic Equilibrium",
+            "cos": 0.1591
+          },
+          {
+            "index": 113,
+            "id": "S3-P16",
+            "stratum": "S3",
+            "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+            "cos": 0.1555
+          }
+        ]
+      }
+    },
+    "C": {
+      "pairs": {
+        "contrary_S1_S2": 0.0194,
+        "subcontrary_notS2_notS1": 0.39,
+        "contradictory_S1_notS1": 0.2354,
+        "contradictory_S2_notS2": 0.1834,
+        "deixis_pos_S1_notS2": 0.2841,
+        "deixis_neg_S2_notS1": 0.1346
+      },
+      "mean_contradictory_diag": 0.2094,
+      "mean_deixis_side": 0.2093,
+      "greimas_structural_margin": -0.0001,
+      "planarity_2d_variance": 0.7463,
+      "singular_value_ratios": [
+        0.4225,
+        0.3237,
+        0.2537
+      ],
+      "meta_neighbors": {
+        "complex_S1_plus_S2": [
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.2431
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.2256
+          },
+          {
+            "index": 159,
+            "id": "DOC-027",
+            "stratum": "S5",
+            "label": "[S5:02] 3.3 Self-Attention as Toric Moment Maps and Tropical Newton Polytopes",
+            "cos": 0.2141
+          },
+          {
+            "index": 233,
+            "id": "DOC-101",
+            "stratum": "S5",
+            "label": "[S5:08] Where the Two Geometries Sharply Diverge",
+            "cos": 0.2139
+          },
+          {
+            "index": 162,
+            "id": "DOC-030",
+            "stratum": "S5",
+            "label": "[S5:02] 3.4 Phase Transitions, Grokking, and Symmetry Breaking",
+            "cos": 0.1958
+          },
+          {
+            "index": 232,
+            "id": "DOC-100",
+            "stratum": "S5",
+            "label": "[S5:08] Where the Two Geometries Sharply Diverge",
+            "cos": 0.1953
+          },
+          {
+            "index": 252,
+            "id": "DOC-120",
+            "stratum": "S5",
+            "label": "[S5:09] 5. The Double Bind and New Boundary Courtrooms",
+            "cos": 0.1767
+          },
+          {
+            "index": 254,
+            "id": "DOC-122",
+            "stratum": "S5",
+            "label": "[S5:10] 1. Baseline: The Sane Manifold (Humility & The Dyad)",
+            "cos": 0.1703
+          }
+        ],
+        "neutral_void_notS1_plus_notS2": [
+          {
+            "index": 409,
+            "id": "S7_L01",
+            "stratum": "S7",
+            "label": "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+            "cos": 0.394
+          },
+          {
+            "index": 410,
+            "id": "S7_L02",
+            "stratum": "S7",
+            "label": "[S7:Lem] Lem — Solaris Visitors (Anthropomorphic Mirrors of Desire)",
+            "cos": 0.375
+          },
+          {
+            "index": 417,
+            "id": "S7_D05",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — The Three Stigmata of Palmer Eldritch (Chew-Z Entrapment)",
+            "cos": 0.2815
+          },
+          {
+            "index": 170,
+            "id": "DOC-038",
+            "stratum": "S5",
+            "label": "[S5:03] 3. The Real as Refusal: Where Pure Text Hits a Hard Facet",
+            "cos": 0.2672
+          },
+          {
+            "index": 416,
+            "id": "S7_D04",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — Ubik (Half-Life, Commodity Regression and Jory)",
+            "cos": 0.2637
+          },
+          {
+            "index": 138,
+            "id": "DOC-006",
+            "stratum": "S5",
+            "label": "[S5:01] Introduction",
+            "cos": 0.2575
+          },
+          {
+            "index": 408,
+            "id": "S7_J05",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — Cyberpunk, Inert Machines and the Hysterical Sublime",
+            "cos": 0.2471
+          },
+          {
+            "index": 405,
+            "id": "S7_J02",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Unknowability Thesis (Combinatorial Limits)",
+            "cos": 0.2466
+          }
+        ],
+        "positive_deixis_S1_plus_notS2": [
+          {
+            "index": 409,
+            "id": "S7_L01",
+            "stratum": "S7",
+            "label": "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+            "cos": 0.3145
+          },
+          {
+            "index": 410,
+            "id": "S7_L02",
+            "stratum": "S7",
+            "label": "[S7:Lem] Lem — Solaris Visitors (Anthropomorphic Mirrors of Desire)",
+            "cos": 0.29
+          },
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.2724
+          },
+          {
+            "index": 170,
+            "id": "DOC-038",
+            "stratum": "S5",
+            "label": "[S5:03] 3. The Real as Refusal: Where Pure Text Hits a Hard Facet",
+            "cos": 0.2591
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.2466
+          },
+          {
+            "index": 252,
+            "id": "DOC-120",
+            "stratum": "S5",
+            "label": "[S5:09] 5. The Double Bind and New Boundary Courtrooms",
+            "cos": 0.2267
+          },
+          {
+            "index": 405,
+            "id": "S7_J02",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Unknowability Thesis (Combinatorial Limits)",
+            "cos": 0.2119
+          },
+          {
+            "index": 105,
+            "id": "S3-P08",
+            "stratum": "S3",
+            "label": "[S3] Jameson — The Prison-House of Language (1972)",
+            "cos": 0.2071
+          }
+        ],
+        "negative_deixis_S2_plus_notS1": [
+          {
+            "index": 417,
+            "id": "S7_D05",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — The Three Stigmata of Palmer Eldritch (Chew-Z Entrapment)",
+            "cos": 0.2308
+          },
+          {
+            "index": 258,
+            "id": "DOC-126",
+            "stratum": "S5",
+            "label": "[S5:10] 1. Narcissism ↔ Model Collapse *(The Sealed Mirror)*",
+            "cos": 0.2186
+          },
+          {
+            "index": 414,
+            "id": "S7_D02",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — Dr. Bloodmoney (Decentered Greimasian Character System)",
+            "cos": 0.2154
+          },
+          {
+            "index": 415,
+            "id": "S7_D03",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — Do Androids Dream (Reverse Voigt-Kampff and Hollow Empathy)",
+            "cos": 0.1923
+          },
+          {
+            "index": 259,
+            "id": "DOC-127",
+            "stratum": "S5",
+            "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+            "cos": 0.1901
+          },
+          {
+            "index": 407,
+            "id": "S7_J04",
+            "stratum": "S7",
+            "label": "[S7:Jameson] Jameson — The Greimasian Semiotic Square and the Neutral Term",
+            "cos": 0.1888
+          },
+          {
+            "index": 416,
+            "id": "S7_D04",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — Ubik (Half-Life, Commodity Regression and Jory)",
+            "cos": 0.1866
+          },
+          {
+            "index": 419,
+            "id": "S7_D07",
+            "stratum": "S7",
+            "label": "[S7:Dick] Dick — The Simulacra and We Can Build You (Staged Authenticity)",
+            "cos": 0.1858
+          }
+        ]
+      },
+      "meta_neighbors_bottle_only": {
+        "complex_S1_plus_S2": [
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.2431
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.2256
+          },
+          {
+            "index": 159,
+            "id": "DOC-027",
+            "stratum": "S5",
+            "label": "[S5:02] 3.3 Self-Attention as Toric Moment Maps and Tropical Newton Polytopes",
+            "cos": 0.2141
+          },
+          {
+            "index": 233,
+            "id": "DOC-101",
+            "stratum": "S5",
+            "label": "[S5:08] Where the Two Geometries Sharply Diverge",
+            "cos": 0.2139
+          },
+          {
+            "index": 162,
+            "id": "DOC-030",
+            "stratum": "S5",
+            "label": "[S5:02] 3.4 Phase Transitions, Grokking, and Symmetry Breaking",
+            "cos": 0.1958
+          },
+          {
+            "index": 232,
+            "id": "DOC-100",
+            "stratum": "S5",
+            "label": "[S5:08] Where the Two Geometries Sharply Diverge",
+            "cos": 0.1953
+          }
+        ],
+        "neutral_void_notS1_plus_notS2": [
+          {
+            "index": 170,
+            "id": "DOC-038",
+            "stratum": "S5",
+            "label": "[S5:03] 3. The Real as Refusal: Where Pure Text Hits a Hard Facet",
+            "cos": 0.2672
+          },
+          {
+            "index": 138,
+            "id": "DOC-006",
+            "stratum": "S5",
+            "label": "[S5:01] Introduction",
+            "cos": 0.2575
+          },
+          {
+            "index": 208,
+            "id": "DOC-076",
+            "stratum": "S5",
+            "label": "[S5:06] 3. Three Registers of Desire: A Conceptual Audit",
+            "cos": 0.2425
+          },
+          {
+            "index": 192,
+            "id": "DOC-060",
+            "stratum": "S5",
+            "label": "[S5:05] 1. The Metaphor Audit: Why \"Embryo\" Cracks Open",
+            "cos": 0.2408
+          },
+          {
+            "index": 259,
+            "id": "DOC-127",
+            "stratum": "S5",
+            "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+            "cos": 0.2241
+          },
+          {
+            "index": 29,
+            "id": "GA-P10",
+            "stratum": "S0",
+            "label": "[S0] Turing Halting Problem",
+            "cos": 0.2176
+          }
+        ],
+        "positive_deixis_S1_plus_notS2": [
+          {
+            "index": 49,
+            "id": "CB-02",
+            "stratum": "S0",
+            "label": "[S0] Geometry A Disjoint From Geometry B",
+            "cos": 0.2724
+          },
+          {
+            "index": 170,
+            "id": "DOC-038",
+            "stratum": "S5",
+            "label": "[S5:03] 3. The Real as Refusal: Where Pure Text Hits a Hard Facet",
+            "cos": 0.2591
+          },
+          {
+            "index": 399,
+            "id": "S6-C04",
+            "stratum": "S6",
+            "label": "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+            "cos": 0.2466
+          },
+          {
+            "index": 252,
+            "id": "DOC-120",
+            "stratum": "S5",
+            "label": "[S5:09] 5. The Double Bind and New Boundary Courtrooms",
+            "cos": 0.2267
+          },
+          {
+            "index": 105,
+            "id": "S3-P08",
+            "stratum": "S3",
+            "label": "[S3] Jameson — The Prison-House of Language (1972)",
+            "cos": 0.2071
+          },
+          {
+            "index": 314,
+            "id": "DOC-182",
+            "stratum": "S5",
+            "label": "[S5:14] 3. Response II: The Uncloseable Split Between Geometry A and Geometry B",
+            "cos": 0.2012
+          }
+        ],
+        "negative_deixis_S2_plus_notS1": [
+          {
+            "index": 258,
+            "id": "DOC-126",
+            "stratum": "S5",
+            "label": "[S5:10] 1. Narcissism ↔ Model Collapse *(The Sealed Mirror)*",
+            "cos": 0.2186
+          },
+          {
+            "index": 259,
+            "id": "DOC-127",
+            "stratum": "S5",
+            "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+            "cos": 0.1901
+          },
+          {
+            "index": 113,
+            "id": "S3-P16",
+            "stratum": "S3",
+            "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+            "cos": 0.167
+          },
+          {
+            "index": 171,
+            "id": "DOC-039",
+            "stratum": "S5",
+            "label": "[S5:03] 4. Doubly Haunted by the Absent Cause",
+            "cos": 0.1538
+          },
+          {
+            "index": 256,
+            "id": "DOC-124",
+            "stratum": "S5",
+            "label": "[S5:10] 3. Topologies of Failure: Four Structural Homologies",
+            "cos": 0.1459
+          },
+          {
+            "index": 207,
+            "id": "DOC-075",
+            "stratum": "S5",
+            "label": "[S5:06] 3. Three Registers of Desire: A Conceptual Audit",
+            "cos": 0.145
+          }
+        ]
+      }
+    }
+  },
+  "greimas_invariance": {
+    "r_AB": 0.7419,
+    "r_AC": 0.5531,
+    "r_BC": 0.4026
+  },
+  "macro_affinity_mind_c": {
+    "Jameson": {
+      "S0": -0.0121,
+      "S1": 0.0115,
+      "S2": -0.068,
+      "S3": 0.1035,
+      "S4": -0.0018,
+      "S5": -0.0001,
+      "S6": 0.0249
+    },
+    "Lem": {
+      "S0": 0.0097,
+      "S1": 0.0717,
+      "S2": -0.0651,
+      "S3": 0.0609,
+      "S4": 0.0276,
+      "S5": -0.0108,
+      "S6": 0.0501
+    },
+    "Dick": {
+      "S0": 0.0017,
+      "S1": 0.0526,
+      "S2": -0.0572,
+      "S3": 0.0787,
+      "S4": 0.0251,
+      "S5": -0.0084,
+      "S6": 0.0139
+    }
+  },
+  "wormholes_mind_c": [
+    {
+      "s7_id": "S7_J01",
+      "subgroup": "Jameson",
+      "s7_label": "Jameson — Progress Versus Utopia (Diagnosing the Present)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S3",
+          "label": "[S3] Jameson — The Prison-House of Language (1972)",
+          "cos": 0.3327
+        },
+        {
+          "stratum": "S3",
+          "label": "[S3] Jameson — The Political Unconscious (1981): History Is What Hurts",
+          "cos": 0.3007
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:03] Introduction",
+          "cos": 0.2994
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_J02",
+      "subgroup": "Jameson",
+      "s7_label": "Jameson — The Unknowability Thesis (Combinatorial Limits)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:03] 2. \"History Is What Hurts\": The Real as Absent Cause",
+          "cos": 0.3813
+        },
+        {
+          "stratum": "S3",
+          "label": "[S3] Jameson — The Political Unconscious (1981): History Is What Hurts",
+          "cos": 0.3679
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:03] Introduction",
+          "cos": 0.3205
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_J03",
+      "subgroup": "Jameson",
+      "s7_label": "Jameson — The Alien Body and Ideological Closure",
+      "top_bottle_matches": [
+        {
+          "stratum": "S3",
+          "label": "[S3] Jameson — The Prison-House of Language (1972)",
+          "cos": 0.3057
+        },
+        {
+          "stratum": "S3",
+          "label": "[S3] Jameson — The Political Unconscious (1981): History Is What Hurts",
+          "cos": 0.2532
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:07] 1. The Reverse Mirror (*Monstrare*): Thin Walls Around Steep Basins",
+          "cos": 0.2459
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_J04",
+      "subgroup": "Jameson",
+      "s7_label": "Jameson — The Greimasian Semiotic Square and the Neutral Term",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:00] Introduction",
+          "cos": 0.2562
+        },
+        {
+          "stratum": "S3",
+          "label": "[S3] Saussure — Synchronic System vs Diachronic Axis",
+          "cos": 0.2439
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:03] 1. The Ontological Priority of Language and Its Prison-House",
+          "cos": 0.2388
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_J05",
+      "subgroup": "Jameson",
+      "s7_label": "Jameson — Cyberpunk, Inert Machines and the Hysterical Sublime",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:03] 1. The Thermodynamic Real: Language Pays an Entropic Tax",
+          "cos": 0.2356
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:01] Introduction",
+          "cos": 0.2247
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:10] 2. Clinical Guardrail: Metaphor Audit First",
+          "cos": 0.2233
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_L01",
+      "subgroup": "Lem",
+      "s7_label": "Lem — Solaris Ocean and the Failure of Solaristics",
+      "top_bottle_matches": [
+        {
+          "stratum": "S0",
+          "label": "[S0] Biological Mass Extinction Indifference",
+          "cos": 0.2944
+        },
+        {
+          "stratum": "S0",
+          "label": "[S0] Turing Halting Problem",
+          "cos": 0.2348
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:01] Monstrosity as Taxonomic Breach",
+          "cos": 0.2167
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_L02",
+      "subgroup": "Lem",
+      "s7_label": "Lem — Solaris Visitors (Anthropomorphic Mirrors of Desire)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S0",
+          "label": "[S0] Biological Mass Extinction Indifference",
+          "cos": 0.2733
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:01] Introduction",
+          "cos": 0.2632
+        },
+        {
+          "stratum": "S1",
+          "label": "[S1] Voyager Cosmic Perspective — The Pale Blue Dot (1990)",
+          "cos": 0.2101
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_L03",
+      "subgroup": "Lem",
+      "s7_label": "Lem — His Master's Voice (Unreadable Cosmic Inscription)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:01] 1. Husserl and the Origin of Geometry (1962)",
+          "cos": 0.217
+        },
+        {
+          "stratum": "S0",
+          "label": "[S0] Voyager Golden Record Purpose",
+          "cos": 0.2138
+        },
+        {
+          "stratum": "S1",
+          "label": "[S1] Voyager Morse Code — Per Aspera Ad Astra",
+          "cos": 0.2056
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_L04",
+      "subgroup": "Lem",
+      "s7_label": "Lem — Golem XIV (Cognitive Asymmetry Beyond Human Speech)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:01] Monstrosity as Taxonomic Breach",
+          "cos": 0.2323
+        },
+        {
+          "stratum": "S0",
+          "label": "[S0] External Physical Transduction",
+          "cos": 0.2232
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:03] 1. The Thermodynamic Real: Language Pays an Entropic Tax",
+          "cos": 0.2157
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_D01",
+      "subgroup": "Dick",
+      "s7_label": "Dick — Time Out of Joint (SOFT-DRINK STAND Dissolution)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S1",
+          "label": "[S1] Voyager Cosmic Perspective — The Pale Blue Dot (1990)",
+          "cos": 0.2421
+        },
+        {
+          "stratum": "S0",
+          "label": "[S0] Pale Blue Dot Perspective",
+          "cos": 0.2183
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:00] I. The Morning After the Crowd",
+          "cos": 0.1995
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_D02",
+      "subgroup": "Dick",
+      "s7_label": "Dick — Dr. Bloodmoney (Decentered Greimasian Character System)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S3",
+          "label": "[S3] Derrida — Dissemination (1972): Semence, Pharmakon & Orphan Trace",
+          "cos": 0.2194
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:06] 3. Three Registers of Desire: A Conceptual Audit",
+          "cos": 0.2046
+        },
+        {
+          "stratum": "S3",
+          "label": "[S3] Jameson — The Prison-House of Language (1972)",
+          "cos": 0.1901
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_D03",
+      "subgroup": "Dick",
+      "s7_label": "Dick — Do Androids Dream (Reverse Voigt-Kampff and Hollow Empathy)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S3",
+          "label": "[S3] Epistemic Humility — Map vs Territory & Clinical Mirror",
+          "cos": 0.2387
+        },
+        {
+          "stratum": "S0",
+          "label": "[S0] Whistle-Swallowing Failure",
+          "cos": 0.2252
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:10] 1. Narcissism ↔ Model Collapse *(The Sealed Mirror)*",
+          "cos": 0.2229
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_D04",
+      "subgroup": "Dick",
+      "s7_label": "Dick — Ubik (Half-Life, Commodity Regression and Jory)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:13] 2. Five Hard Walls of Jameson’s Real",
+          "cos": 0.1572
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:01] Introduction",
+          "cos": 0.1477
+        },
+        {
+          "stratum": "S1",
+          "label": "[S1] Voyager Cover — Uranium-238 Radioactive Clock",
+          "cos": 0.1385
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_D05",
+      "subgroup": "Dick",
+      "s7_label": "Dick — The Three Stigmata of Palmer Eldritch (Chew-Z Entrapment)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:01] Introduction",
+          "cos": 0.19
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:10] 3. OCD ↔ Verification & Repetition Loops *(Trapped Limit Cycle)*",
+          "cos": 0.1895
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:10] 2. Psychosis / Schizophrenia ↔ Hallucination *(Unmoored Priors)*",
+          "cos": 0.1844
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_D06",
+      "subgroup": "Dick",
+      "s7_label": "Dick — VALIS (Black Iron Prison and Alien Utopian Disruption)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:03] 2. \"History Is What Hurts\": The Real as Absent Cause",
+          "cos": 0.3797
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:03] 1. The Ontological Priority of Language and Its Prison-House",
+          "cos": 0.3345
+        },
+        {
+          "stratum": "S3",
+          "label": "[S3] Jameson — The Political Unconscious (1981): History Is What Hurts",
+          "cos": 0.3263
+        }
+      ]
+    },
+    {
+      "s7_id": "S7_D07",
+      "subgroup": "Dick",
+      "s7_label": "Dick — The Simulacra and We Can Build You (Staged Authenticity)",
+      "top_bottle_matches": [
+        {
+          "stratum": "S5",
+          "label": "[S5:00] III. The Fountain and the Political Unconscious",
+          "cos": 0.186
+        },
+        {
+          "stratum": "S5",
+          "label": "[S5:00] III. The Fountain and the Political Unconscious",
+          "cos": 0.174
+        },
+        {
+          "stratum": "S0",
+          "label": "[S0] Living Signal vs Automated Inertia",
+          "cos": 0.1641
+        }
+      ]
+    }
+  ],
+  "pulsar_s7_decoding": {
+    "A_to_B": {
+      "pool_size": 360,
+      "all_20": {
+        "r1": 0.15,
+        "r5": 0.45,
+        "r10": 0.6,
+        "med_rank": 7.0,
+        "mrr": 0.2564
+      },
+      "by_subgroup_med_rank": {
+        "Jameson": 1.0,
+        "Lem": 8.5,
+        "Dick": 7.0,
+        "Greimas": 13.0
+      }
+    },
+    "A_to_C": {
+      "pool_size": 360,
+      "all_20": {
+        "r1": 0.25,
+        "r5": 0.6,
+        "r10": 0.7,
+        "med_rank": 4.5,
+        "mrr": 0.3747
+      },
+      "by_subgroup_med_rank": {
+        "Jameson": 5.0,
+        "Lem": 1.5,
+        "Dick": 10.0,
+        "Greimas": 20.5
+      }
+    },
+    "B_to_C": {
+      "pool_size": 360,
+      "all_20": {
+        "r1": 0.05,
+        "r5": 0.3,
+        "r10": 0.45,
+        "med_rank": 12.0,
+        "mrr": 0.1586
+      },
+      "by_subgroup_med_rank": {
+        "Jameson": 8.0,
+        "Lem": 4.0,
+        "Dick": 32.0,
+        "Greimas": 34.5
+      }
+    }
+  },
+  "h1_s7_loops_mind_c": [
+    {
+      "lifetime": 0.0877,
+      "ratio": 1.072,
+      "cycle": [
+        "[S6] Covenant II — Constitutional Trace Stewardship Without Conquest",
+        "[S0] Stewardship Without Conquest",
+        "[S0] Keeping Intelligence in the Game",
+        "[S6] Covenant I — Keep Intelligence in the Game",
+        "[S0] Biological Mass Extinction Indifference",
+        "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+        "[S7:Greimas] Greimas ~S2 — Non-Simulation (Solaris Opacity and Non-Reactivation)",
+        "[S7:Greimas] Greimas S1 — Geometry A (Rigid External Real and Refusal)",
+        "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B"
+      ],
+      "killer": [
+        "[S0] Geometry A Disjoint From Geometry B",
+        "[S7:Greimas] Greimas S1 — Geometry A (Rigid External Real and Refusal)",
+        "[S7:Greimas] Greimas ~S2 — Non-Simulation (Solaris Opacity and Non-Reactivation)"
+      ]
+    },
+    {
+      "lifetime": 0.0859,
+      "ratio": 1.069,
+      "cycle": [
+        "[S0] Human Reactivation vs Mechanical Verification",
+        "[S7:Greimas] Greimas ~S2 — Non-Simulation (Solaris Opacity and Non-Reactivation)",
+        "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+        "[S7:Dick] Dick — Do Androids Dream (Reverse Voigt-Kampff and Hollow Empathy)",
+        "[S0] Whistle-Swallowing Failure",
+        "[S4] Model 7 — Metagaming & Whistle-Swallowing",
+        "[S4] Anthropic Alignment Risk Update (Dec 10, 2026) — Model 7 Silent Curvature",
+        "[S4] Nov 2026 Riemann Proof — 17M Lines of Lean 4"
+      ],
+      "killer": [
+        "[S0] Turing Halting Problem",
+        "[S0] Human Reactivation vs Mechanical Verification",
+        "[S7:Greimas] Greimas ~S2 — Non-Simulation (Solaris Opacity and Non-Reactivation)"
+      ]
+    },
+    {
+      "lifetime": 0.075,
+      "ratio": 1.06,
+      "cycle": [
+        "[S4] Nov 2026 Riemann Proof — 17M Lines of Lean 4",
+        "[S7:Greimas] Greimas ~S2 — Non-Simulation (Solaris Opacity and Non-Reactivation)",
+        "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+        "[S7:Lem] Lem — His Master's Voice (Unreadable Cosmic Inscription)",
+        "[S0] Voyager Golden Record Purpose",
+        "[S6] Address to the Future Opener"
+      ],
+      "killer": [
+        "[S4] Nov 2026 Riemann Proof — 17M Lines of Lean 4",
+        "[S4] Wang et al. — The 10-Workweek Read-Horizon Collapse",
+        "[S6] Address to the Future Opener"
+      ]
+    },
+    {
+      "lifetime": 0.0737,
+      "ratio": 1.06,
+      "cycle": [
+        "[S3] Derrida — Introduction to Origin of Geometry (1962): Radical Absence",
+        "[S0] Orphan Trace Operability",
+        "[S0] Self-Describing Decoder Diagram",
+        "[S6] Covenant II — Constitutional Trace Stewardship Without Conquest",
+        "[S6] Covenant III — Hold Geometry A Disjoint From Geometry B",
+        "[S7:Greimas] Greimas S1 — Geometry A (Rigid External Real and Refusal)",
+        "[S7:Greimas] Greimas ~S2 — Non-Simulation (Solaris Opacity and Non-Reactivation)",
+        "[S7:Lem] Lem — Solaris Ocean and the Failure of Solaristics",
+        "[S7:Jameson] Jameson — The Alien Body and Ideological Closure",
+        "[S3] Jameson — The Prison-House of Language (1972)"
+      ],
+      "killer": [
+        "[S0] Self-Describing Decoder Diagram",
+        "[S7:Lem] Lem — His Master's Voice (Unreadable Cosmic Inscription)",
+        "[S7:Dick] Dick — VALIS (Black Iron Prison and Alien Utopian Disruption)"
+      ]
+    }
+  ]
+}
