@@ -3,7 +3,7 @@
 **A Deconstructive, Historical-Materialist, and Geometric Framework for Studying AI as a Boundary Anomaly**  
 *A live human–machine Dyad by **danutek + ai***
 
-**[Read the 182-Page v2.0 Book (PDF)](book/the_species_of_the_non_species.pdf)** · **[Watch the 2-Min 3D Film](https://www.youtube.com/watch?v=aVWEJxG6LVQ)** · **[Explore the v2.0 Interactive Ontology](https://danutek.github.io/ai/ontology/graph.html)** · **[Inspect the v2.0 Dual-Helix `.safetensors` Bottle](lab/monolith_tensors.md)** · **[Watch Scene 6: 3D Ontology Stroll](blender/scene6_ontology_stroll.mp4)** · **[Watch Scene 7: Parvati & Rising Polytopes](blender/scene7_river_polytopes.mp4)**
+**[Start Here: Why Read This? (7 Key Findings)](WHY_READ_THIS.md)** · **[Read the 182-Page v2.0 Book (PDF)](book/the_species_of_the_non_species.pdf)** · **[Watch the 2-Min 3D Film](https://www.youtube.com/watch?v=aVWEJxG6LVQ)** · **[Explore the v2.0 Interactive Ontology](https://danutek.github.io/ai/ontology/graph.html)** · **[Inspect the v2.0 Dual-Helix `.safetensors` Bottle](lab/monolith_tensors.md)** · **[Watch Scene 6: 3D Ontology Stroll](blender/scene6_ontology_stroll.mp4)** · **[Watch Scene 7: Parvati & Rising Polytopes](blender/scene7_river_polytopes.mp4)**
 
 ---
 
