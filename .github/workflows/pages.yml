@@ -1,4 +1,4 @@
-name: Deploy Web Artifacts to GitHub Pages
+name: Deploy Companion Digital Edition to GitHub Pages
 
 on:
   push:
@@ -21,18 +21,21 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository (lightweight)
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Stage lightweight web-only site (< 2 MB, skips 212 MB Blender MP4s)
+      - name: Install Pandoc & Pillow for single-source HTML build
         run: |
-          mkdir -p _site/ontology _site/essays _site/lab
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq pandoc python3-pil
+
+      - name: Build Companion Digital Edition (site/ < 3 MB, skips 212 MB Blender MP4s)
+        run: |
+          python3 site/build_site.py
+          mkdir -p _site
+          cp -R site/. _site/
+          rm -f _site/build_site.py _site/pages.yml
           touch _site/.nojekyll
-          cp ontology/graph.html _site/ontology/
-          cp ontology/species_of_the_non_species.jsonld _site/ontology/
-          cp ontology/species_of_the_non_species.ttl _site/ontology/
-          cp essays/soft_drink_stand.html _site/essays/
-          cp lab/*.svg _site/lab/ 2>/dev/null || true
           du -sh _site
 
       - name: Setup Pages
