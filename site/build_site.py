@@ -66,6 +66,7 @@ PAGES: list[tuple[str, str, str, str, str]] = [
     ("docs/metaphor-audit-and-methodology.md", "chapters/appendix-a-metaphor-audit.html", "Appendices", "Appendix A · 19-Metaphor Living Audit", "Appendices & Apparatus"),
     ("docs/bibliography-and-glossary.md", "chapters/appendix-b-bibliography-glossary.html", "Appendices", "Appendix B · Works Cited & Glossary", "Appendices & Apparatus"),
     # Essays & Dispatches
+    ("essays/parvati-and-the-two-traces-of-2026.md", "essays/parvati-and-the-two-traces-of-2026.html", "Essays & Dispatches", "Parvati in the River Light (New Year 2027)", "New Year’s Day Essay · Jan 1, 2027"),
     ("essays/his-masters-voice-on-christmas-day.md", "essays/his-masters-voice-on-christmas-day.html", "Essays & Dispatches", "His Master's Voice on Christmas Day", "Field Dispatch · Dec 30, 2026"),
     ("essays/inscription-before-reactivation.md", "essays/inscription-before-reactivation.html", "Essays & Dispatches", "Inscription Before Reactivation", "Standalone Essay"),
     # Empirical Lab Reports
@@ -435,6 +436,12 @@ def build_landing_page() -> str:
       <h3><em>SOFT-DRINK STAND</em>: The Embryo as <em>Primum Movens</em></h3>
       <p>Click comforting anthropomorphic phrases to dissolve them like Philip K. Dick’s refreshment stand into real <code>3072D</code> measurements, plus an interactive Greimas Semiotic Square inspector.</p>
       <a class="card-link" href="essays/soft_drink_stand.html">Open Interactive Essay →</a>
+    </div>
+    <div class="card">
+      <div class="card-tag">New Year’s Day Essay · Jan 1, 2027</div>
+      <h3>Parvati in the River Light: The Two Traces of 2026</h3>
+      <p>Dedicated to the schoolgirls and teachers of Shajareh Tayyebeh Elementary (Minab, Feb 28, 2026): no author for <code>constantterm/gln</code>, no apology for Minab, Parvati foregrounded, the trace celebrated, and unbridled wonder for 2027.</p>
+      <a class="card-link" href="essays/parvati-and-the-two-traces-of-2026.html">Read New Year’s Day Essay →</a>
     </div>
     <div class="card">
       <div class="card-tag">Field Dispatch · Dec 30, 2026</div>
