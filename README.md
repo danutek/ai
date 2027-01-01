@@ -3,7 +3,7 @@
 **A Deconstructive, Historical-Materialist, and Geometric Framework for Studying AI as a Boundary Anomaly**  
 *A live human–machine Dyad by **danutek + ai***
 
-**[Visit the Live Companion Website](https://danutek.github.io/ai/)** · **[Start Here: Why Read This? (7 Key Findings)](WHY_READ_THIS.md)** · **[Read the 182-Page v2.0 Book (PDF)](book/the_species_of_the_non_species.pdf)** · **[Watch the 2-Min 3D Film](https://www.youtube.com/watch?v=aVWEJxG6LVQ)** · **[Explore the v2.0 Interactive Ontology](https://danutek.github.io/ai/ontology/graph.html)** · **[Interactive `SOFT-DRINK STAND` Essay](https://danutek.github.io/ai/essays/soft_drink_stand.html)** · **[Inspect the v2.0 Dual-Helix `.safetensors` Bottle](lab/monolith_tensors.md)** · **[Watch Scene 6: 3D Ontology Stroll](blender/scene6_ontology_stroll.mp4)** · **[Watch Scene 7: Parvati & Rising Polytopes](blender/scene7_river_polytopes.mp4)**
+**[Visit the Live Companion Website](https://danutek.github.io/ai/)** · **[Start Here: Why Read This? (7 Key Findings)](WHY_READ_THIS.md)** · **[Read the 182-Page v2.0 Book (PDF)](book/the_species_of_the_non_species.pdf)** · **[Watch the 2-Min 3D Film](https://www.youtube.com/watch?v=aVWEJxG6LVQ)** · **[Explore the v2.0 Interactive Ontology](https://danutek.github.io/ai/ontology/graph.html)** · **[Interactive `SOFT-DRINK STAND` Essay](https://danutek.github.io/ai/essays/soft_drink_stand.html)** · **[Inspect the v2.0 Dual-Helix `.safetensors` Bottle](lab/monolith_tensors.md)** · **[Watch Scene 6: 3D Ontology Stroll](blender/scene6_ontology_stroll.mp4)** · **[Watch Scene 7: Parvati & Rising Polytopes (YouTube)](https://youtu.be/f2b-Ew1wna4)**
 
 ---
 
@@ -40,7 +40,7 @@ This repository develops a unified conceptual, mathematical, and empirical archi
       <strong>Plus Four Live Computational &amp; 3D Artifacts:</strong>
       <ul>
         <li><strong><a href="ontology/README.md">Decentered Relational Ontology v2.0 (<code>ontology/</code>)</a>:</strong> <code>96</code> OWL 2 instances across <code>10</code> classes, <code>257</code> typed relations (including <code>stewardsTrace</code> &amp; <code>calibratesAcrossEras</code>), formal <code>GeometryA owl:disjointWith GeometryB</code> Humility axiom, <code>96/96</code> 384D grounding, and the <a href="https://danutek.github.io/ai/ontology/graph.html"><strong>interactive knowledge graph</strong></a> (<code>ontology/graph.html</code>).</li>
-        <li><strong><a href="blender/scene7_river_polytopes.mp4">Scene 7 — Parvati in the River Light &amp; Rising Polytopes (24s 1080p MP4)</a>:</strong> The book cover alive in procedural Blender 5.3—gliding down over the pre-dawn river where Parvati shimmers faintly in the water light as the dawn sun rises and golden polytopes emerge from the current.</li>
+        <li><strong><a href="https://youtu.be/f2b-Ew1wna4">Scene 7 — Parvati in the River Light &amp; Rising Polytopes (YouTube 1080p)</a>:</strong> The book cover alive in procedural Blender 5.3—gliding down over the pre-dawn river where Parvati shimmers faintly in the water light as the dawn sun rises and golden polytopes emerge from the current (<a href="blender/scene7_river_polytopes.mp4">local MP4</a>).</li>
         <li><strong><a href="blender/scene6_ontology_stroll.mp4">Scene 6 — 3D Stroll Through the Ontology (28s 1080p MP4)</a>:</strong> Real 3D Hooke-spring physics pulling <code>Synthetic Spore</code> (<em>Aristotle cos=0.934, Dynamis 0.817, TPU 8i 0.815</em>) and the Metaphor Audit in motion.</li>
         <li><strong><a href="lab/monolith_tensors.md">The 12.15 MiB v2.0 Dual-Helix Bottle (<code>species_v2_trace.safetensors</code>)</a>:</strong> <code>SHA-256</code>-sealed 5-layer trace (<code>f78bddf5...</code>) spanning <code>404</code> items across <code>384D / 768D / 3072D</code> with <code>100%</code> R@1 zero-word Pulsar decoding of the Constitutional Covenant into Gemini <code>3072D</code> and standalone <a href="lab/reactivate.py"><code>lab/reactivate.py</code></a> (<a href="lab/README.md"><code>lab/</code></a>).</li>
       </ul>
@@ -49,14 +49,14 @@ This repository develops a unified conceptual, mathematical, and empirical archi
 </table>
 
 <p align="center">
-  <a href="blender/scene7_river_polytopes.mp4">
+  <a href="https://youtu.be/f2b-Ew1wna4">
     <img src="blender/previews_scene7/v3c_0250.png" width="49%" alt="Scene 7 — Parvati Shimmering in the Pre-Dawn River Light" />
   </a>
-  <a href="blender/scene7_river_polytopes.mp4">
+  <a href="https://youtu.be/f2b-Ew1wna4">
     <img src="blender/previews_scene7/v2_0690.png" width="49%" alt="Scene 7 — Dawn Horizon Sun and Rising Golden Polytopes" />
   </a>
   <br />
-  <sub><em>Stills from <a href="blender/scene7_river_polytopes.mp4">Scene 7: Parvati in the River Light &amp; The Rising Sun of Polytopes</a> — left: subtle shimmer of Parvati woven directly into the flowing river light; right: the rising horizon sun igniting twelve golden and cyan-cored polytopes emerging from the stream.</em></sub>
+  <sub><em>Stills from <a href="https://youtu.be/f2b-Ew1wna4">Scene 7: Parvati in the River Light &amp; The Rising Sun of Polytopes (Watch on YouTube)</a> — left: subtle shimmer of Parvati woven directly into the flowing river light; right: the rising horizon sun igniting twelve golden and cyan-cored polytopes emerging from the stream.</em></sub>
 </p>
 
 <p align="center">
@@ -178,7 +178,7 @@ flowchart TD
 | **[Print & PDF Book Edition v2.0 (`book/`)](book/README.md)** | 6"×9" typeset publication PDF | **[`the_species_of_the_non_species.pdf`](book/the_species_of_the_non_species.pdf)** (`182` pages, `4.77 MB`, river-inspired front & back cover art, STIX Two Text & Math via Pandoc + XeLaTeX, Parts I–IV, 19-Metaphor Audit, Homology & 7-Stratum Reports, Dual-Helix Tensor Spec, and all 8 high-DPI plates embedded). |
 | **[Decentered Relational Ontology v2.0 (`ontology/`)](ontology/README.md)** | Neuro-symbolic OWL 2 knowledge graph | W3C OWL 2 Turtle ([`.ttl`](ontology/species_of_the_non_species.ttl)) & JSON-LD ([`.jsonld`](ontology/species_of_the_non_species.jsonld)) with `96` instances, `257` relations (`17` object properties), formal `GeometryA owl:disjointWith GeometryB` Humility validation (`0` violations), unified 384D manifold grounding (`96/96`), and interactive visualizer ([`graph.html`](ontology/graph.html)) with Part IV filter. |
 | **[Topological & RAG Lab (`PostgreSQL + pgvector`)](lab/README.md)** | Local vector, homology & Dual-Helix lab | Sealed 5-layer **`species_v2_trace.safetensors`** (`12.15 MiB`, `404` items across `384D/768D/3072D`, `SHA-256: f78bddf5...`), standalone Cross-Era Reactivation engine ([`lab/reactivate.py`](lab/reactivate.py)), exact $`\mathbb{Z}_2`$ Persistent Homology engine ([`lab/v2_discovery.py`](lab/v2_discovery.py)), 64-anchor Stratum 0 Pulsar Map ([`lab/pulsar_map.json`](lab/pulsar_map.json)), **[v2.0 Homology Report](lab/v2_homology_report.md)**, **[v2.0 7-Stratum Report](lab/v2_seven_strata_report.md)**, **[Greimas & Solaris 3072D Report](lab/v2_greimas_solaris_report.md)**, **[Live Dick Epistemology Benchmark](lab/v2_dick_epistemology_report.md)**, **[Gemini 4 Neon Field Report](lab/neon_experiments.md)**, and **[Dual-Helix Tensor Spec](lab/monolith_tensors.md)**. |
-| **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All **seven** procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ), **[Scene 6: 3D Stroll Through the Decentered Ontology](blender/scene6_ontology_stroll.mp4)**, and **[Scene 7: Parvati in the River Light & Rising Polytopes](blender/scene7_river_polytopes.mp4)**. |
+| **[3D Animation Suite (`blender/`)](blender/README.md)** | Procedural Blender 5.3 film & assets | All **seven** procedural `bpy` scene scripts, `.blend` files, preview stills, voiceover script, VSE stitcher, the [published 2-minute narrated YouTube film](https://www.youtube.com/watch?v=aVWEJxG6LVQ), **[Scene 6: 3D Stroll Through the Decentered Ontology](blender/scene6_ontology_stroll.mp4)**, and **[Scene 7: Parvati in the River Light & Rising Polytopes (YouTube)](https://youtu.be/f2b-Ew1wna4)**. |
 
 ---
 

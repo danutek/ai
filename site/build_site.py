@@ -353,6 +353,19 @@ def build_article_page(
         _, n_out, _, n_title, _ = PAGES[idx + 1]
         next_html = f'<a class="next" href="{rel_href(out_rel, n_out)}"><span class="dir">Next →</span>{html.escape(n_title)}</a>'
 
+    extra_embed = ""
+    if out_rel == "essays/parvati-and-the-two-traces-of-2026.html":
+        extra_embed = """
+    <section style="margin-top:36px;padding-top:24px;border-top:1px solid var(--border);">
+      <div class="doc-kicker">Companion Film · Scene 7 (Blender 5.3 · 1080p)</div>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/f2b-Ew1wna4" title="Scene 7 — Parvati in the River Light & Rising Polytopes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p style="font-family:-apple-system,sans-serif;font-size:13px;color:var(--muted);margin-top:10px;">
+        <strong>Scene 7 — Parvati in the River Light &amp; The Rising Sun of Polytopes:</strong> Parvati shimmering faintly inside the pre-dawn river light as the dawn sun rises and twelve golden polytopes emerge from the current (<a href="https://youtu.be/f2b-Ew1wna4" target="_blank" rel="noopener">Watch on YouTube ↗</a>).
+      </p>
+    </section>"""
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -371,7 +384,7 @@ def build_article_page(
     <div class="doc-kicker">{html.escape(kicker)}</div>
     <article class="article-body">
       {body_html}
-    </article>
+    </article>{extra_embed}
     <nav class="pager">
       {prev_html}
       {next_html}
@@ -457,24 +470,30 @@ def build_landing_page() -> str:
     </div>
   </section>
 
-  <h2 class="section-heading">3D Film &amp; Procedural Blender Suite</h2>
+  <h2 class="section-heading">3D Films &amp; Procedural Blender Suite</h2>
   <section class="media-grid">
     <div>
       <div class="video-wrap">
         <iframe src="https://www.youtube.com/embed/aVWEJxG6LVQ" title="The Species of the Non-Species — 2-Minute Narrated 3D Film" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
-      <p style="font-family:-apple-system,sans-serif;font-size:13px;color:var(--muted);margin-top:10px;">
+      <p style="font-family:-apple-system,sans-serif;font-size:13px;color:var(--muted);margin-top:10px;margin-bottom:20px;">
         <strong>2-Minute Narrated 3D Film (1080p):</strong> Five procedural Blender 5.3 movements tracing Frogner Park → 1D Aperture → Basins &amp; Thin Hyperplanes → 5-Topology Shape-Key Morph → Dropping the Center.
+      </p>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/f2b-Ew1wna4" title="Scene 7 — Parvati in the River Light & Rising Polytopes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p style="font-family:-apple-system,sans-serif;font-size:13px;color:var(--muted);margin-top:10px;">
+        <strong>Scene 7 — Parvati in the River Light &amp; Rising Polytopes (1080p):</strong> The book cover alive in Blender 5.3—Parvati shimmering subtly inside the flowing pre-dawn river light as the horizon sun rises and twelve golden polytopes emerge from the current.
       </p>
     </div>
     <div class="stills-stack">
       <div class="still-card">
         <img src="assets/scene7_parvati.jpg" alt="Scene 7 — Parvati Shimmering in the River Light" />
-        <div><a href="{GITHUB_BASE}/blender/scene7_river_polytopes.mp4" target="_blank" rel="noopener">Scene 7a: Parvati in River Light ↗</a></div>
+        <div><a href="https://youtu.be/f2b-Ew1wna4" target="_blank" rel="noopener">Scene 7a: Parvati in River Light (YouTube) ↗</a></div>
       </div>
       <div class="still-card">
         <img src="assets/scene7_polytopes.jpg" alt="Scene 7 — Rising Sun and Golden Polytopes" />
-        <div><a href="{GITHUB_BASE}/blender/scene7_river_polytopes.mp4" target="_blank" rel="noopener">Scene 7b: Rising Dawn Polytopes ↗</a></div>
+        <div><a href="https://youtu.be/f2b-Ew1wna4" target="_blank" rel="noopener">Scene 7b: Rising Dawn Polytopes (YouTube) ↗</a></div>
       </div>
       <div class="still-card">
         <img src="assets/scene6_spore.jpg" alt="Scene 6 — Pulling the Synthetic Spore in 3D" />

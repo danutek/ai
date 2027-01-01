@@ -122,6 +122,7 @@ Combines an opening title card, all five 1080p scenes gently speed-matched (`78%
 
 ## Scene 7: Parvati in the River Light & The Rising Sun of Polytopes *(Book Cover Alive in 3D)*
 
+* **Watch on YouTube:** **[Scene 7: Parvati in the River Light & Rising Polytopes (1080p)](https://youtu.be/f2b-Ew1wna4)**
 * **Ready-to-Open Scene:** [`scene7_river_polytopes.blend`](scene7_river_polytopes.blend)
 * **Rendered 1080p MP4 (`24s` / 720 frames @ 30 fps):** [`scene7_river_polytopes.mp4`](scene7_river_polytopes.mp4)
 * **Procedural Generator Script:** [`build_scene7_river_polytopes.py`](build_scene7_river_polytopes.py)
