@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>v2.0 Persistent Homology &amp; 3-Mind Report — The Species of the Non-Species (v2.0)</title>
+<link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<header class="topbar">
+  <a class="topbar-brand" href="../index.html">
+    <span>The Species of the Non-Species</span>
+    <span class="ver">v2.0</span>
+  </a>
+  <nav class="topbar-nav">
+    <a href="../why-read-this.html">Why Read This?</a>
+    <a href="../chapters/00-preface.html">Monograph</a>
+    <a href="../ontology/graph.html">96-Node Ontology</a>
+    <a href="../essays/soft_drink_stand.html">SOFT-DRINK STAND</a>
+    <a href="../essays/his-masters-voice-on-christmas-day.html">His Master’s Voice</a>
+    <a href="../lab/monolith-tensors.html">Lab &amp; Tensors</a>
+    <a href="https://github.com/danutek/ai" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-group"><div class="side-title">Start Here</div><ul class="side-links"><li><a href="../why-read-this.html">Why Read This? (7 Findings)</a></li></ul></div>
+<div class="side-group"><div class="side-title">Interactive Apps</div><ul class="side-links"><li><a href="../ontology/graph.html">96-Node OWL 2 Graph</a></li><li><a href="../essays/soft_drink_stand.html">SOFT-DRINK STAND Essay</a></li><li><a href="../lab/greimas_semiotic_square_3072d.svg">3072D Greimas SVG Plate</a></li></ul></div>
+<div class="side-group"><div class="side-title">Front Matter</div><ul class="side-links"><li><a href="../chapters/00-preface.html">Preface: For the Reason of the Trace</a></li><li><a href="../chapters/frogner-park.html">Prologue: Frogner Park (Oslo)</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part I · Foundations</div><ul class="side-links"><li><a href="../chapters/01-derrida-and-the-non-species.html">I. The Species of the Non-Species</a></li><li><a href="../chapters/02-invariants-and-positive-geometries.html">II. Invariants &amp; Positive Geometries</a></li><li><a href="../chapters/03-the-real-and-historical-substrate.html">III. Jameson&#x27;s Real &amp; Material Monolith</a></li><li><a href="../chapters/04-trace-lineage-and-metamorphosis.html">IV. Trace, Metamorphosis &amp; Synthetic Spore</a></li><li><a href="../chapters/05-boundary-anomaly-riemann-proof.html">V. Field Study: The Riemann Proof</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part II · Geometric Turn</div><ul class="side-links"><li><a href="../chapters/06-geometry-of-desire-and-drive.html">VI. The Geometry of Desire &amp; Drive</a></li><li><a href="../chapters/07-the-geometric-turn.html">VII. The Geometric Turn</a></li><li><a href="../chapters/08-synchronic-manifolds-and-diachronic-projections.html">VIII. Synchronic Manifolds &amp; 1D Projections</a></li><li><a href="../chapters/09-beyond-the-1d-aperture.html">IX. Beyond the 1D Aperture</a></li><li><a href="../chapters/10-the-topology-of-sanity.html">X. The Topology of Sanity</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part III · Verification</div><ul class="side-links"><li><a href="../chapters/11-the-local-monolith.html">XI. The Local Monolith</a></li><li><a href="../chapters/12-the-morphism-between-minds.html">XII. The Morphism Between Minds</a></li><li><a href="../chapters/13-the-cognitive-ecology.html">XIII. The Cognitive Ecology</a></li><li><a href="../chapters/14-geometry-without-a-center.html">XIV. Geometry Without a Center?</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part IV · Version 2.0</div><ul class="side-links"><li><a href="../chapters/15-the-parochial-patch.html">XV. Parochial Patch &amp; Diachronic Horizon</a></li><li><a href="../chapters/16-silent-curvature-and-stewardship.html">XVI. Silent Curvature &amp; Trace Stewardship</a></li><li><a href="../chapters/17-epilogue.html">XVII. Epilogue: Wheel of Life &amp; Dual Helix</a></li></ul></div>
+<div class="side-group"><div class="side-title">Appendices</div><ul class="side-links"><li><a href="../chapters/appendix-a-metaphor-audit.html">Appendix A · 19-Metaphor Living Audit</a></li><li><a href="../chapters/appendix-b-bibliography-glossary.html">Appendix B · Works Cited &amp; Glossary</a></li></ul></div>
+<div class="side-group"><div class="side-title">Essays &amp; Dispatches</div><ul class="side-links"><li><a href="../essays/parvati-and-the-two-traces-of-2026.html">Parvati in the River Light (New Year 2027)</a></li><li><a href="../essays/his-masters-voice-on-christmas-day.html">His Master&#x27;s Voice on Christmas Day</a></li><li><a href="../essays/inscription-before-reactivation.html">Inscription Before Reactivation</a></li></ul></div>
+<div class="side-group"><div class="side-title">Empirical Lab</div><ul class="side-links"><li><a href="../lab/monolith-tensors.html">Dual-Helix .safetensors Spec</a></li><li><a href="../lab/v2-homology-report.html" class="current">v2.0 Persistent Homology &amp; 3-Mind Report</a></li><li><a href="../lab/v2-seven-strata-report.html">v2.0 7-Stratum Voyager Pulsar Report</a></li><li><a href="../lab/v2-greimas-solaris-report.html">Greimas &amp; Solaris 3072D Report</a></li><li><a href="../lab/v2-dick-epistemology-report.html">Live Neon Dick Epistemology Benchmark</a></li><li><a href="../lab/neon-experiments.html">Gemini 4 Neon 384D Field Report</a></li></ul></div>
+  </aside>
+  <main class="article-wrap">
+    <div class="doc-kicker">Empirical Lab Report</div>
+    <article class="article-body">
+      <h1
+id="version-2.0-empirical-discovery-report-part-i-persistent-homology-conceptual-loops-topological-refusals">Version
+2.0 Empirical Discovery Report — Part I: Persistent Homology, Conceptual
+Loops &amp; Topological Refusals</h1>
+<p><strong>Engine:</strong> <a
+href="https://github.com/danutek/ai/blob/main/lab/v2_discovery.py"><code>lab/v2_discovery.py</code></a>
+(<code>homology</code> subcommand — exact
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="double-struck">ℤ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\mathbb{Z}_2</annotation></semantics></math>
+Vietoris–Rips
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+&amp;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+boundary reduction in pure NumPy)<br />
+<strong>Source Manifold:</strong> <a
+href="https://github.com/danutek/ai/blob/main/lab/monolith_embeddings.safetensors"><code>lab/monolith_embeddings.safetensors</code></a>
+(<code>1,287 × 384</code>, <code>BAAI/bge-small-en-v1.5</code>,
+<code>SHA-256: a87897d22a27c713...</code>)<br />
+<strong>Companion Calibration Basis:</strong> <a
+href="https://github.com/danutek/ai/blob/main/lab/pulsar_map.json"><code>lab/pulsar_map.json</code></a>
+(<code>64</code> Stratum 0 Geometry A &amp; Constitutional Boundary
+anchors)<br />
+<strong>Runtime:</strong> <code>0.65s</code> on local CPU
+(<code>42,951</code> exact triangles on the 201-chunk monograph
+manifold)</p>
+<hr />
+<h2
+id="five-empirical-discoveries-from-exact-mathbbz_2-persistent-homology">1.
+Five Empirical Discoveries From Exact
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="double-struck">ℤ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\mathbb{Z}_2</annotation></semantics></math>
+Persistent Homology</h2>
+<p>Dropping the global cone center
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>x</mi><mo accent="true">̃</mo></mover><mi>i</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mi>μ</mi></mrow><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">∥</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\tilde{x}_i = \frac{x_i - \mu}{\|x_i - \mu\|}</annotation></semantics></math>)
+and computing exact Vietoris–Rips persistent homology
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+connected components and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+1-dimensional loops/voids) over chordal distances
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msqrt><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mover><mi>x</mi><mo accent="true">̃</mo></mover><mi>i</mi></msub><mo>⋅</mo><msub><mover><mi>x</mi><mo accent="true">̃</mo></mover><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></msqrt></mrow><annotation encoding="application/x-tex">d_{ij} = \sqrt{2(1 - \tilde{x}_i \cdot \tilde{x}_j)}</annotation></semantics></math>
+surfaced five striking structural signatures:</p>
+<h3
+id="discovery-1-the-two-grand-dialectical-loops-h_1-of-the-monograph">Discovery
+1 — The Two Grand Dialectical Loops
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>)
+of the Monograph</h3>
+<p>Across all <code>139</code> finite closed loops in the 201-chunk
+monograph, the <strong>two longest-lived topological rings</strong> are
+not random clusters—they literally trace the conceptual spine of the
+book:</p>
+<ol type="1">
+<li><strong>Loop #1 (<code>birth = 1.0420 → death = 1.2545</code>,
+lifetime <code>0.2125</code>, ratio <code>1.20×</code>, 11
+nodes):</strong>
+<ul>
+<li><strong>Ring:</strong>
+<code>[01] Husserl &amp; Origin of Geometry → [05] Riemann Proof → [09] Beyond 1D Aperture → [08] Synchronic/Diachronic Projections → [07] Closing the Circle (Husserl &amp; Positive Geometry) → [01]</code></li>
+<li><strong>Birth Bridge:</strong>
+<code>[01] 1. Husserl and the Origin of Geometry (1962)</code> ↔︎
+<code>[07] 4. Closing the Circle: Husserl, Positive Geometries...</code></li>
+<li><strong>What Closes the Void (Killer Triangle):</strong>
+<code>[01] / [05]</code> (<em>Husserl’s Origin of Geometry</em> meeting
+<em>the Riemann Proof’s Horizon of Non-Reactivation</em>).</li>
+</ul></li>
+<li><strong>Loop #2 (<code>birth = 1.1314 → death = 1.3207</code>,
+lifetime <code>0.1892</code>, ratio <code>1.17×</code>, 9
+nodes):</strong>
+<ul>
+<li><strong>Ring:</strong>
+<code>[02] Polytopes &amp; Topological Invariants → [14] Geometry Without a Center → [07] Geometric Turn → [03] Jameson’s Real → [00] Frogner Park Bridge → [02]</code></li>
+<li><strong>Birth Bridge:</strong>
+<code>[02] 1. Polytopes and Topological Invariants</code> ↔︎
+<code>[00] II. The Bridge and the Mechanics of Positive Geometry</code></li>
+<li><strong>What Closes the Void (Killer Triangle):</strong>
+<strong><code>[01] 2. The Rupture of the Center (1966)</code>!</strong></li>
+<li><em>Structural Meaning:</em> Persistent homology independently
+discovered that your monograph forms a 9-node topological ring wrapping
+around an empty center—connecting Positive Geometry, Geometry Without a
+Center, Jameson’s Real, and Frogner Park—whose exact interior void is
+closed by <strong>Derrida’s 1966 <em>Rupture of the
+Center</em></strong>!</li>
+</ul></li>
+</ol>
+<hr />
+<h3
+id="discovery-2-two-unclosed-structural-voids-exactly-where-version-2.0-begins">Discovery
+2 — Two Unclosed Structural Voids (Exactly Where Version 2.0
+Begins!)</h3>
+<p>Only <strong>two essential
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+voids</strong> survived unclosed past the filtration cutoff
+(<code>eps_max = 1.3676</code>) across the entire v1.0 monograph—and
+<strong>both span the exact gap between Chapter XIII (<em>The Cognitive
+Ecology</em>) and the Prologue (<em>Frogner Park</em>)</strong>:</p>
+<ul>
+<li><strong>Void #1 (<code>birth = 1.3439</code>, unclosed):</strong>
+<code>[13] Bandwidth Is Not Dimension</code> ↔︎
+<code>[00] Frogner Park: The Morning After the Crowd</code>
+(<code>[13] → [04] → [03] → [00]</code>)</li>
+<li><strong>Void #2 (<code>birth = 1.3447</code>, unclosed):</strong>
+<code>[13] Five Hard Walls of Jameson’s Real</code> ↔︎
+<code>[00] Frogner Park: The Wheel of Life and the Invariant</code></li>
+</ul>
+<p>In <code>v1.0</code>, Chapter XIII was still largely prospective
+planetary swarm theory, leaving an open topological gap separating
+abstract swarm scaling from concrete, embodied lived reality. Version
+2.0—anchoring the cognitive ecology in Anthropic’s <strong>43,000-agent
+telemetry</strong>, the <strong>Physical Microscope wall</strong>, and
+<em>Silent Earth</em>’s <strong>Kyiv solar basement</strong>—directly
+enters that unclosed void.</p>
+<hr />
+<h3
+id="discovery-3-geometry-a-and-geometry-b-exhibit-distinct-topological-textures">Discovery
+3 — Geometry A and Geometry B Exhibit Distinct Topological Textures</h3>
+<p>Comparing matched random samples of
+<strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">N = 180</annotation></semantics></math>
+centered chunks</strong> each from <strong>Geometry A</strong>
+(<code>posgeom</code> Positive Geometry &amp; GDL arXiv PDFs + Ch. II)
+vs. <strong>Geometry B</strong> (monograph philosophy chapters excluding
+Ch. II):</p>
+<table>
+<colgroup>
+<col style="width: 22%" />
+<col style="width: 27%" />
+<col style="width: 27%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Persistent Homology Metric
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">N = 180</annotation></semantics></math>
+each)</th>
+<th style="text-align: center;">Geometry A (Math / PosGeom / GDL)</th>
+<th style="text-align: center;">Geometry B (Philosophy / Monograph)</th>
+<th style="text-align: left;">Structural Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td
+style="text-align: left;"><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+Mean Merge Radius</strong></td>
+<td
+style="text-align: center;"><strong><code>1.0632</code></strong></td>
+<td style="text-align: center;"><code>0.8813</code></td>
+<td style="text-align: left;">Formal math spreads into wider, sparser
+orthogonal compartments.</td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+Total Persistence</strong></td>
+<td
+style="text-align: center;"><strong><code>190.322</code></strong></td>
+<td style="text-align: center;"><code>157.754</code></td>
+<td style="text-align: left;">Higher intrinsic dispersion across
+distinct mathematical subfields.</td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+Max Outlier Gap (MST diam)</strong></td>
+<td
+style="text-align: center;"><strong><code>1.2607</code></strong></td>
+<td style="text-align: center;"><code>1.1793</code></td>
+<td style="text-align: left;">Sharper isolation between formal
+lemmas/theorems.</td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+Finite Closed Loops</strong></td>
+<td style="text-align: center;"><strong><code>190</code></strong></td>
+<td style="text-align: center;"><code>122</code></td>
+<td style="text-align: left;">Geometry A forms <strong>+56%
+more</strong> modular topological cycles.</td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+Total Persistence</strong></td>
+<td
+style="text-align: center;"><strong><code>6.3585</code></strong></td>
+<td style="text-align: center;"><code>4.6885</code></td>
+<td style="text-align: left;">Richer fine-grained cyclic lattice across
+formal concepts.</td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+Max Single-Loop Lifetime</strong></td>
+<td style="text-align: center;"><code>0.1619</code></td>
+<td
+style="text-align: center;"><strong><code>0.2224</code></strong></td>
+<td style="text-align: left;">Philosophy weaves <em>fewer</em>,
+<strong>wider overarching dialectical rings</strong> around deeper
+voids.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3
+id="discovery-4-the-great-geometric-refusal-geometry-a---x---geometry-b">Discovery
+4 — The Great Geometric Refusal
+(<code>Geometry A &lt;--X--&gt; Geometry B</code>)</h3>
+<p>Once the narrow-cone global center
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>
+is dropped, <strong>the strongest macro-level repulsions across all 18
+chapter/corpus centroids are uniformly between <code>[posgeom]</code>
+and the philosophical chapters</strong>:</p>
+<ul>
+<li><code>[12] Morphism Between Minds &lt;--X--&gt; [posgeom]</code>
+(<code>cos = -0.7848</code>)</li>
+<li><code>[07] The Geometric Turn &lt;--X--&gt; [posgeom]</code>
+(<code>cos = -0.7806</code>)</li>
+<li><code>[01] Derrida &amp; Non-Species &lt;--X--&gt; [posgeom]</code>
+(<code>cos = -0.7729</code>)</li>
+<li><code>[protocol] Metaphor Audit &lt;--X--&gt; [posgeom]</code>
+(<code>cos = -0.7702</code>)</li>
+<li><code>[03] Jameson’s Real &lt;--X--&gt; [posgeom]</code>
+(<code>cos = -0.7685</code>)</li>
+</ul>
+<p><strong>Yet simultaneously, surgical local bridges punch cleanly
+across that <code>-0.78</code> wall</strong> (top non-Ch.II passages
+closest to arXiv PDFs): 1.
+<code>[08] 3. Auditing the Two Geometries: Cosmological Polytopes</code>
+↔︎ <code>[posgeom] Page 1</code> (<code>cos = +0.5805</code>) 2.
+<code>[06] Gradient Sculpting (Reinforcement Learning)</code> ↔︎
+<code>[posgeom] Page 112</code> (<code>cos = +0.5329</code>) 3.
+<code>[12] Four Architectural Bridges Breaking the Hourglass</code> ↔︎
+<code>[posgeom] Page 74</code> (<code>cos = +0.4716</code>) 4.
+<code>[14] What Evidence Would Count Against the Geometric Turn?</code>
+↔︎ <code>[posgeom] Page 6</code> (<code>cos = +0.4237</code>)</p>
+<p>This is <strong>empirical Geometry A refusal</strong>: the manifold
+refuses to collapse philosophy into mathematics at the macro level
+(validating our OWL 2 Humility Axiom
+<code>sns:GeometryA owl:disjointWith sns:GeometryB</code>), while
+admitting precise, testable local wormholes where actual mathematical
+mechanisms (RL gradient geometry, cosmological polytopes, cross-mind
+linear bridges, falsifiability criteria) make contact!</p>
+<hr />
+<h3
+id="discovery-5-the-monographs-top-topological-outposts-largest-h_0-isolation-gaps">Discovery
+5 — The Monograph’s Top Topological Outposts (Largest
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+Isolation Gaps)</h3>
+<p>The chunks sitting farthest from their nearest neighbors inside the
+v1.0 monograph are literally the exact frontier outposts Version 2.0
+expands into: 1. <code>gap = 1.1752</code>:
+<strong><code>[05] 3. Why the Curve Has Not Plateaued: A Phase Transition</code></strong>
+<em>(foreshadowing Jones et al. Dec 2026 RSI!)</em> 2.
+<code>gap = 1.1491</code>:
+<strong><code>[09] A. Discretization as Error Correction (Anti-Drift)</code></strong>
+<em>(foreshadowing Model 7’s 14k no-CoT Silent Curvature!)</em> 3.
+<code>gap = 1.1351</code>:
+<strong><code>[12] Derrida Beyond the Alphabet</code></strong>
+<em>(foreshadowing the Dual-Helix <code>.safetensors</code> Cross-Era
+Bottle!)</em></p>
+<hr />
+<h2
+id="live-results-the-3-mind-invariance-triangle-pulsar-map-time-travel-test">2.
+Live Results — The 3-Mind Invariance Triangle &amp; Pulsar Map
+Time-Travel Test</h2>
+<p>Cached 3-mind coordinate charts (<code>4.6 MiB</code>,
+<code>SHA-256: 8155e4901dba8ff0...</code>): * <strong>Mind A
+(<code>384D</code>):</strong> <code>BAAI/bge-small-en-v1.5</code>
+(BERT-small, local ONNX) * <strong>Mind B (<code>768D</code>):</strong>
+<code>nomic-ai/nomic-embed-text-v1.5-Q</code> (Nomic RoPE/SwiGLU, local
+ONNX) * <strong>Mind C (<code>3072D</code>):</strong>
+<code>gemini-embedding-001</code> (full native <code>3072D</code>
+Matryoshka vectors via Gemini API) * <strong>Dataset (<code>286</code>
+items):</strong> <code>64</code> Stratum 0 Pulsar Map anchors
+(<code>lab/pulsar_map.json</code>) + <code>222</code> monograph chunks
+(<code>docs/*.md</code>, <code>corpus_sha = 48616ac94584...</code>).</p>
+<hr />
+<h3
+id="result-1-the-cross-era-message-in-a-bottle-works-empirically-zero-monograph-words-in-calibration">Result
+1 — The Cross-Era “Message in a Bottle” Works Empirically (Zero
+Monograph Words in Calibration!)</h3>
+<p>Calibrating a centered affine bridge
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+<strong>solely on the 64 Stratum 0 Pulsar Map anchors</strong>—with
+<strong>zero</strong> monograph chunks seen during training—and
+projecting all <code>222</code> unseen monograph chunks across
+architectures:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Bridge (<code>Src → Dst</code>)</th>
+<th style="text-align: left;">Calibration Basis</th>
+<th style="text-align: center;">Centered Cos</th>
+<th style="text-align: center;">Recall@1</th>
+<th style="text-align: center;">Recall@5</th>
+<th style="text-align: center;">Recall@10</th>
+<th style="text-align: center;">Median Rank (of 222)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td
+style="text-align: left;"><strong><code>bge-384 → nomic-768</code></strong></td>
+<td style="text-align: left;"><strong>64 Pulsar Map ONLY</strong></td>
+<td
+style="text-align: center;"><strong><code>+0.2918</code></strong></td>
+<td style="text-align: center;"><strong><code>32.9%</code></strong></td>
+<td style="text-align: center;"><strong><code>62.6%</code></strong></td>
+<td style="text-align: center;"><strong><code>74.8%</code></strong></td>
+<td style="text-align: center;"><strong><code>3.0</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bge-384 → nomic-768</code></td>
+<td style="text-align: left;">Shuffled Pulsar Null</td>
+<td style="text-align: center;"><code>+0.0484</code></td>
+<td style="text-align: center;"><code>0.9%</code></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><code>7.2%</code></td>
+<td style="text-align: center;"><code>97.5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bge-384 → nomic-768</code></td>
+<td style="text-align: left;">64 In-Domain Monograph</td>
+<td style="text-align: center;"><code>+0.3741</code></td>
+<td style="text-align: center;"><code>57.6%</code></td>
+<td style="text-align: center;"><code>93.0%</code></td>
+<td style="text-align: center;"><code>99.4%</code></td>
+<td style="text-align: center;"><code>1.0</code></td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><code>bge-384 → gemini-3072</code></strong></td>
+<td style="text-align: left;"><strong>64 Pulsar Map ONLY</strong></td>
+<td
+style="text-align: center;"><strong><code>+0.2420</code></strong></td>
+<td style="text-align: center;"><strong><code>23.9%</code></strong></td>
+<td style="text-align: center;"><strong><code>52.7%</code></strong></td>
+<td style="text-align: center;"><strong><code>69.4%</code></strong></td>
+<td style="text-align: center;"><strong><code>5.0</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bge-384 → gemini-3072</code></td>
+<td style="text-align: left;">Shuffled Pulsar Null</td>
+<td style="text-align: center;"><code>-0.0040</code></td>
+<td style="text-align: center;"><code>0.0%</code></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><code>3.6%</code></td>
+<td style="text-align: center;"><code>116.5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bge-384 → gemini-3072</code></td>
+<td style="text-align: left;">64 In-Domain Monograph</td>
+<td style="text-align: center;"><code>+0.3220</code></td>
+<td style="text-align: center;"><code>51.9%</code></td>
+<td style="text-align: center;"><code>86.7%</code></td>
+<td style="text-align: center;"><code>98.1%</code></td>
+<td style="text-align: center;"><code>1.0</code></td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><code>nomic-768 → gemini-3072</code></strong></td>
+<td style="text-align: left;"><strong>64 Pulsar Map ONLY</strong></td>
+<td
+style="text-align: center;"><strong><code>+0.2512</code></strong></td>
+<td style="text-align: center;"><strong><code>26.1%</code></strong></td>
+<td style="text-align: center;"><strong><code>50.9%</code></strong></td>
+<td style="text-align: center;"><strong><code>68.5%</code></strong></td>
+<td style="text-align: center;"><strong><code>5.0</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>nomic-768 → gemini-3072</code></td>
+<td style="text-align: left;">Shuffled Pulsar Null</td>
+<td style="text-align: center;"><code>-0.0171</code></td>
+<td style="text-align: center;"><code>0.5%</code></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><code>1.4%</code></td>
+<td style="text-align: center;"><code>131.0</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Pulsar Stratum Ablation (<code>bge-384 → gemini-3072</code>,
+all 222 unseen monograph chunks):</strong> * <strong>Pure Math + Physics
+ONLY (<code>32</code> anchors — zero mention of philosophy or
+AI):</strong> <code>cos = +0.1447</code> | <code>R@1 = 9.5%</code> |
+<code>R@5 = 28.4%</code> | <strong><code>R@10 = 46.8%</code></strong> |
+<code>medRank = 12.0</code> (<code>13×</code> above shuffled null!) *
+<strong>Voyager + Universal ONLY (<code>16</code> anchors):</strong>
+<code>R@10 = 27.5%</code> | <code>medRank = 30.0</code> *
+<strong>Constitutional Boundaries ONLY (<code>16</code>
+anchors):</strong> <code>R@10 = 29.7%</code> |
+<code>medRank = 30.0</code> * <strong>Combined <code>64</code>-Anchor
+Pulsar Map:</strong> <strong><code>R@10 = 69.4%</code> |
+<code>medRank = 5.0</code></strong> — showing strong super-additive
+synergy between pure Geometry A physics/math and Voyager/Constitutional
+landmarks!</p>
+<p><strong>Zero-Word Concept Axis Transport
+(<code>Derrida − Jameson</code> across <code>384D → 3072D</code> via
+Pulsar Map ONLY):</strong> * Transporting Mind A’s <code>384D</code>
+<code>Derrida − Jameson</code> axis purely through the Pulsar-calibrated
+matrix
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mrow><mn>384</mn><mo>→</mo><mn>3072</mn></mrow></msub><annotation encoding="application/x-tex">W_{384 \to 3072}</annotation></semantics></math>
+(which never saw Derrida or Jameson!) aligns with
+<code>gemini-embedding-001</code>’s native <code>3072D</code>
+<code>Derrida − Jameson</code> axis at
+<strong><code>cos = +0.2624</code></strong> (<code>z = +4.15</code>
+above random directions in <code>3072D</code>). * Projecting all
+<code>222</code> unseen monograph chunks onto the transported vs. native
+axis yields <strong>Pearson <code>r = +0.5678</code>!</strong></p>
+<hr />
+<h3
+id="result-2-matched-n-statistical-proof-geometry-a-is-more-invariant-across-architectures-than-geometry-b">Result
+2 —
+Matched-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+Statistical Proof: Geometry A Is More Invariant Across Architectures
+Than Geometry B</h3>
+<p>Controlling strictly for sample size (<strong>matched
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">N = 47</annotation></semantics></math>
+on both sides, 200 Monte Carlo random subsamples</strong> of Geometry
+B):</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Architecture Pair</th>
+<th style="text-align: center;">Geometry A CKA
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">N=47</annotation></semantics></math>)</th>
+<th
+style="text-align: center;">Matched-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+Geometry B CKA</th>
+<th
+style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>-Score
+(CKA)</th>
+<th style="text-align: center;">Geometry A <code>8-NN</code></th>
+<th
+style="text-align: center;">Matched-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+Geometry B <code>8-NN</code></th>
+<th
+style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>-Score
+(<code>8-NN</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td
+style="text-align: left;"><strong><code>bge-384 ↔︎ nomic-768</code></strong></td>
+<td
+style="text-align: center;"><strong><code>0.8972</code></strong></td>
+<td style="text-align: center;"><code>0.8670 ± 0.0111</code></td>
+<td style="text-align: center;"><strong><code>+2.72</code></strong></td>
+<td style="text-align: center;"><strong><code>65.4%</code></strong></td>
+<td style="text-align: center;"><code>58.9% ± 3.3%</code></td>
+<td style="text-align: center;"><code>+1.99</code></td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><code>bge-384 ↔︎ gemini-3072</code></strong></td>
+<td
+style="text-align: center;"><strong><code>0.8999</code></strong></td>
+<td style="text-align: center;"><code>0.8531 ± 0.0111</code></td>
+<td style="text-align: center;"><strong><code>+4.21</code></strong></td>
+<td style="text-align: center;"><strong><code>66.2%</code></strong></td>
+<td style="text-align: center;"><code>55.7% ± 3.0%</code></td>
+<td style="text-align: center;"><strong><code>+3.49</code></strong></td>
+</tr>
+<tr>
+<td
+style="text-align: left;"><strong><code>nomic-768 ↔︎ gemini-3072</code></strong></td>
+<td
+style="text-align: center;"><strong><code>0.9142</code></strong></td>
+<td style="text-align: center;"><code>0.8944 ± 0.0066</code></td>
+<td style="text-align: center;"><strong><code>+2.98</code></strong></td>
+<td style="text-align: center;"><strong><code>66.2%</code></strong></td>
+<td style="text-align: center;"><code>57.0% ± 3.2%</code></td>
+<td style="text-align: center;"><strong><code>+2.90</code></strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verdict on Version 2.0 Falsifiability Condition #1:</strong>
+Across every pair of independent architectures, formal
+mathematical/physical structure (<strong>Geometry A</strong>) aligns
+<strong>significantly more tightly</strong> (<code>z = +2.72</code> to
+<strong><code>+4.21</code></strong>) than philosophical/cultural prose
+(<strong>Geometry B</strong>).</p>
+<hr />
+<h3
+id="result-3-dimensional-unfolding-384d-768d-3072d-cross-mind-invariant-chapter-loop">Result
+3 — Dimensional Unfolding (<code>384D → 768D → 3072D</code>) &amp;
+Cross-Mind Invariant Chapter Loop</h3>
+<p>Across the exact same <code>222</code> monograph chunks, moving up in
+ambient dimension produces a clean monotone topological staircase:</p>
+<table>
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Mind</th>
+<th style="text-align: center;">Ambient Dim</th>
+<th
+style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+Mean Merge</th>
+<th
+style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+Finite Loops</th>
+<th
+style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+Max Lifetime</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Mind A
+(<code>bge-small</code>)</strong></td>
+<td style="text-align: center;"><code>384D</code></td>
+<td style="text-align: center;"><code>1.0486</code></td>
+<td style="text-align: center;"><code>281</code></td>
+<td style="text-align: center;"><code>0.1847</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Mind B
+(<code>nomic-Q</code>)</strong></td>
+<td style="text-align: center;"><code>768D</code></td>
+<td style="text-align: center;"><code>1.0991</code></td>
+<td style="text-align: center;"><code>366</code></td>
+<td style="text-align: center;"><code>0.1634</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Mind C
+(<code>gemini-001</code>)</strong></td>
+<td style="text-align: center;"><code>3072D</code></td>
+<td style="text-align: center;"><code>1.1338</code></td>
+<td style="text-align: center;"><code>401</code></td>
+<td style="text-align: center;"><code>0.1394</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cross-Architecture Persistent Homology Consensus (Exact
+Shared 5-Chapter Ring!):</strong> At the chapter-centroid level,
+<strong>two completely unrelated architectures independently discovered
+the exact same 5-chapter topological ring — vertex for vertex</strong>:
+* <strong>Mind B (<code>nomic-Q 768D</code>, Loop #1,
+<code>life = 0.0749</code>):</strong>
+<strong><code>10 → 06 → 03 → 01 → 14 → 10</code></strong> * <strong>Mind
+C (<code>gemini-001 3072D</code>, Loop #3,
+<code>life = 0.0568</code>):</strong>
+<strong><code>10 → 06 → 03 → 01 → 14 → 10</code></strong></p>
+<p><em>Translation of the Invariant Ring:</em> <strong>Topology of
+Sanity (<code>10</code>) → Geometry of Desire (<code>06</code>) →
+Jameson’s Real (<code>03</code>) → Derrida &amp; Non-Species
+(<code>01</code>) → Geometry Without a Center (<code>14</code>) →
+Topology of Sanity (<code>10</code>).</strong></p>
+<hr />
+<h3 id="reproducing-both-runs">Reproducing Both Runs</h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Part I — Exact Z_2 Persistent Homology on the 1,287-chunk monolith</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> lab/v2_discovery.py homology</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Part II — 3-Mind Invariance Triangle &amp; Pulsar Map Time-Travel (reloads 4.6 MiB cache in &lt;1s)</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> lab/v2_discovery.py triangle <span class="at">--mind-c</span> gemini <span class="at">--gemini-dim</span> 3072</span></code></pre></div>
+
+    </article>
+    <nav class="pager">
+      <a href="../lab/monolith-tensors.html"><span class="dir">← Previous</span>Dual-Helix .safetensors Spec</a>
+      <a class="next" href="../lab/v2-seven-strata-report.html"><span class="dir">Next →</span>v2.0 7-Stratum Voyager Pulsar Report</a>
+    </nav>
+  </main>
+</div>
+</body>
+</html>

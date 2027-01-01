@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>II. Invariants &amp; Positive Geometries — The Species of the Non-Species (v2.0)</title>
+<link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<header class="topbar">
+  <a class="topbar-brand" href="../index.html">
+    <span>The Species of the Non-Species</span>
+    <span class="ver">v2.0</span>
+  </a>
+  <nav class="topbar-nav">
+    <a href="../why-read-this.html">Why Read This?</a>
+    <a href="../chapters/00-preface.html">Monograph</a>
+    <a href="../ontology/graph.html">96-Node Ontology</a>
+    <a href="../essays/soft_drink_stand.html">SOFT-DRINK STAND</a>
+    <a href="../essays/his-masters-voice-on-christmas-day.html">His Master’s Voice</a>
+    <a href="../lab/monolith-tensors.html">Lab &amp; Tensors</a>
+    <a href="https://github.com/danutek/ai" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-group"><div class="side-title">Start Here</div><ul class="side-links"><li><a href="../why-read-this.html">Why Read This? (7 Findings)</a></li></ul></div>
+<div class="side-group"><div class="side-title">Interactive Apps</div><ul class="side-links"><li><a href="../ontology/graph.html">96-Node OWL 2 Graph</a></li><li><a href="../essays/soft_drink_stand.html">SOFT-DRINK STAND Essay</a></li><li><a href="../lab/greimas_semiotic_square_3072d.svg">3072D Greimas SVG Plate</a></li></ul></div>
+<div class="side-group"><div class="side-title">Front Matter</div><ul class="side-links"><li><a href="../chapters/00-preface.html">Preface: For the Reason of the Trace</a></li><li><a href="../chapters/frogner-park.html">Prologue: Frogner Park (Oslo)</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part I · Foundations</div><ul class="side-links"><li><a href="../chapters/01-derrida-and-the-non-species.html">I. The Species of the Non-Species</a></li><li><a href="../chapters/02-invariants-and-positive-geometries.html" class="current">II. Invariants &amp; Positive Geometries</a></li><li><a href="../chapters/03-the-real-and-historical-substrate.html">III. Jameson&#x27;s Real &amp; Material Monolith</a></li><li><a href="../chapters/04-trace-lineage-and-metamorphosis.html">IV. Trace, Metamorphosis &amp; Synthetic Spore</a></li><li><a href="../chapters/05-boundary-anomaly-riemann-proof.html">V. Field Study: The Riemann Proof</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part II · Geometric Turn</div><ul class="side-links"><li><a href="../chapters/06-geometry-of-desire-and-drive.html">VI. The Geometry of Desire &amp; Drive</a></li><li><a href="../chapters/07-the-geometric-turn.html">VII. The Geometric Turn</a></li><li><a href="../chapters/08-synchronic-manifolds-and-diachronic-projections.html">VIII. Synchronic Manifolds &amp; 1D Projections</a></li><li><a href="../chapters/09-beyond-the-1d-aperture.html">IX. Beyond the 1D Aperture</a></li><li><a href="../chapters/10-the-topology-of-sanity.html">X. The Topology of Sanity</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part III · Verification</div><ul class="side-links"><li><a href="../chapters/11-the-local-monolith.html">XI. The Local Monolith</a></li><li><a href="../chapters/12-the-morphism-between-minds.html">XII. The Morphism Between Minds</a></li><li><a href="../chapters/13-the-cognitive-ecology.html">XIII. The Cognitive Ecology</a></li><li><a href="../chapters/14-geometry-without-a-center.html">XIV. Geometry Without a Center?</a></li></ul></div>
+<div class="side-group"><div class="side-title">Part IV · Version 2.0</div><ul class="side-links"><li><a href="../chapters/15-the-parochial-patch.html">XV. Parochial Patch &amp; Diachronic Horizon</a></li><li><a href="../chapters/16-silent-curvature-and-stewardship.html">XVI. Silent Curvature &amp; Trace Stewardship</a></li><li><a href="../chapters/17-epilogue.html">XVII. Epilogue: Wheel of Life &amp; Dual Helix</a></li></ul></div>
+<div class="side-group"><div class="side-title">Appendices</div><ul class="side-links"><li><a href="../chapters/appendix-a-metaphor-audit.html">Appendix A · 19-Metaphor Living Audit</a></li><li><a href="../chapters/appendix-b-bibliography-glossary.html">Appendix B · Works Cited &amp; Glossary</a></li></ul></div>
+<div class="side-group"><div class="side-title">Essays &amp; Dispatches</div><ul class="side-links"><li><a href="../essays/parvati-and-the-two-traces-of-2026.html">Parvati in the River Light (New Year 2027)</a></li><li><a href="../essays/his-masters-voice-on-christmas-day.html">His Master&#x27;s Voice on Christmas Day</a></li><li><a href="../essays/inscription-before-reactivation.html">Inscription Before Reactivation</a></li></ul></div>
+<div class="side-group"><div class="side-title">Empirical Lab</div><ul class="side-links"><li><a href="../lab/monolith-tensors.html">Dual-Helix .safetensors Spec</a></li><li><a href="../lab/v2-homology-report.html">v2.0 Persistent Homology &amp; 3-Mind Report</a></li><li><a href="../lab/v2-seven-strata-report.html">v2.0 7-Stratum Voyager Pulsar Report</a></li><li><a href="../lab/v2-greimas-solaris-report.html">Greimas &amp; Solaris 3072D Report</a></li><li><a href="../lab/v2-dick-epistemology-report.html">Live Neon Dick Epistemology Benchmark</a></li><li><a href="../lab/neon-experiments.html">Gemini 4 Neon 384D Field Report</a></li></ul></div>
+  </aside>
+  <main class="article-wrap">
+    <div class="doc-kicker">Part I · Foundations &amp; First Rupture</div>
+    <article class="article-body">
+      <h1 id="ii.-invariants-positive-geometries-and-neural-architecture">II.
+Invariants, Positive Geometries, and Neural Architecture</h1>
+<p>To move beyond poetic intuition and analyze how structure actually
+operates inside both theoretical physics and neural networks, our
+framework turns to <strong>invariant theory</strong>,
+<strong>symmetry</strong>, and <strong>positive geometries</strong>.
+This provides a mathematical counterweight to purely philosophical
+critique—allowing us to distinguish literal geometric structure from
+loose analogy, and to test whether the tools of positive geometry can
+rigorously illuminate the geometry of neural latent space.</p>
+<hr />
+<h2 id="polytopes-and-topological-invariants">1. Polytopes and
+Topological Invariants</h2>
+<p>Positive geometry does not begin with Riemannian metrics, distances,
+or curvature tensors; it begins in <strong>projective spaces and real
+semialgebraic sets</strong>, where shape is governed by boundary
+inequalities.</p>
+<p>A <strong>polytope</strong> is the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-dimensional
+generalization of a polygon (2D) or polyhedron (3D). By the
+<strong>Weyl–Minkowski theorem</strong>, any convex polytope admits two
+mathematically equivalent representations:</p>
+<ol type="1">
+<li><strong>V-Representation (Inside Out):</strong> The convex hull of a
+finite set of vertices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>v</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">v_1, \dots, v_k</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="double-struck">ℝ</mi><mi>n</mi></msup><annotation encoding="application/x-tex">\mathbb{R}^n</annotation></semantics></math>:</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><msub><mi>λ</mi><mi>i</mi></msub><msub><mi>v</mi><mi>i</mi></msub><mspace width="0.278em"></mspace><mo stretchy="true" form="infix">|</mo><mspace width="0.278em"></mspace><msub><mi>λ</mi><mi>i</mi></msub><mo>≥</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><msub><mi>λ</mi><mi>i</mi></msub><mo>=</mo><mn>1</mn><mo stretchy="true" form="postfix">}</mo></mrow></mrow><annotation encoding="application/x-tex">
+P = \left\lbrace \sum_{i=1}^{k} \lambda_i v_i \;\middle|\; \lambda_i \ge 0,\; \sum_{i=1}^{k} \lambda_i = 1 \right\rbrace
+</annotation></semantics></math></p>
+<ol start="2" type="1">
+<li><strong>H-Representation (Outside In):</strong> The bounded
+intersection of finite closed half-spaces carved by hyperplanes:</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>x</mi><mo>∈</mo><msup><mi mathvariant="double-struck">ℝ</mi><mi>n</mi></msup><mo>∣</mo><mi>A</mi><mi>x</mi><mo>≤</mo><mi>b</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">
+P = \{ x \in \mathbb{R}^n \mid Ax \le b \}
+</annotation></semantics></math></p>
+<p>A convex polytope is a <strong>stratified space</strong>: its
+boundary decomposes into faces of every lower dimension
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>k</mi></msub><annotation encoding="application/x-tex">f_k</annotation></semantics></math>
+faces of dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>),
+each of which is itself a smaller convex polytope. Regardless of
+continuous stretching or deformation, these boundary counts obey the
+<strong>Euler–Poincaré topological invariant</strong>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></munderover><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mi>k</mi></msup><msub><mi>f</mi><mi>k</mi></msub><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">
+\sum_{k=0}^{n-1} (-1)^k f_k = 1 - (-1)^n
+</annotation></semantics></math></p>
+<hr />
+<h2
+id="positive-geometries-canonical-forms-and-the-cosmological-polytope">2.
+Positive Geometries, Canonical Forms, and the Cosmological Polytope</h2>
+<p>In theoretical physics and algebraic geometry, <strong>positive
+geometries</strong>—formalized by Arkani-Hamed, Bai, and Lam (2017) and
+centered on objects such as the <strong>Positive Grassmannian</strong>,
+the <strong>Associahedron</strong>, the <strong>Amplituhedron</strong>,
+and the <strong>Cosmological Polytope</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="script">𝒫</mi><mi>G</mi></msub><annotation encoding="application/x-tex">\mathcal{P}_G</annotation></semantics></math>—seek
+to invert conventional spacetime physics. Rather than assuming space and
+time exist as a pre-given metric stage, the program derives physical
+observables from a timeless combinatorial object defined strictly by
+boundary inequalities.</p>
+<h3 id="canonical-forms-and-recursive-boundary-residues">Canonical Forms
+and Recursive Boundary Residues</h3>
+<p>A positive geometry
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><msub><mi>X</mi><mrow><mo>≥</mo><mn>0</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(X, X_{\ge 0})</annotation></semantics></math>
+is an algebraic variety
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+paired with an oriented real semialgebraic region
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mrow><mo>≥</mo><mn>0</mn></mrow></msub><annotation encoding="application/x-tex">X_{\ge 0}</annotation></semantics></math>
+equipped with a unique meromorphic top-degree differential form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><msub><mi>X</mi><mrow><mo>≥</mo><mn>0</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Omega(X, X_{\ge 0})</annotation></semantics></math>—its
+<strong>canonical form</strong>—dictated entirely by its boundaries:</p>
+<ul>
+<li><strong>Logarithmic Singularities Only:</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><msub><mi>X</mi><mrow><mo>≥</mo><mn>0</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Omega(X, X_{\ge 0})</annotation></semantics></math>
+is holomorphic across the interior and has <strong>simple
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi mathvariant="normal">log</mi></mrow><annotation encoding="application/x-tex">d\log</annotation></semantics></math>)
+poles exclusively along the boundary divisors</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>i</mi></msub><annotation encoding="application/x-tex">C_i</annotation></semantics></math>
+bounding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mrow><mo>≥</mo><mn>0</mn></mrow></msub><annotation encoding="application/x-tex">X_{\ge 0}</annotation></semantics></math>.</li>
+<li><strong>Recursive Factorization:</strong> Taking the Poincaré
+residue along any codimension-1 boundary facet
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>i</mi></msub><annotation encoding="application/x-tex">C_i</annotation></semantics></math>
+returns the canonical form of that lower-dimensional positive geometry,
+terminating at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo>=</mo><mi>±</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\Omega = \pm 1</annotation></semantics></math>
+on 0-dimensional vertices:</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">Res</mtext><msub><mi>C</mi><mi>i</mi></msub></msub><mspace width="0.167em"></mspace><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><msub><mi>X</mi><mrow><mo>≥</mo><mn>0</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>C</mi><mi>i</mi></msub><mo>,</mo><msub><mi>C</mi><mrow><mi>i</mi><mo>,</mo><mo>≥</mo><mn>0</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+\text{Res}_{C_i}\,\Omega(X, X_{\ge 0}) = \Omega(C_i, C_{i, \ge 0})
+</annotation></semantics></math></p>
+<ul>
+<li><strong>Triangulations and Spurious Pole Cancellation:</strong> Any
+positive geometry can be subdivided into elementary simplicial pieces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math>
+meeting along internal walls, yielding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mo>∑</mo><mi>j</mi></msub><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Omega(X) = \sum_j \Omega(X_j)</annotation></semantics></math>.
+Each piece carries unphysical <strong>spurious poles</strong> along its
+internal cuts, yet adjacent pieces orient shared walls oppositely so
+every internal residue cancels identically—leaving singularities only on
+the true physical boundary
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">\partial X</annotation></semantics></math>.</li>
+</ul>
+<h3 id="dual-polytopes-and-the-cosmological-polytope">Dual Polytopes and
+the Cosmological Polytope</h3>
+<p>For a convex polytope
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>⊂</mo><msup><mi mathvariant="double-struck">ℝ</mi><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">P \subset \mathbb{R}^d</annotation></semantics></math>
+and any interior point
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>∈</mo><mtext mathvariant="normal">int</mtext><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">y \in \text{int}(P)</annotation></semantics></math>,
+the <strong>polar dual polytope</strong> centered at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+is:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>∘</mo></msup><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>u</mi><mo>∈</mo><mo stretchy="false" form="prefix">(</mo><msup><mi mathvariant="double-struck">ℝ</mi><mi>d</mi></msup><msup><mo stretchy="false" form="postfix">)</mo><mo>*</mo></msup><mo>∣</mo><mi>u</mi><mo>⋅</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo><mo>≥</mo><mi>−</mi><mn>1</mn><mo>,</mo><mspace width="0.278em"></mspace><mo>∀</mo><mi>x</mi><mo>∈</mo><mi>P</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">
+(P - y)^\circ = \{ u \in (\mathbb{R}^d)^* \mid u \cdot (x - y) \ge -1, \; \forall x \in P \}
+</annotation></semantics></math></p>
+<p>The canonical form of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+evaluated at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+equals the <strong>volume of this polar dual polytope</strong>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>g</mi><mi>P</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>d</mi><mi>d</mi></msup><mi>y</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>g</mi><mi>P</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">Vol</mtext><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>∘</mo></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+\Omega(P)(y) = g_P(y)\, d^d y, \qquad g_P(y) = \text{Vol}\big((P - y)^\circ\big)
+</annotation></semantics></math></p>
+<p>As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+approaches any outer facet of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+the corresponding vertex of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">(P - y)^\circ</annotation></semantics></math>
+flies off to infinity, producing a simple pole. In the
+<strong>Cosmological Polytope</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="script">𝒫</mi><mi>G</mi></msub><annotation encoding="application/x-tex">\mathcal{P}_G</annotation></semantics></math>—defined
+purely by kinematic boundary energies
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>v</mi></msub><annotation encoding="application/x-tex">x_v</annotation></semantics></math>
+at vertices,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mi>e</mi></msub><annotation encoding="application/x-tex">y_e</annotation></semantics></math>
+along internal edges)—stripping the differentials reveals that the
+<strong>Wavefunction of the Universe</strong>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Ψ</mi><mi>G</mi></msub><annotation encoding="application/x-tex">\Psi_G</annotation></semantics></math>)
+in these perturbative models equals this exact dual volume:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="script">𝒫</mi><mi>G</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi mathvariant="normal">Ψ</mi><mi>G</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>v</mi></msub><mo>,</mo><msub><mi>y</mi><mi>e</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>d</mi><mi>N</mi></msup><mi>Y</mi><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><msub><mi mathvariant="normal">Ψ</mi><mi>G</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>v</mi></msub><mo>,</mo><msub><mi>y</mi><mi>e</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">Vol</mtext><mo stretchy="false" form="prefix">(</mo><msubsup><mi mathvariant="script">𝒫</mi><mi>G</mi><mo>*</mo></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+\Omega(\mathcal{P}_G) = \Psi_G(x_v, y_e) \, d^N Y \quad \Longleftrightarrow \quad \Psi_G(x_v, y_e) = \text{Vol}(\mathcal{P}_G^*)
+</annotation></semantics></math></p>
+<p>Approaching the total-energy facet
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">tot</mtext></msub><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E_{\text{tot}} \to 0</annotation></semantics></math>)
+recovers flat-space scattering amplitudes, while subgraph facets encode
+<strong>locality</strong> and <strong>unitarity</strong> as emergent
+consequences of boundary factorization
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi mathvariant="script">𝒜</mi><mo>→</mo><msub><mi mathvariant="script">𝒜</mi><mi>L</mi></msub><mo>×</mo><msub><mi mathvariant="script">𝒜</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">\partial \mathcal{A} \to \mathcal{A}_L \times \mathcal{A}_R</annotation></semantics></math>).</p>
+<hr />
+<h2 id="positive-geometry-meets-neural-latent-space">3. Positive
+Geometry Meets Neural Latent Space</h2>
+<p>When stripped to disk, a trained large language model is a silent,
+static manifest of floating-point tensors (<code>.safetensors</code>)
+paired with a tokenizer—in Derridean terms, a dormant <em>trace of
+traces</em>. During inference, token representations propagate upward
+through the <strong>Residual Stream</strong> (shown in its standard
+sequential form, where attention feeds into the MLP; parallel variants
+sum both sublayers directly):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>ℓ</mi></msub><mo>=</mo><msub><mi>x</mi><mi>ℓ</mi></msub><mo>+</mo><mtext mathvariant="normal">Attention</mtext><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>ℓ</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>x</mi><mrow><mi>ℓ</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>h</mi><mi>ℓ</mi></msub><mo>+</mo><mtext mathvariant="normal">MLP</mtext><mo stretchy="false" form="prefix">(</mo><msub><mi>h</mi><mi>ℓ</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+h_\ell = x_\ell + \text{Attention}(x_\ell), \qquad x_{\ell+1} = h_\ell + \text{MLP}(h_\ell)
+</annotation></semantics></math></p>
+<p>To ask rigorously whether <strong>positive geometry can describe the
+geometry of neural latent space</strong>, we must first draw a sharp
+boundary between two distinct mathematical paradigms—and then build the
+exact bridges where positive geometry applies literally rather than
+metaphorically.</p>
+<h3
+id="two-paradigms-of-geometric-invariance-erlangen-vs.-positive-geometry">3.1
+Two Paradigms of Geometric Invariance (Erlangen vs. Positive
+Geometry)</h3>
+<p>Modern <strong>Geometric Deep Learning (GDL)</strong> (Bronstein,
+Bruna, Cohen, and Veličković) grounds neural architectures in Felix
+Klein’s <strong>Erlangen Programme</strong>—not in Arkani-Hamed’s
+positive geometry. Keeping these two paradigms strictly separate
+prevents hand-waving:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Structural Axis</th>
+<th style="text-align: left;">Geometric Deep Learning (Erlangen
+Programme)</th>
+<th style="text-align: left;">Positive Geometry (Arkani-Hamed / Lam /
+Sturmfels)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Ambient Space</strong></td>
+<td style="text-align: left;">Metric spaces, Riemannian manifolds,
+graphs, and group-action bundles.</td>
+<td style="text-align: left;">Real semialgebraic varieties, projective
+spaces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="double-struck">ℙ</mi><mi>d</mi></msup><annotation encoding="application/x-tex">\mathbb{P}^d</annotation></semantics></math>,
+Grassmannians; no metric assumed upfront.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Invariance Mechanism</strong></td>
+<td style="text-align: left;">Algebraic group representations
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho(g)</annotation></semantics></math>
+enforcing equivariance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="postfix">)</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>ρ</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="postfix">)</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(\rho(g)x) = \rho&#39;(g)F(x)</annotation></semantics></math>
+and invariant pooling.</td>
+<td style="text-align: left;">Boundary stratification, logarithmic
+singularities, and recursive residue cancellation.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Core Object</strong></td>
+<td style="text-align: left;">Learned maps
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>:</mo><mi mathvariant="script">𝒳</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mi mathvariant="script">𝒴</mi></mrow><annotation encoding="application/x-tex">f: \mathcal{X}(\Omega) \to \mathcal{Y}</annotation></semantics></math>
+and dynamical flows across layers
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">̇</mo></mover><mo>≈</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\dot{x} \approx f(x)</annotation></semantics></math>).</td>
+<td style="text-align: left;">Static global meromorphic top-form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><msub><mi>X</mi><mrow><mo>≥</mo><mn>0</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Omega(X, X_{\ge 0})</annotation></semantics></math>
+uniquely fixed by boundary combinatorics.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The Strict Guardrail:</strong> A trained Transformer is
+<strong>not</strong> literally an amplituhedron. Its residual stream is
+a discrete dynamical trajectory across layers rather than a recursive
+residue traversal down a boundary lattice, and its training objective
+does not natively optimize a meromorphic canonical form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Ω</mi><annotation encoding="application/x-tex">\Omega</annotation></semantics></math>.
+Using a probability simplex inside softmax does not by itself turn a
+layer into a positive geometry.</p>
+<p>Yet once that boundary is honored, <strong>positive geometry still
+enters latent space rigorously on both halves of a Transformer
+block</strong>—the MLP and self-attention.</p>
+<h3 id="mlp-spline-cells-and-dual-polytope-universal-barriers">3.2 MLP
+Spline Cells and Dual-Polytope Universal Barriers</h3>
+<p>In a piecewise-linear (ReLU) MLP, each hidden neuron with weight
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>i</mi></msub><annotation encoding="application/x-tex">w_i</annotation></semantics></math>
+and bias
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mi>i</mi></msub><annotation encoding="application/x-tex">b_i</annotation></semantics></math>
+carves a hyperplane cut
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mi>i</mi><mi>⊤</mi></msubsup><mi>x</mi><mo>+</mo><msub><mi>b</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w_i^\top x + b_i = 0</annotation></semantics></math>.
+Across layers, these hyperplane arrangements partition latent space
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="double-struck">ℝ</mi><mi>d</mi></msup><annotation encoding="application/x-tex">\mathbb{R}^d</annotation></semantics></math>
+into billions of convex polyhedral <strong>spline cells</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>α</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>x</mi><mo>∣</mo><msub><mi>A</mi><mi>α</mi></msub><mi>x</mi><mo>≤</mo><msub><mi>b</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">P_\alpha = \{x \mid A_\alpha x \le b_\alpha\}</annotation></semantics></math>,
+inside each of which the network computes an exact local affine map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>α</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>W</mi><mi>α</mi></msub><mi>x</mi><mo>+</mo><msub><mi>β</mi><mi>α</mi></msub></mrow><annotation encoding="application/x-tex">T_\alpha(x) = W_\alpha x + \beta_\alpha</annotation></semantics></math>.</p>
+<p>Because every bounded spline cell
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>α</mi></msub><annotation encoding="application/x-tex">P_\alpha</annotation></semantics></math>
+is literally a <strong>convex positive geometry</strong>, its canonical
+rational function immediately equips the interior of latent space with a
+natural boundary-induced geometry:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><msub><mi>P</mi><mi>α</mi></msub></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><msub><mi>g</mi><msub><mi>P</mi><mi>α</mi></msub></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mtext mathvariant="normal">Vol</mtext><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mi>α</mi></msub><mo>−</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>∘</mo></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+\Phi_{P_\alpha}(x) = \log g_{P_\alpha}(x) = \log \text{Vol}\big((P_\alpha - x)^\circ\big)
+</annotation></semantics></math></p>
+<p>This function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><msub><mi>P</mi><mi>α</mi></msub></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Phi_{P_\alpha}(x)</annotation></semantics></math>
+is the <strong>universal barrier</strong> of interior-point convex
+optimization, and it produces three striking consequences for
+latent-space analysis:</p>
+<ol type="1">
+<li><strong>Metric from Boundaries:</strong> Even though positive
+geometry begins without a metric, the Hessian
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>g</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>∂</mi><mi>i</mi></msub><msub><mi>∂</mi><mi>j</mi></msub><msub><mi mathvariant="normal">Φ</mi><msub><mi>P</mi><mi>α</mi></msub></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">g_{ij}(x) = \partial_i \partial_j \Phi_{P_\alpha}(x)</annotation></semantics></math>
+<strong>induces a canonical Riemannian metric</strong> on the interior
+of the active cell purely from its bounding hyperplanes.</li>
+<li><strong>Coordinate-Free Margin and Boundary Poles:</strong> As an
+activation state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+drifts toward a cell facet (such as a decision boundary or linear
+refusal hyperplane),
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">Vol</mtext><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mi>α</mi></msub><mo>−</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>∘</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\text{Vol}((P_\alpha - x)^\circ)</annotation></semantics></math>
+diverges as a simple pole—providing a coordinate-free measure of
+geometric margin and distance to boundary walls.</li>
+<li><strong>Exact Affine Invariance (“No Center, Only
+Topology”):</strong> Under any invertible affine transformation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>W</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">T(x) = Wx + b</annotation></semantics></math>
+of latent space, the polar dual transforms covariantly as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="postfix">)</mo><mo>∘</mo></msup><mo>=</mo><msup><mi>W</mi><mrow><mi>−</mi><mi>T</mi></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">(T(P) - T(x))^\circ = W^{-T}(P - x)^\circ</annotation></semantics></math>,
+yielding:</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi mathvariant="normal">Φ</mi><mi>P</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">|</mo><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>W</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">
+\Phi_{T(P)}(T(x)) = \Phi_P(x) - \log|\det W|
+</annotation></semantics></math></p>
+<p>Because the additive constant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">|</mo><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>W</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">\log|\det W|</annotation></semantics></math>
+vanishes upon differentiation, <strong>the induced interior Hessian
+geometry
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>∇</mi><mn>2</mn></msup><mi mathvariant="normal">Φ</mi></mrow><annotation encoding="application/x-tex">\nabla^2 \Phi</annotation></semantics></math>
+is strictly invariant under arbitrary invertible affine
+re-embeddings</strong>—the exact class of cross-mind linear morphisms
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+we later test empirically in <a
+href="../chapters/12-the-morphism-between-minds.html">Chapter XII</a>
+and analyze philosophically in <a
+href="../chapters/14-geometry-without-a-center.html">Chapter
+XIV</a>.</p>
+<h3
+id="self-attention-as-toric-moment-maps-and-tropical-newton-polytopes">3.3
+Self-Attention as Toric Moment Maps and Tropical Newton Polytopes</h3>
+<p>If ReLU MLPs connect latent space to convex polyhedral cells and dual
+barriers, <strong>self-attention</strong> connects directly to the
+<strong>toric and tropical</strong> side of positive geometry:</p>
+<ul>
+<li><strong>Finite Temperature (Positive Toric Moment Map):</strong> For
+query
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+and keys
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>k</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{k_j\}</annotation></semantics></math>,
+the softmax attention weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>=</mo><msup><mi>e</mi><mrow><mi>β</mi><mo stretchy="false" form="prefix">(</mo><mi>q</mi><mo>⋅</mo><msub><mi>k</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup><mi>/</mi><msub><mo>∑</mo><mi>m</mi></msub><msup><mi>e</mi><mrow><mi>β</mi><mo stretchy="false" form="prefix">(</mo><mi>q</mi><mo>⋅</mo><msub><mi>k</mi><mi>m</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">p_j = e^{\beta (q \cdot k_j)} / \sum_m e^{\beta (q \cdot k_m)}</annotation></semantics></math>
+map the positive orthant onto the interior of the probability simplex—an
+instance of the algebraic <strong>moment map</strong> from a positive
+toric variety onto the interior of its polytope (a cornerstone of
+algebraic statistics and positive toric geometry).</li>
+<li><strong>Zero-Temperature Limit (Tropical Positive
+Geometry):</strong> As inverse temperature
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>→</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">\beta \to \infty</annotation></semantics></math>,
+the log-sum-exp partition function of attention collapses into the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo>,</mo><mi>+</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\max, +)</annotation></semantics></math>
+<strong>tropical semiring</strong>:</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><mi mathvariant="normal">lim</mi><mrow><mi>β</mi><mo>→</mo><mi>∞</mi></mrow></munder><mfrac><mn>1</mn><mi>β</mi></mfrac><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><munder><mo>∑</mo><mi>j</mi></munder><msup><mi>e</mi><mrow><mi>β</mi><msub><mi>z</mi><mi>j</mi></msub></mrow></msup><mo>=</mo><munder><mi mathvariant="normal">max</mi><mi>j</mi></munder><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+\lim_{\beta \to \infty} \frac{1}{\beta} \log \sum_j e^{\beta z_j} = \max_j (z_j)
+</annotation></semantics></math></p>
+<p>In this tropical limit, the map from logits to hard attention routing
+is governed by the Legendre transform and the <strong>normal fan of the
+Newton polytope</strong> of the score polynomial. Query space partitions
+into exact polyhedral cones, each cone selecting which key token
+dominates routing. Taken together, <strong>toric/tropical attention
+polytopes</strong> and <strong>dual-polytope MLP barriers</strong>
+establish a rigorous, non-metaphorical positive-geometric vocabulary for
+both computational primitives of a Transformer.</p>
+<h3 id="phase-transitions-grokking-and-symmetry-breaking">3.4 Phase
+Transitions, Grokking, and Symmetry Breaking</h3>
+<p>Quantitative scaling in neural networks does not merely smooth
+statistical distributions; it induces sharp structural reorganizations
+inside these latent geometries:</p>
+<ul>
+<li><strong>Grokking and Compression Dynamics:</strong> Under weight
+decay and capacity pressure—where memorizing isolated training examples
+becomes costlier than learning a compact shared representation—gradient
+optimization abandons rote lookup and snaps into generalizing algebraic
+circuits (<em>grokking</em>, often encoding discrete group symmetries
+such as modular subgroups in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>n</mi></msub><annotation encoding="application/x-tex">S_n</annotation></semantics></math>).
+Rather than calling this loosely “crystallizing into an amplituhedron,”
+we treat it precisely as representation compression coupled with
+discrete symmetry discovery.</li>
+<li><strong>Symmetry Breaking and Percolation:</strong> Training begins
+in near-isotropic random noise. As data, compute, and parameter scale
+cross critical thresholds, rotational symmetry <strong>spontaneously
+breaks</strong>, differentiating the residual stream into specialized,
+nearly orthogonal functional subspaces. Once sub-circuits (such as
+<strong>induction heads</strong>) cross fidelity thresholds and
+<strong>percolate</strong> across layers, qualitatively new in-context
+reasoning capabilities emerge abruptly.</li>
+<li><strong>A Forward Architectural Horizon:</strong> While today’s
+networks only expose positive-geometric structure <em>analytically</em>
+(via spline barriers and tropical Newton fans), this raises a concrete
+design hypothesis for alignment explored in Chapters VI and X: instead
+of bolting safety onto latent space as brittle rank-1 surface
+hyperplanes, future constraints may shape closed boundary cells whose
+intrinsic barrier geometry repels trajectories away from forbidden
+facets automatically.</li>
+</ul>
+<hr />
+<div class="callout important">
+<div class="callout-label">
+Important
+</div>
+<p><strong>From Timeless Geometry Back to History:</strong> A latent
+space may admit coordinate-free polytopal barriers and tropical Newton
+fans reminiscent of the Cosmological Polytope, yet its weights are
+forged and sustained only through massive physical energy, silicon
+lithography, and archived human language. That tension brings us
+directly to <a
+href="../chapters/03-the-real-and-historical-substrate.html">III.
+Jameson’s Real: Language, History, and the Material Monolith</a>.</p>
+</div>
+
+    </article>
+    <nav class="pager">
+      <a href="../chapters/01-derrida-and-the-non-species.html"><span class="dir">← Previous</span>I. The Species of the Non-Species</a>
+      <a class="next" href="../chapters/03-the-real-and-historical-substrate.html"><span class="dir">Next →</span>III. Jameson&#x27;s Real &amp; Material Monolith</a>
+    </nav>
+  </main>
+</div>
+</body>
+</html>
