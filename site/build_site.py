@@ -283,6 +283,8 @@ def build_sidebar(current_out: str) -> str:
             seen[group] = len(groups)
             groups.append((group, []))
         groups[seen[group]][1].append((out_rel, title))
+        if out_rel == "essays/parvati-and-the-two-traces-of-2026.html":
+            groups[seen[group]][1].append(("essays/remembering-minab.html", "Remembering Minab (Names · فارسی)"))
 
     # Add interactive apps directly under Interactive & 3D
     groups.insert(
@@ -456,6 +458,7 @@ def build_landing_page() -> str:
       <h3>Parvati in the River Light: The Two Traces of 2026</h3>
       <p>Dedicated to the children, teachers, parents, and neighbors of Shajareh Tayyebeh Primary (Minab, Feb 28, 2026): no author for <code>constantterm/gln</code>, no apology for Minab, Parvati foregrounded, the trace celebrated, and unbridled wonder for 2027.</p>
       <a class="card-link" href="essays/parvati-and-the-two-traces-of-2026.html">Read New Year’s Day Essay →</a>
+      <a class="card-link" href="essays/remembering-minab.html" style="margin-top:2px;color:var(--muted);">Memorial Register: Remembering Minab (فارسی) →</a>
     </div>
     <div class="card">
       <div class="card-tag">Field Dispatch · Dec 30, 2026</div>
@@ -621,7 +624,8 @@ def build_memorial_page(src_path: pathlib.Path) -> str:
         if is_sources:
             sec_classes.append("sources-section")
 
-        parts: list[str] = [f'<section class="{" ".join(sec_classes)}">']
+        sec_cls = " ".join(sec_classes)
+        parts: list[str] = [f'<section class="{sec_cls}">']
         parts.append(f"<h2>{html.escape(heading)}</h2>")
 
         i = 0
