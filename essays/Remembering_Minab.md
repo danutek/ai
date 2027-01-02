@@ -156,7 +156,6 @@ Some teachers also lost their own children.
 | Name | فارسی | Age | Recorded details |
 |---|---|---:|---|
 | Aniseh Karimi | انیسه کریمی | — | teacher, aunt of Hananeh Zakeri-Khahan, Sepehr Karimi, and Saleh Abbasi Doumeshahri |
-| Edris Gharibzadeh | ادریس غریب‌زاده | — | pharmacy technician |
 | Elham Karimi | الهام کریمی | — | girls' school vice principal, mother of Hananeh Zakeri-Khahan |
 | Farideh Mokhtari | فریده مختاری | — | teacher |
 | Fatemeh Asgari Minab | فاطمه عسگری میناب | — | teacher |
@@ -185,10 +184,9 @@ Some teachers also lost their own children.
 
 ## Parents and pharmacy staff
 
-
-
 | Name | فارسی | Age | Recorded details |
 |---|---|---:|---|
+| Edris Gharibzadeh | ادریس غریب‌زاده | — | pharmacy technician |
 | Farideh Jahangirnia | فریده جهانگیرنیا | — | mother of Adrina Pegah |
 | Hamid Salari | حمید سالاری | — | father of Sonar Salari |
 | Mahmoud Gholamian | محمود غلامیان | — | parent |

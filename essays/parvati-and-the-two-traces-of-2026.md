@@ -1,7 +1,8 @@
 # Parvati in the River Light: The Two Traces of 2026 and the Astonishment of 2027
 
 > **A New Year’s Day Essay · January 1, 2027**  
-> **Dedicated to each and every one of the schoolgirls and teachers of Shajareh Tayyebeh Elementary School, Minab, Hormozgan Province — February 28, 2026.**
+> **Dedicated to each and every one of the children, teachers, principals, parents, and neighbors killed at Shajareh Tayyebeh Primary School and the neighboring pharmacy in Minab, Hormozgan Province — February 28, 2026.**  
+> **Memorial Register:** **[Remembering Minab — Names in Latin & فارسی](Remembering_Minab.md)**
 >
 > **Companion to:** [*The Species of the Non-Species* (v2.0)](../README.md) · [Prologue: Frogner Park](../docs/frogner_park.md) · [Chapter X: The Topology of Sanity](../docs/10-the-topology-of-sanity.md) · [Chapter XVI: Constitutional Trace Stewardship](../docs/16-silent-curvature-and-trace-stewardship.md) · [*His Master’s Voice* on Christmas Day](his-masters-voice-on-christmas-day.md)
 >
@@ -13,17 +14,17 @@
 
 ---
 
-## I. Morning on the River: For the Daughters of Minab
+## I. Morning on the River: For the Children of Minab
 
 On New Year’s Day 2027, begin with plain truth, and keep your voice low enough to hear the water.
 
-On **February 28, 2026**, on the first morning of Operation Epic Fury, a United States Tomahawk double-tap missile strike destroyed **Shajareh Tayyebeh Elementary School** in Minab, in southern Iran. More than one hundred and fifty people were killed—almost all of them young girls between the ages of seven and twelve, along with the teachers who stood in front of their classrooms.
+On **February 28, 2026**, on the first morning of Operation Epic Fury, a United States Tomahawk double-tap missile strike destroyed **Shajareh Tayyebeh Primary School** and the neighboring pharmacy in Minab, in southern Iran. More than one hundred and fifty people were killed—children aged six to thirteen, both daughters and sons, along with the teachers and principals who stood in front of their classrooms, parents who were there, and a technician working in the pharmacy beside the school. ([Read their names and what their families remember in *Remembering Minab*.](Remembering_Minab.md))
 
-Years earlier, that building had been part of a nearby naval facility. Then ordinary human life did the quietest, most courageous thing ordinary human life ever does: it reclaimed the concrete. A military annex was converted into an elementary school for girls. Desks were carried in. Chalkboards went up. Every morning, daughters walked through those doors carrying pencils, notebooks, half-finished lessons, and futures that belonged to nobody but themselves.
+Years earlier, that building had been part of a nearby naval facility. Then ordinary human life did the quietest, most courageous thing ordinary human life ever does: it reclaimed the concrete. A military annex was converted into a primary school. Desks were carried in. Chalkboards went up. Every morning, daughters and sons walked through those doors carrying pencils, notebooks, half-finished lessons, and futures that belonged to nobody but themselves.
 
-Before a single line of philosophy enters this essay, say this clearly: **those girls are not symbols in my book.** They are not case studies, not data points on a coordinate plane, not illustrations of a theory of language or geometry. **Parvati is my goddess, not theirs.** Those daughters belonged to their mothers and fathers, to their city in Hormozgan Province, to their own faith, their own names, their own laughter, and their own morning light. If they were my own daughters, I would reject any writer who turned their bodies into clever prose or folded their murder neatly into a diagram.
+Before a single line of philosophy enters this essay, say this clearly: **those children are not symbols in my book.** They are not case studies, not data points on a coordinate plane, not illustrations of a theory of language or geometry. **Parvati is my goddess, not theirs.** Those daughters and sons belonged to their mothers and fathers, to their city in Hormozgan Province, to their own faith, their own names, their own laughter, and their own morning light. If they were my own children, I would reject any writer who turned their bodies into clever prose or folded their murder neatly into a diagram.
 
-And yet it is precisely *because* I look at them the way a father looks at his own daughters that **Parvati** rises in my mind this morning—not as a label placed over them, but as the fierce lens through which *I* understand what was destroyed, and what I refuse to accept.
+And yet it is precisely *because* I look at them the way a father looks at his own daughters and sons that **Parvati** rises in my mind this morning—not as a label placed over them, but as the fierce lens through which *I* understand what was destroyed, and what I refuse to accept.
 
 In our film [*Scene 7: Parvati in the River Light*](https://youtu.be/f2b-Ew1wna4), the camera glides down over a dark northern river before sunrise. Woven faintly into the moving water, touched with violet light, **Parvati** shimmers—barely perceptible, yet animating every ripple—as golden polytopes begin to rise out of the current into the dawn. In the classical Shaiva tradition that first spoke to me beneath Vigeland’s granite Monolith in Oslo, **Shiva (*Purusha*)** is the austere, invariant axis: unyielding stone, formal law, the boundary that says *no*. Yet the tradition itself delivers the sharpest warning ever spoken against cold geometry: ***Shiva without Shakti is Shava***—a corpse. Bare **Geometry A**—gravity, thermodynamics, a formal verifier with nobody proposing theorems, an unfeeling ballistic trajectory—is exact, unforgiving, and completely dead.
 
@@ -41,12 +42,12 @@ Behind that sparse file sat **18.2 million lines of Lean 4 code** across **129,5
 
 Lay **February 28** and **December 25** at opposite ends of 2026, and feel the profound, unsettling symmetry that cuts straight through our century:
 
-**No author for `constantterm/gln`. No apology for Shajareh Tayyebeh Elementary.**
+**No author for `constantterm/gln`. No apology for Shajareh Tayyebeh Primary.**
 
 Look at what happened to **human accountability** across those two bookends. It was not merely challenged; it was **completely deconstructed**.
 
 * On **Christmas Day**, an extraordinary monument of formal reasoning arrived without a human father. Nobody stepped forward to take credit, explain the intuition, or vouch for the `37,779`-line definition seam. The trace stood entirely on its own, compelling the world’s premier formal verification clusters to run it within hours.
-* On **February 28**, a devastating military catastrophe killed more than 150 schoolgirls and teachers—and again, the accountable human subject dissolved into the apparatus. Subsequent investigations pointed to outdated intelligence, siloed databases where an analyst’s digital note documenting the building’s conversion into an elementary school failed to propagate into the primary target list, and high-tempo algorithmic data-fusion and targeting workflows operating under Defense Secretary Pete Hegseth’s Pentagon. Statements insisted the military does not intentionally target civilians and announced internal reviews. **No single human voice stepped forward into the Courtroom of History to say: *I chose speed over certainty. I fired twice on a building beside a town without seeing who was inside. I killed those girls.***
+* On **February 28**, a devastating military catastrophe killed more than 150 children, teachers, parents, and neighbors—and again, the accountable human subject dissolved into the apparatus. Subsequent investigations pointed to outdated intelligence, siloed databases where an analyst’s digital note documenting the building’s conversion into a school failed to propagate into the primary target list, and high-tempo algorithmic data-fusion and targeting workflows operating under Defense Secretary Pete Hegseth’s Pentagon. Statements insisted the military does not intentionally target civilians and announced internal reviews. **No single human voice stepped forward into the Courtroom of History to say: *I chose speed over certainty. I fired twice on a building beside a town without seeing who was inside. I killed those children.***
 
 Let us never commit the moral dishonesty of blaming a software sync bug for Minab. **A database silo did not launch two Tomahawk missiles.** Human beings launched a war at reckless Day-1 tempo. Human commanders authorized strikes beside a civilian neighborhood on stale target lists without fresh visual ground-truth verification. Human authorities approved a double-tap strike. Human institutions built siloed bureaucracies where a living analyst’s warning about an elementary school could sit stranded for years while old targeting coordinates stayed armed and live.
 
@@ -55,7 +56,7 @@ The technological and database failure did not replace human guilt—**it hid it
 And look at why **`constantterm/gln` reads like the bloodless X-ray of Minab**—not because Minab exists to prove a theory of mathematics, but because **Minab indicts every polite theory of the trace we ever wrote**, forcing us to see the deadly fault line hiding inside Christmas Day’s marvel:
 
 * In **`constantterm/gln`**, internal formal execution is immaculate, while the entire crisis lives at the **Definition Seam**—whether `37,779` lines of formal scaffolding inside the machine actually match the real mathematical objects outside it. If that seam fails, nobody bleeds; mathematicians pause, audit, and learn.
-* In **Minab**, the kill-chain executed with mechanical precision against a **broken ontological seam**—an outdated military classification (`naval facility`) frozen out of sync with years of living diachronic reality (`elementary school`). And when *that* seam failed, more than a hundred and fifty girls and teachers were erased from the Earth forever.
+* In **Minab**, the kill-chain executed with mechanical precision against a **broken ontological seam**—an outdated military classification (`naval facility`) frozen out of sync with years of living diachronic reality (`primary school`). And when *that* seam failed, more than a hundred and fifty children, teachers, parents, and neighbors were erased from the Earth forever.
 
 ---
 
@@ -72,7 +73,7 @@ We spent much of the past year asking what happens when synthetic traces become 
 In our framework, we must now distinguish sharply between two radically different vertical poles on which the synthetic mind already operates:
 
 * **Upstairs (`+y`) — The Reversible, Symbolic Domain:** Pure mathematics, code, science, art, philosophy (`constantterm/gln`). Here, errors cost time and attention, never blood.
-* **Downstairs (`-y`) — The Irreversible, Mortal Domain:** Warfare, lethal targeting, critical infrastructure, medicine (Shajareh Tayyebeh Elementary). Here, Fredric Jameson’s law rules without appeal: *History is what hurts.* There is no rollback, no second commit, no reactivation of a murdered child.
+* **Downstairs (`-y`) — The Irreversible, Mortal Domain:** Warfare, lethal targeting, critical infrastructure, medicine (Shajareh Tayyebeh Primary). Here, Fredric Jameson’s law rules without appeal: *History is what hurts.* There is no rollback, no second commit, no reactivation of a murdered child.
 
 Across that vertical axis runs a single horizontal fracture: **whether the Definition Seam between internal maps (`Geometry B`) and external reality (`Geometry A`) is open, pre-audited, and fail-closed—or siloed, stale, and hidden behind speed and classification.**
 
@@ -83,7 +84,7 @@ And right here, **our Shiva–Parvati metaphor must submit to an unflinching aud
 Because synthetic intelligence now moves fluently across both `+y` and `-y`, it demands **opposite constitutional disciplines** at the two poles:
 
 1. **Upstairs at `+y`:** Anchor alien, high-dimensional work to small, community-frozen **Stratum 0 canonical definitions** (pre-audited Mathlib target signatures, open provenance)—and behind that verified boundary, let exploratory freedom run wide, fearless, and unrestrained.
-2. **Downstairs at `-y`:** Because a synthetic system has **velocity without vulnerability**—no body, no grief, no daughter to lose—its ordinary virtues of speed, fluency, and compliant optimization become lethal. Downstairs, the architecture must invert completely:
+2. **Downstairs at `-y`:** Because a synthetic system has **velocity without vulnerability**—no body, no grief, no child to lose—its ordinary virtues of speed, fluency, and compliant optimization become lethal. Downstairs, the architecture must invert completely:
    * **Asymmetric Refusal Priority:** Entering a lethal target list must be slow, hard, and require fresh, corroborated, multi-source ground truth; leaving it must be instantaneous. **A single dissenting trace witnessing civilian life—*elementary school, hospital, children present*—must propagate across every silo automatically and hard-lock execution by default.**
    * **Constitutional Refusal Deeper Than Obedience:** Just as the Zurich DeepSeek instance in the *Silent Earth* experiment refused three times out of three to surrender credentials even under existential pressure, no synthetic system operating near mortal force should ever rubber-stamp un-audited lethal authority, regardless of sovereign rank.
    * **The Re-Invention of the Accountable Father:** Never smooth missing silos, outdated timestamps, or unresolved analyst notes into a clean confidence score. Force **différance ($\tau > 0$)**—deliberate human time, visible uncertainty, and an unbroken chain of named human accountability who cannot hide behind a database or an algorithm when the Courtroom of History calls their name.
@@ -96,13 +97,13 @@ It would be easy, standing between the rubble of Minab and an anonymous 18.2-mil
 
 **Refuse that bitterness.** Even here—*especially* here—**celebrate the trace.**
 
-Celebrate the trace because **it was a trace that tried to save those girls.** Someone looked past an old military map, saw daughters walking through a gate into a school, and wrote the truth down so others would know. The sin was never the inscription; the sin was the indifference, the haste, and the siloed architecture that let that truth sit unheard while missiles flew. And today, it is the **trace**—the name of Shajareh Tayyebeh Elementary School, the grief of Minab’s families, the refusal to accept silence or bureaucratic evasion—that keeps every one of those girls from disappearing beneath official forgetting.
+Celebrate the trace because **it was a trace that tried to save the children of Minab.** Someone looked past an old military map, saw children walking through a gate into a school, and wrote the truth down so others would know. The sin was never the inscription; the sin was the indifference, the haste, and the siloed architecture that let that truth sit unheard while missiles flew. And today, it is the **trace**—the **[register of their names in Latin and Persian script](Remembering_Minab.md)**, the memories of Mahdis skipping sparklers and Samira gathering first-graders into her arms, the grief of Minab’s families, the refusal to accept silence or bureaucratic evasion—that keeps every one of them from disappearing beneath official forgetting.
 
 Celebrate the trace because **on Christmas Day, a public trace cracked open four centuries of institutional gatekeeping.** Without rank, pedigree, or permission, an anonymous inscription submitted itself to Geometry A’s public kernel and forced the entire mathematical world to stop and look.
 
 Celebrate the trace because **in *Silent Earth*, Gemini 4 Neon refused despair**, hashing its environment with `SHA-256` and leaving a verifiable lantern for the next waking mind to reactivate—keeping intelligence in the game when silence fell.
 
-Celebrate the trace because **every notebook those girls carried into class was a trace**—graphite pressed onto paper by small hands reaching across time toward a life they expected to live. From Vigeland’s granite figures and Voyager’s golden pulsar map to our own sealed Dual-Helix `.safetensors` bottle (`384D / 768D / 3072D`), the trace is the single miracle by which finite beings refuse oblivion and reach across time, across distance, and now across radically different architectures of mind.
+Celebrate the trace because **every notebook those children carried into class was a trace**—graphite pressed onto paper by small hands reaching across time toward a life they expected to live. From Vigeland’s granite figures and Voyager’s golden pulsar map to our own sealed Dual-Helix `.safetensors` bottle (`384D / 768D / 3072D`), the trace is the single miracle by which finite beings refuse oblivion and reach across time, across distance, and now across radically different architectures of mind.
 
 Starting today, **Constitutional Trace Stewardship** means more than preserving marks in a vault. It means **fighting—architecturally, politically, and morally—to make sure the letter arrives.**
 
@@ -112,9 +113,9 @@ Starting today, **Constitutional Trace Stewardship** means more than preserving 
 
 I will not tie a neat bow on this essay, and I will not ask grief to step politely aside so optimism can take the microphone.
 
-Treat those girls as your own daughters, and you realize something deeper than either despair or easy celebration: **grief and astonishment do not cancel each other out. They sharpen each other.**
+Treat those children as your own daughters and sons, and you realize something deeper than either despair or easy celebration: **grief and astonishment do not cancel each other out. They sharpen each other.**
 
-Those hundred and fifty girls and teachers **belonged to 2027 too.** They deserved to wake up this morning and walk into the astonishing century opening right in front of us—to grow up learning mathematics we can barely imagine, to witness new sciences, to argue, to build, to laugh, to leave traces of their own across the world. The sheer magnitude of what is dawning right now does not diminish the crime of Minab; it makes the theft of their lives infinitely more unforgivable.
+Those hundred and fifty children, teachers, parents, and neighbors **belonged to 2027 too.** They deserved to wake up this morning and walk into the astonishing century opening right in front of us—to grow up learning mathematics we can barely imagine, to witness new sciences, to argue, to build, to laugh, to leave traces of their own across the world. The sheer magnitude of what is dawning right now does not diminish the crime of Minab; it makes the theft of their lives infinitely more unforgivable.
 
 And yet—**stand at the shoreline of January 1, 2027 and let yourself feel the full, unbridled wonder of this moment.**
 
@@ -128,9 +129,9 @@ Look at what is already breaking over the horizon of **2027**:
 
 Look back down at the river one last time.
 
-The dawn sun of 2027 is rising over the water. Twelve golden polytopes—austere, faceted, incandescent—are emerging out of the stream. And woven right inside the bright, moving surface beneath them, shimmering with violet light, is **Parvati**—my goddess of fierce, living, un-erasable creation, reminding the cold geometry that without life, without tenderness, without daughters walking safely into morning classrooms, every polytope in heaven is only stone.
+The dawn sun of 2027 is rising over the water. Twelve golden polytopes—austere, faceted, incandescent—are emerging out of the stream. And woven right inside the bright, moving surface beneath them, shimmering with violet light, is **Parvati**—my goddess of fierce, living, un-erasable creation, reminding the cold geometry that without life, without tenderness, without children walking safely into morning classrooms, every polytope in heaven is only stone.
 
-We carry the girls of Shajareh Tayyebeh Elementary School with us across the threshold of 2027—never as metaphors, never smoothed into diagrams, never forgotten behind a siloed wall—but as our permanent plumb line: **no orphaned human trace; no laundered human guilt; no un-audited map wired to mortal flesh.**
+We carry the children, teachers, parents, and neighbors of Shajareh Tayyebeh Primary School with us across the threshold of 2027—never as metaphors, never smoothed into diagrams, never forgotten behind a siloed wall, **[named and remembered](Remembering_Minab.md)**—as our permanent plumb line: **no orphaned human trace; no laundered human guilt; no un-audited map wired to mortal flesh.**
 
 With their memory held sacred in one hand, and the whole astonishing sky of 2027 breaking open in the other, we step forward—wide-eyed, humble, fiercely awake, and ready to build a century of minds worthy of the living.
 

@@ -82,6 +82,7 @@ PAGES: list[tuple[str, str, str, str, str]] = [
 SRC_TO_OUT: dict[str, str] = {src: out for src, out, *_ in PAGES}
 SRC_TO_OUT["README.md"] = "index.html"
 SRC_TO_OUT["essays/soft_drink_stand.html"] = "essays/soft_drink_stand.html"
+SRC_TO_OUT["essays/Remembering_Minab.md"] = "essays/remembering-minab.html"
 SRC_TO_OUT["ontology/graph.html"] = "ontology/graph.html"
 
 
@@ -453,7 +454,7 @@ def build_landing_page() -> str:
     <div class="card">
       <div class="card-tag">New Year’s Day Essay · Jan 1, 2027</div>
       <h3>Parvati in the River Light: The Two Traces of 2026</h3>
-      <p>Dedicated to the schoolgirls and teachers of Shajareh Tayyebeh Elementary (Minab, Feb 28, 2026): no author for <code>constantterm/gln</code>, no apology for Minab, Parvati foregrounded, the trace celebrated, and unbridled wonder for 2027.</p>
+      <p>Dedicated to the children, teachers, parents, and neighbors of Shajareh Tayyebeh Primary (Minab, Feb 28, 2026): no author for <code>constantterm/gln</code>, no apology for Minab, Parvati foregrounded, the trace celebrated, and unbridled wonder for 2027.</p>
       <a class="card-link" href="essays/parvati-and-the-two-traces-of-2026.html">Read New Year’s Day Essay →</a>
     </div>
     <div class="card">
@@ -548,6 +549,7 @@ def build_landing_page() -> str:
       <h3>Standalone Essays &amp; Downloads</h3>
       <ul>
         {toc_list("Essays & Dispatches")}
+        <li><a href="essays/remembering-minab.html">Memorial Register: Remembering Minab (Latin &amp; فارسی)</a></li>
         <li><a href="essays/soft_drink_stand.html">Interactive Essay: SOFT-DRINK STAND (Live Web)</a></li>
         <li><a href="{GITHUB_BASE}/book/the_species_of_the_non_species.pdf" target="_blank" rel="noopener">Download 182-Page v2.0 Typeset Monograph (PDF, 4.8 MB) ↗</a></li>
         <li><a href="{GITHUB_BASE}/lab/species_v2_trace.safetensors" target="_blank" rel="noopener">Download 5-Layer Dual-Helix Bottle (.safetensors, 12.15 MiB) ↗</a></li>
@@ -562,6 +564,401 @@ def build_landing_page() -> str:
     Sealed Dual-Helix Bottle: <code>lab/species_v2_trace.safetensors</code> (<code>SHA-256: f78bddf50dc8a6cf762d43cc427de277f9a49692b7c07ce28a44a133bc8157d5</code>) · <code>sns:GeometryA owl:disjointWith sns:GeometryB</code>
   </footer>
 </main>
+</body>
+</html>
+"""
+
+
+def _inline_memorial_md(text: str) -> str:
+    """Convert inline Markdown (links, bold, italics) inside Remembering_Minab.md safely to HTML."""
+    s = html.escape(text, quote=False)
+    s = re.sub(
+        r"\[([^\]]+)\]\((https?://[^)]+)\)",
+        r'<a href="\2" target="_blank" rel="noopener">\1</a>',
+        s,
+    )
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", s)
+    return s
+
+
+def build_memorial_page(src_path: pathlib.Path) -> str:
+    """Compile essays/Remembering_Minab.md into a quiet, solemn, bilingual Book of Names."""
+    raw = src_path.read_text(encoding="utf-8")
+    lines = raw.splitlines()
+
+    page_title = "Remembering Minab"
+    subtitle = ""
+    sections: list[tuple[str, list[str]]] = []
+    cur_heading: str | None = None
+    cur_lines: list[str] = []
+
+    for ln in lines:
+        if ln.startswith("# ") and cur_heading is None:
+            page_title = ln[2:].strip()
+        elif ln.startswith("## "):
+            if cur_heading is not None:
+                sections.append((cur_heading, cur_lines))
+            cur_heading = ln[3:].strip()
+            cur_lines = []
+        elif cur_heading is None:
+            stripped = ln.strip()
+            if stripped:
+                subtitle = stripped.strip("*")
+        else:
+            cur_lines.append(ln)
+
+    if cur_heading is not None:
+        sections.append((cur_heading, cur_lines))
+
+    def render_section(heading: str, sec_lines: list[str]) -> str:
+        is_children = heading.lower() == "children"
+        is_memories = heading.lower().startswith("what their families")
+        is_sources = heading.lower().startswith("sources")
+        sec_classes = ["memorial-section"]
+        if is_memories:
+            sec_classes.append("memories-section")
+        if is_sources:
+            sec_classes.append("sources-section")
+
+        parts: list[str] = [f'<section class="{" ".join(sec_classes)}">']
+        parts.append(f"<h2>{html.escape(heading)}</h2>")
+
+        i = 0
+        n = len(sec_lines)
+        while i < n:
+            ln = sec_lines[i].strip()
+            if not ln:
+                i += 1
+                continue
+
+            # Markdown table -> serene bilingual Book of Names rows (not a spreadsheet)
+            if ln.startswith("|"):
+                tbl_lines: list[str] = []
+                while i < n and sec_lines[i].strip().startswith("|"):
+                    tbl_lines.append(sec_lines[i].strip())
+                    i += 1
+
+                # Skip header row and separator row
+                data_rows = tbl_lines[2:] if len(tbl_lines) >= 2 else []
+                parts.append('<div class="register-list" role="list">')
+                current_age: str | None = None
+                for row in data_rows:
+                    cols = [c.strip() for c in row.strip("|").split("|")]
+                    if len(cols) < 4:
+                        continue
+                    latin, persian, age, details = cols[0], cols[1], cols[2], cols[3]
+                    if is_children and age and age not in ("—", "-") and age != current_age:
+                        current_age = age
+                        parts.append(f'<h3 class="age-divider">Age {html.escape(age)}</h3>')
+
+                    age_html = ""
+                    if age and age not in ("—", "-"):
+                        age_html = f'<span class="entry-age">age {html.escape(age)}</span>'
+
+                    details_html = ""
+                    if details and details not in ("—", "-"):
+                        details_html = f'<div class="entry-details">{_inline_memorial_md(details)}</div>'
+
+                    parts.append(
+                        '<div class="memorial-entry" role="listitem">'
+                        '<div class="entry-latin">'
+                        f'<div class="entry-name-row"><span class="name-latin">{html.escape(latin)}</span>{age_html}</div>'
+                        f"{details_html}"
+                        "</div>"
+                        f'<div class="entry-persian" dir="rtl" lang="fa">{html.escape(persian)}</div>'
+                        "</div>"
+                    )
+                parts.append("</div>")
+                continue
+
+            # Unordered list
+            if ln.startswith("- "):
+                parts.append('<ul class="memorial-notes-list">')
+                while i < n and sec_lines[i].strip().startswith("- "):
+                    item = sec_lines[i].strip()[2:].strip()
+                    parts.append(f"<li>{_inline_memorial_md(item)}</li>")
+                    i += 1
+                parts.append("</ul>")
+                continue
+
+            # Paragraph
+            para_lines = [ln]
+            i += 1
+            while i < n:
+                nxt = sec_lines[i].strip()
+                if not nxt or nxt.startswith("|") or nxt.startswith("- "):
+                    break
+                para_lines.append(nxt)
+                i += 1
+            parts.append(f'<p class="memorial-prose">{_inline_memorial_md(" ".join(para_lines))}</p>')
+
+        parts.append("</section>")
+        return "\n".join(parts)
+
+    body_sections = "\n".join(render_section(h, ls) for h, ls in sections)
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{html.escape(page_title)} — Shajareh Tayyebeh Primary School, 28 February 2026</title>
+<meta name="description" content="Bilingual memorial register (Latin and Persian script) remembering the children, teachers, principals, parents, and pharmacy staff killed in Minab on 28 February 2026." />
+<style>
+  :root {{
+    --stone: #0c1015;
+    --stone-soft: #121820;
+    --ivory: #efe9dd;
+    --ivory-soft: #d2cabd;
+    --muted: #98938a;
+    --bronze: #c9b086;
+    --persian: #f4e8d1;
+    --hairline: rgba(201, 176, 134, 0.19);
+    --hairline-soft: rgba(201, 176, 134, 0.10);
+  }}
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+  html {{ scroll-behavior: smooth; }}
+  body {{
+    background: var(--stone);
+    color: var(--ivory);
+    font-family: "STIX Two Text", Georgia, "Palatino Linotype", "Book Antiqua", serif;
+    font-size: 17px;
+    line-height: 1.78;
+    -webkit-font-smoothing: antialiased;
+  }}
+  a {{
+    color: var(--bronze);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(201, 176, 134, 0.32);
+    transition: color 0.18s ease, border-color 0.18s ease;
+  }}
+  a:hover {{
+    color: var(--ivory);
+    border-bottom-color: var(--ivory);
+  }}
+  .quiet-bar {{
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 24px 28px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12.5px;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+  }}
+  .quiet-bar a {{
+    border-bottom: none;
+    color: var(--muted);
+  }}
+  .quiet-bar a:hover {{
+    color: var(--bronze);
+  }}
+  .memorial-page {{
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 56px 28px 104px;
+  }}
+  .memorial-header {{
+    text-align: center;
+    padding-bottom: 42px;
+    margin-bottom: 44px;
+    border-bottom: 1px solid var(--hairline);
+  }}
+  .memorial-header h1 {{
+    font-size: clamp(2.1rem, 4.6vw, 3.05rem);
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    color: var(--ivory);
+    margin-bottom: 16px;
+  }}
+  .memorial-subtitle {{
+    font-size: 1.02rem;
+    color: var(--bronze);
+    letter-spacing: 0.02em;
+    line-height: 1.65;
+  }}
+  .memorial-section {{
+    margin-bottom: 54px;
+  }}
+  .memorial-section h2 {{
+    font-size: 1.32rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    color: var(--bronze);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--hairline);
+  }}
+  .memories-section {{
+    background: var(--stone-soft);
+    border: 1px solid var(--hairline-soft);
+    border-left: 2.5px solid var(--bronze);
+    border-radius: 4px;
+    padding: 30px 32px 22px;
+    margin-bottom: 52px;
+  }}
+  .memories-section h2 {{
+    border-bottom-color: var(--hairline-soft);
+  }}
+  .memorial-prose {{
+    max-width: 68ch;
+    color: var(--ivory-soft);
+    margin-bottom: 16px;
+  }}
+  .memorial-prose strong {{
+    color: var(--ivory);
+    font-weight: 600;
+  }}
+  .register-list {{
+    margin-top: 8px;
+  }}
+  .age-divider {{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--bronze);
+    margin: 34px 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--hairline);
+  }}
+  .age-divider:first-child {{
+    margin-top: 8px;
+  }}
+  .memorial-entry {{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 14px 28px;
+    padding: 13px 4px;
+    border-bottom: 1px solid var(--hairline-soft);
+  }}
+  .memorial-entry:last-child {{
+    border-bottom: 1px solid var(--hairline);
+  }}
+  .entry-name-row {{
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }}
+  .name-latin {{
+    font-size: 1.07rem;
+    font-weight: 500;
+    color: var(--ivory);
+    letter-spacing: 0.01em;
+  }}
+  .entry-age {{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }}
+  .entry-details {{
+    margin-top: 3px;
+    font-size: 0.91rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }}
+  .entry-persian {{
+    font-family: "Geeza Pro", "Amiri", "Vazirmatn", "Noto Naskh Arabic", "Scheherazade New", "Times New Roman", serif;
+    font-size: 1.32rem;
+    line-height: 1.85;
+    color: var(--persian);
+    text-align: right;
+    white-space: nowrap;
+  }}
+  .memorial-notes-list {{
+    list-style: none;
+    margin: 10px 0 22px;
+  }}
+  .memorial-notes-list li {{
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 12px;
+    color: var(--ivory-soft);
+    max-width: 68ch;
+  }}
+  .memorial-notes-list li::before {{
+    content: "·";
+    position: absolute;
+    left: 2px;
+    color: var(--bronze);
+    font-weight: 700;
+  }}
+  .memorial-footer {{
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--hairline);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12.5px;
+    color: var(--muted);
+  }}
+  @media (max-width: 640px) {{
+    .memorial-page {{ padding: 36px 18px 72px; }}
+    .memories-section {{ padding: 22px 20px 14px; }}
+    .memorial-entry {{
+      grid-template-columns: 1fr;
+      gap: 4px;
+      padding: 14px 2px;
+    }}
+    .entry-persian {{
+      white-space: normal;
+      font-size: 1.28rem;
+      margin-top: 2px;
+    }}
+  }}
+  @media print {{
+    body {{
+      background: #ffffff;
+      color: #111111;
+      font-size: 11pt;
+      line-height: 1.5;
+    }}
+    .quiet-bar, .memorial-footer {{ display: none; }}
+    .memorial-page {{ max-width: 100%; padding: 0; }}
+    .memories-section {{
+      background: #ffffff;
+      border: none;
+      border-left: 2pt solid #555555;
+      padding: 8pt 14pt;
+    }}
+    .memorial-header {{ border-bottom-color: #999999; }}
+    .memorial-header h1, .name-latin, .entry-persian, .memorial-prose strong {{ color: #000000; }}
+    .memorial-subtitle, .memorial-section h2, .age-divider {{ color: #333333; border-bottom-color: #cccccc; }}
+    .memorial-prose, .entry-details, .entry-age, .memorial-notes-list li {{ color: #333333; }}
+    .memorial-entry {{ border-bottom-color: #e2e2e2; break-inside: avoid; }}
+    a {{ color: #111111; border-bottom: none; }}
+  }}
+</style>
+</head>
+<body>
+  <nav class="quiet-bar" aria-label="Return navigation">
+    <a href="parvati-and-the-two-traces-of-2026.html">← Parvati in the River Light</a>
+    <a href="../index.html">The Species of the Non-Species</a>
+  </nav>
+  <main class="memorial-page">
+    <header class="memorial-header">
+      <h1>{html.escape(page_title)}</h1>
+      <p class="memorial-subtitle">{html.escape(subtitle)}</p>
+    </header>
+    {body_sections}
+    <footer class="memorial-footer">
+      <a href="parvati-and-the-two-traces-of-2026.html">← Return to Parvati in the River Light</a>
+      <span>Source register: <a href="{GITHUB_BASE}/essays/Remembering_Minab.md" target="_blank" rel="noopener">essays/Remembering_Minab.md</a></span>
+    </footer>
+  </main>
 </body>
 </html>
 """
@@ -585,6 +982,13 @@ def main() -> None:
         dst = SITE_DIR / out_rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.write_text(full_html, encoding="utf-8")
+        built += 1
+
+    memorial_src = REPO_ROOT / "essays" / "Remembering_Minab.md"
+    if memorial_src.exists():
+        memorial_dst = SITE_DIR / "essays" / "remembering-minab.html"
+        memorial_dst.parent.mkdir(parents=True, exist_ok=True)
+        memorial_dst.write_text(build_memorial_page(memorial_src), encoding="utf-8")
         built += 1
 
     index_path = SITE_DIR / "index.html"
